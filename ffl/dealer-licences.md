@@ -2,6 +2,8 @@
 
 The **FFL** tab of a client lists the dealer licences the client may use. The same list shows in the FFL box of the client's invoices.
 
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Download the video</a>.</video>
+
 ![The FFL tab of a client: one valid licence with its actions, and Add an FFL certificate](../assets/screenshots/ffl-client-tab.png)
 
 ## Adding a licence

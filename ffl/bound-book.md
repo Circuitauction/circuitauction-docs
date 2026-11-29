@@ -2,6 +2,8 @@
 
 Every firearm lot has a line in the bound book when it arrives (an **acquisition**) and when it leaves (a **disposition**). The backoffice writes these lines and sends them to EZ.
 
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Download the video</a>.</video>
+
 ## The inventory state of a lot
 
 | State | Meaning |

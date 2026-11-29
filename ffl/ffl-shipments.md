@@ -34,6 +34,8 @@ A lot Type can be ticked **USPS only** (Pistol and Revolver are by default). A s
 
 An FFL shipment due today or tomorrow shows **Pending FFL address validation**. Every morning the dealer of each due shipment is looked up in EZ and its address is compared with the address on the parcel. Until that check has passed for the day:
 
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Download the video</a>.</video>
+
 * no label can be bought,
 * the shipment cannot be marked as sent.
 
@@ -69,6 +71,8 @@ A setting adds a copy of the house's licence. On the Shipments page, select seve
 ## The FFL view of the Shipments page
 
 Tick **FFL only** on the Shipments page to see the firearm shipments and the invoices whose firearm lots are in no parcel yet. Counters group them:
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Download the video</a>.</video>
 
 | Group | Stages |
 | :--- | :--- |

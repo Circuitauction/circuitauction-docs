@@ -12,6 +12,8 @@ The FFL feature is an optional module, switched on per site. The full guide is i
 
 ### Dealer licences on the client
 
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Download the video</a>.</video>
+
 A new **FFL** tab on the client page lists the dealer licences the client may use, each with its status: *Valid*, *To review*, *Address not checked*, *Expired* or *Inactive*.
 
 - A licence is on file once and can be linked to several clients.
@@ -21,6 +23,8 @@ A new **FFL** tab on the client page lists the dealer licences the client may us
 See [Dealer Licences](../ffl/dealer-licences.md).
 
 ### FFL box and firearm lots on the invoice
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Download the video</a>.</video>
 
 - A lot whose **Type** is ticked **Requires FFL** is a firearm lot. It carries an icon in the lot column of the invoice.
 - The invoice shows an FFL box: the buyer's dealer, its status, and what is missing.
@@ -37,6 +41,10 @@ See [Invoices and the Buyer's Dealer](../ffl/invoices-and-buyer-request.md).
 
 ### FFL shipments
 
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Download the video</a>.</video>
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Download the video</a>.</video>
+
 - Firearm lots go in an **FFL shipment**, addressed to the dealer and never to the buyer. The other lots of the invoice, ammunition included, go in a normal shipment to the buyer.
 - Both shipments are created with the invoice, and the FFL box can create the ones that are missing.
 - A shipment that is not an FFL shipment or a pickup refuses firearm lots.
@@ -49,6 +57,8 @@ See [Invoices and the Buyer's Dealer](../ffl/invoices-and-buyer-request.md).
 See [FFL Shipments](../ffl/ffl-shipments.md).
 
 ### The bound book
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Download the video</a>.</video>
 
 - Firearm lots are logged in the bound book from the consignment (**Log in bound book**), or automatically when the consignment is marked received.
 - They are logged out when the carrier scans the parcel, or at a pickup with the Form 4473 reference.
