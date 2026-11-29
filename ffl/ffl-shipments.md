@@ -55,7 +55,16 @@ If the morning check did not run, a red banner on the Shipments page gives the n
 
 ## The dealer packing slip
 
-**Dealer packing slip** prints one page for the dealer: the lots with their serial numbers, the dealer and the house's FFL number, and no prices. A setting adds a copy of the house's licence. On the Shipments page, select several FFL shipments and use **Dealer packing slips** to print them in one PDF.
+**Dealer packing slip** prints one page for the dealer, to put in the parcel. It shows:
+
+* **From**: the auction house. **To the FFL dealer**: the dealer's FFL number and premise address. **Transfer for**: the buyer, with phone, email and invoice number, so the dealer knows who will collect the firearm.
+* One line per lot: its picture, lot number, title, and the **Make**, **Model**, **Caliber** and **Serial number** the dealer needs for their own bound book.
+* The number of lots, and two signature lines: **Received by (dealer), date** and **Packed by, date**.
+* No prices.
+
+![A dealer packing slip: from, to the FFL dealer, transfer for, three firearm lots with make, model, caliber and serial number, and the signature lines](../assets/screenshots/ffl-packing-slip.png)
+
+A setting adds a copy of the house's licence. On the Shipments page, select several FFL shipments and use **Dealer packing slips** to print them in one PDF, one slip per page.
 
 ## The FFL view of the Shipments page
 

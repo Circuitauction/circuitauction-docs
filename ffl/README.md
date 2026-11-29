@@ -18,7 +18,7 @@ The feature is an optional module. When it is switched off, nothing described he
 | Term | Meaning |
 | :--- | :--- |
 | **FFL / dealer licence** | The licence of a firearms dealer: a 15-character number such as `1-59-103-01-3G-13478`, a licensee, a premise address and an expiry date. One licence can be used by several clients. |
-| **Requires FFL** | A tick on the lot's **Type**. A lot of such a Type is a firearm lot: it follows every rule on these pages. |
+| **Requires FFL** | A tick on a lot, taken from the lot's **Type**. A lot with this tick is a firearm lot: it follows every rule on these pages. See [FFL Settings](ffl-settings.md#marking-the-firearm-lots). |
 | **EZ** | The bound book system of the auction house. The backoffice looks dealers up in it and sends it the firearms that come in and go out. |
 | **FFL shipment** | A shipment that goes to the buyer's dealer, never to the buyer. It holds the firearm lots of an invoice. |
 | **Pickup** | The buyer collects the firearm at the auction house. No dealer is needed; the house fills in a Form 4473 at the handover. |

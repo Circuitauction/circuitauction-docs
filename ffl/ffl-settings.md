@@ -4,12 +4,36 @@ The settings are for administrators: **Server Settings**, tab **FFL**. Times are
 
 ## Marking the firearm lots
 
-A lot is a firearm lot through its **Type**. On each Type term set:
+A lot is a firearm lot when its **Requires FFL** box is ticked. You do not tick it lot by lot: each lot **Type** says whether its lots require an FFL, and a lot takes the value of its Type.
 
-* **Requires FFL**: lots of this Type follow the FFL rules.
-* The **shipping class**: handgun, firearm or ammunition.
-* **USPS only**: lots of this Type only ship with the allowed carriers.
-* The **EZ category**, used in the bound book.
+### The FFL fields of a Type
+
+Types are the terms of the **Topics** vocabulary. An administrator edits a Type under **Structure → Taxonomy → Topics** (edit the term). With the FFL module on, the form has four more fields:
+
+![The FFL fields of the Type "Pistol": Requires FFL ticked, Shipping class Handgun, FFL category Pistol, USPS only ticked](../assets/screenshots/ffl-type-term.png)
+
+| Field | What it does |
+| :--- | :--- |
+| **Requires FFL** | Lots of this Type are firearm lots. Choosing the Type on a lot ticks the lot's own **Requires FFL** box. Such a lot holds its invoice until the buyer has a valid dealer, ships only in an FFL shipment or a pickup, and is written in the bound book. Leave it unticked for Types that need no licence, such as antique arms or ammunition. |
+| **Shipping class** | *Handgun*, *Firearm* or *Ammunition*; empty for everything else. It decides what may share a parcel: ammunition never travels with a firearm, so on a mixed invoice the ammunition goes in the shipment to the buyer. |
+| **FFL category** | The category of the firearm as the bound book (EZ) names it, for example *Pistol*, *Revolver*, *Rifle*, *Shotgun*, *Receiver/Frame* or *Silencer*. It is sent with every bound book line. A lot whose Type has no category is marked **Missing** and cannot be logged in. |
+| **USPS only** | A lot of this Type that requires an FFL is only offered the carriers of the setting **Carriers allowed for a *USPS only* Type** (`USPS` by default). Ticked on Pistol and Revolver by default. |
+
+Example, as set on the demo sale:
+
+| Type | Requires FFL | Shipping class | FFL category | USPS only |
+| :--- | :--- | :--- | :--- | :--- |
+| Pistol | Yes | Handgun | Pistol | Yes |
+| Revolver | Yes | Handgun | Revolver | Yes |
+| Rifle | Yes | Firearm | Rifle | No |
+| Shotgun | Yes | Firearm | Shotgun | No |
+| Receiver | Yes | Firearm | Receiver/Frame | No |
+| Suppressor | Yes | Firearm | Silencer | No |
+| Ammunition | No | Ammunition | | No |
+
+### One lot that differs from its Type
+
+On the lot's form, the **Requires FFL** box can be changed by hand, for example to untick it on an antique revolver that needs no licence. A value set by hand is kept: changing the Type's setting later does not change lots that already have a value.
 
 ## Connection to EZ
 
