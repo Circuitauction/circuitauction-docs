@@ -69,6 +69,41 @@ Cypress spec `client/cypress/docs-shots/item-moves.cy.js`:
 answered at once as an alert in the form, nothing is queued, so the refusal and the ticked
 "Force clone items" are one shot).
 
+### Email campaign fixtures (seeded 2026-11-29)
+
+Seeded by `circuitauction-backoffice/server/scripts/demo/seed-email-campaigns.php`
+(`ddev drush scr`, safe to run again: it replaces what it created and prints the new ids).
+Nothing is sent: the recipients and the events are written straight into the tables. Used by
+the three `email-campaigns` tutorials and the Email Campaigns help pages.
+
+- Every **approved client** (25) now has a default address, so a list without filters holds
+  25 clients (it held 2).
+- **Template "Winter sale announcement"** (target *Email Campaign*, subject "Winter sale: the
+  catalogue is online", three links).
+- **List "Winter sale: approved clients"**: an address export of sale 792 "Stamps", 25 clients.
+- **Campaign "Winter sale announcement"** (sent two days before the seed, 10:00): 24 recipients,
+  20 delivered, 16 opened, 5 clicked, 2 bounced, 2 temporary bounces, 1 skipped.
+- **Campaign "Results of the winter sale"**: a draft with the template and the type *Results*.
+- The specs find all of them **by title**, never by id.
+- The demo is a test site, so the real "Who receives it" of the draft is nearly all *Not allowed
+  on a test site*, and the test address is the demo administrator's. For the videos and the
+  shots `showDraftAsOnLive()` (`client/cypress/e2e-tutorials/email-campaigns/_demo.js`) rewrites
+  the campaign answer on its way to the page: 21 of 25 receive, the skip reasons a customer
+  meets, test address `office@demo-auctions.com`. The database is not touched.
+
+Screenshots: `mailing-lists-client-list`, `email-campaigns-tab`, `email-templates-campaign-group`,
+`email-campaign-setup`, `email-campaign-preview-send`, `email-campaign-results`,
+`email-campaign-recipients`, captured with `client/cypress/docs-shots/email-campaigns.cy.js`
+(`npx cypress run --browser chrome --config-file cypress.docs.config.js --spec
+cypress/docs-shots/email-campaigns.cy.js`) at 1680×950, then copied from
+`client/cypress/screenshots/`. A later Cypress run empties that folder, so copy them at once.
+The template shot hides any other template of the *Email campaigns* group.
+
+Tutorial videos: the three specs in `client/cypress/e2e-tutorials/email-campaigns/` are
+read-only and have **no timings files yet** (run `author_tutorial` for each, then
+`render_tutorial`). Record with Chrome or Chromium: Electron crashes at 1080p on this page.
+Once rendered, embed the videos at the top of the three help pages, as on `client/client-crm.md`.
+
 ## 2. Authentication for headless captures
 
 Get a token and seed it **before the app boots** (the login form is not needed):

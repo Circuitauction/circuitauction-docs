@@ -31,7 +31,7 @@
     * [Reports](tutorials/reports.md)
     * [Sales by sessions](tutorials/accounting-reports.md)
     * [Clients reports](tutorials/clients-reports.md)
-    * [Address export](tutorials/address-export.md)
+    * [Address/ Mailing lists](tutorials/address-export.md)
     * [Support tickets](tutorials/support-tickets.md)
     * [Documentation](tutorials/documentation.md)
 
@@ -47,6 +47,12 @@
   * [How to Place a Bid for a Client](client/how-to-place-a-bid-for-a-client.md)
   * [How to View Client Bids](client/how-to-view-clients-bids.md)
   * [How to Send a Bidding Report to a Client](client/how-to-send-a-bidding-report-to-a-client.md)
+
+* **Email Campaigns**
+  * [Overview](email-campaigns/README.md)
+  * [Lists of Clients](email-campaigns/mailing-lists.md)
+  * [Create and Send a Campaign](email-campaigns/create-and-send-a-campaign.md)
+  * [Campaign Results](email-campaigns/campaign-results.md)
 
 * **Items**
   * [Overview](items/README.md)
