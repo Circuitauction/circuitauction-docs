@@ -126,6 +126,13 @@
   * [The Bound Book](ffl/bound-book.md)
   * [FFL Settings](ffl/ffl-settings.md)
 
+* **E-Invoices (ZUGFeRD)**
+  * [Overview](e-invoices/README.md)
+  * [Issuing and Sending](e-invoices/issuing-and-sending.md)
+  * [Client Data for E-Invoices](e-invoices/client-data.md)
+  * [The E-Invoices Tab](e-invoices/e-invoices-tab.md)
+  * [E-Invoice Settings](e-invoices/e-invoice-settings.md)
+
 * **Bids**
   * [Overview](bids/README.md)
   * [Bids Page](bids/bids-page.md)

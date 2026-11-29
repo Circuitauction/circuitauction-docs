@@ -24,6 +24,8 @@ The address of an FFL shipment is the premise address of the dealer; you do not 
 
 In the summary strip of the **Shipping & Packing** tab, an FFL shipment has its own colour and shows the **Dealer**, the **FFL number**, the **Licence** status, the **Address validation** and the **Bound book** state.
 
+![The summary strip of an FFL shipment: dealer, FFL number, licence, address validation and bound book](../assets/screenshots/ffl-shipment-summary.png)
+
 ## Carriers for handguns
 
 A lot Type can be ticked **USPS only** (Pistol and Revolver are by default). A shipment holding such a lot only offers the allowed carriers, and the rates list says why the others are missing.
@@ -36,6 +38,8 @@ An FFL shipment due today or tomorrow shows **Pending FFL address validation**. 
 * the shipment cannot be marked as sent.
 
 After the check the shipment shows **FFL address validated today**.
+
+![The FFL dealer block of a shipment: the dealer's address, FFL address validated today, Validate now and Dealer packing slip](../assets/screenshots/ffl-shipment-dealer.png)
 
 If the check finds a problem, the shipment is blocked and says why:
 
@@ -65,6 +69,8 @@ Tick **FFL only** on the Shipments page to see the firearm shipments and the inv
 | **In transit** | Label printed, waiting for the carrier; Sent, bound book in progress |
 | **Problems** | Bound book error; Address changed / licence inactive; Carrier scan overdue |
 | **Done** | Shipped and logged; Picked up |
+
+![The FFL panel of the Shipments page: the counters, the FFL stage filters and FFL only](../assets/screenshots/ffl-shipments-counters.png)
 
 You can filter by **FFL stage** and by **No activity for (days)**. The **FFL** and **Last activity** columns carry the actions of the row: *Send the request again*, *Check with EZ now*, *Validate now*, *Use the new address*, *Dispose now*, *Retry*.
 

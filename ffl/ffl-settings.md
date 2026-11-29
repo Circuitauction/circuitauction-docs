@@ -22,6 +22,8 @@ A lot is a firearm lot through its **Type**. On each Type term set:
 
 The **EZ URL** and the **EZ key** are entered here.
 
+![The FFL tab of the Server settings page: the EZ mode, URL and key, the house's FFL number and the check times](../assets/screenshots/ffl-settings.png)
+
 ## Settings
 
 | Setting | Meaning |

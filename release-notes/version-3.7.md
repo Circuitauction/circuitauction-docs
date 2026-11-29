@@ -4,6 +4,8 @@ Upcoming release. Version 3.7 brings FFL compliance for auction houses that sell
 
 Version 3.7 also adds **email campaigns**: one email sent to every client of a list, in the language of each client, with its results per client: delivered, opened, clicked or bounced.
 
+Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoice to a German business customer has to be an e-invoice, and Circuit Auction issues every invoice in the ZUGFeRD format, a PDF that carries the invoice as data.
+
 ## FFL (Firearms)
 
 The FFL feature is an optional module, switched on per site. The full guide is in [FFL (Firearms)](../ffl/README.md).
@@ -58,6 +60,59 @@ See [The Bound Book](../ffl/bound-book.md).
 ### Settings
 
 A new **FFL** tab in the Server Settings holds the connection to EZ (off, dry run, live or demo), the times of the daily checks, the buyer request emails and the house's own licence. See [FFL Settings](../ffl/ffl-settings.md).
+
+## E-Invoices for Germany (ZUGFeRD)
+
+From 1 January 2027, German law asks for an **e-invoice** for every invoice to a German business customer: a plain PDF is no longer a valid invoice for them. The e-invoice feature is an optional module, switched on per site. The full guide is in [E-Invoices (ZUGFeRD)](../e-invoices/README.md).
+
+### Every invoice is issued as a ZUGFeRD PDF
+
+- When an invoice or a credit note is **finished**, its e-invoice is issued: the usual PDF, with the invoice inside it as data (ZUGFeRD 2.5 / Factur-X, profile EN 16931).
+- Every buyer gets one, business or private, in Germany or abroad. The PDF opens and prints like any other.
+- The figures of the e-invoice are the figures printed on the invoice. Nothing changes in how an invoice is calculated.
+- Each e-invoice is checked against the official rules when it is issued, and kept unchanged from then on.
+
+### The e-invoice box and its status
+
+- The page of an invoice, a credit note and a consignment statement shows the e-invoice with its status, the **PDF**, the **XML** and the result of the check.
+- **Valid**: this is what the customer receives. **Blocked**: the check failed for a German business customer, and the invoice cannot be sent by e-mail until it is corrected. **Invalid**: the check failed for another customer; the invoice is flagged and can still be sent as a normal PDF.
+- Sending an invoice by e-mail attaches the ZUGFeRD PDF by itself.
+- An invoice can be reopened until its e-invoice has left the house. After that it is corrected with **Cancel & reissue**, never changed.
+
+See [Issuing and Sending](../e-invoices/issuing-and-sending.md).
+
+### Consignment statements
+
+- The statement of a business consignor is issued as an e-invoice too: **one document, under the number of the statement**, with the sold lots as lines and the commission and charges as deductions.
+- The statement looks as before, and nothing changes in the export to accounting.
+- A private consignor gets the statement as a PDF, as before.
+
+See [Consignment statements](../e-invoices/issuing-and-sending.md#consignment-statements).
+
+### New fields on the client
+
+Next to **VAT No.**, a client now has a **Tax number** (the German Steuernummer), an **E-invoice customer type** (Automatic, Private or Business) and an **Invoice e-mail**. A German business client needs an e-mail address and a VAT No. or a tax number.
+
+See [Client Data for E-Invoices](../e-invoices/client-data.md).
+
+### The E-Invoices tab
+
+- A new **E-Invoices** tab on the **Export Accounting** page lists every e-invoice, with filters by number, type, status, issue date and sale, and a count by status that shows at a glance what needs attention.
+- **Export ZIP** builds one file with the PDF and the XML of the e-invoices of a sale or a period, for the archive and the accountant.
+- An archive system can fetch the e-invoices by itself.
+
+See [The E-Invoices Tab](../e-invoices/e-invoices-tab.md).
+
+### Settings
+
+A new **E-Invoice** tab in the Server Settings holds the legal name, address, VAT No. and bank account of the auction house, the payment terms and the date of performance. See [E-Invoice Settings](../e-invoices/e-invoice-settings.md).
+
+### Good to know
+
+- The e-invoice feature is switched on per site by Circuit Auction.
+- Invoices finished before it is switched on have no e-invoice.
+- Pro-forma invoices, payment reminders and statements of account are not invoices and stay as they are.
+- The "corrected invoice" of the standard is not part of this version: a wrong invoice is cancelled and reissued, as today.
 
 ## Email campaigns
 
@@ -137,8 +192,6 @@ Every account includes **1,000 emails per calendar month**; a paid plan raises t
 - **Emails this month**, at the top of the **Email campaigns** tab, shows how many emails were sent, how many are left and the limit of your plan. A draft repeats it under **Who receives it**.
 - A campaign larger than what is left cannot be sent now: schedule it for next month, send it to a smaller list, or ask Circuit Auction to raise your limit.
 - A campaign that is being sent when the limit is reached pauses itself, and can be resumed next month or once the limit is raised.
-
-See [The monthly limit](../email-campaigns/create-and-send-a-campaign.md#the-monthly-limit).
 
 ### Good to know
 

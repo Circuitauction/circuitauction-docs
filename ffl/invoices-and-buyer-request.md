@@ -15,7 +15,11 @@ The box tells you where the invoice stands:
 | The buyer's FFL expired / is no longer valid | A new dealer is needed. |
 | **Pickup at the auction house** | No dealer needed: Form 4473 at the handover. |
 
+![The FFL box of an invoice with a valid licence: where each lot ships and the licence in use](../assets/screenshots/ffl-invoice-box.png)
+
 From the box you can choose another licence of the client with **Use for this invoice**, and open the client's licences.
+
+![The items table of an invoice: the lots that require an FFL carry an icon under the lot number](../assets/screenshots/ffl-invoice-lots.png)
 
 An invoice with firearm lots is not **Released** until its licence is valid. A mixed invoice, with firearm lots and other lots, becomes **Partially Released**: the lots that ship to the buyer may leave while the firearm lots wait for the dealer.
 
@@ -36,6 +40,8 @@ When an invoice needs a dealer and the buyer has no usable licence, the backoffi
 One request covers all the open invoices of the buyer. Reminders follow every few days, up to a maximum number of emails; both are [settings](ffl-settings.md). The emails are listed under **Emails and Documents** on the invoice.
 
 The FFL box shows the state of the request: emailed and not answered yet, not emailed (no email address: call the buyer), no answer after the last reminder, or answered. **Send again** sends the email once more.
+
+![The FFL box of an invoice without a dealer: FFL Required, the lots not shipped yet, Create both shipments and the state of the request](../assets/screenshots/ffl-invoice-box-required.png)
 
 ## What the buyer does on the website
 

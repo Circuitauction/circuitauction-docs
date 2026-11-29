@@ -20,6 +20,8 @@ On a consignment, the **FFL bound book** panel lists the lots that require an FF
 
 A lot needs a **Serial number**, a **Make**, a **Model** and an EZ category (set on its Type). A lot with a missing value is marked **Missing** and is not sent until it is completed.
 
+![The FFL bound book panel of a consignment: each lot with its serial number, make, model and inventory state](../assets/screenshots/ffl-bound-book-consignment.png)
+
 A single lot can be logged in from its own page with the same button.
 
 With the setting **log the firearm lots when the consignment is marked received**, this is done for you when the consignment becomes *In Process*.
@@ -54,6 +56,8 @@ The **FFL bound book** page lists every line, with filters, and a **To look at**
 * Left the house but still in the bound book
 * Consignments in process: lots not logged in
 * Labelled parcels without a carrier scan
+
+![The FFL bound book page: filters and one line per acquisition or disposition](../assets/screenshots/ffl-bound-book-page.png)
 
 ## The daily check
 

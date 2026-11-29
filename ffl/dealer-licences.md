@@ -2,6 +2,8 @@
 
 The **FFL** tab of a client lists the dealer licences the client may use. The same list shows in the FFL box of the client's invoices.
 
+![The FFL tab of a client: one valid licence with its actions, and Add an FFL certificate](../assets/screenshots/ffl-client-tab.png)
+
 ## Adding a licence
 
 1. Open the client and click the **FFL** tab.

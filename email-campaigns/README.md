@@ -36,6 +36,5 @@ A campaign is made of three things you already know:
 - Each client gets the email in **their own language** when the template is translated into it, otherwise in the default language of your site.
 - Emails leave in small batches, so a large campaign takes a while: about an hour and a half for 50,000 clients. You can follow the progress on the campaign page and pause it at any time.
 - Invoices, statements and the other emails of the system are not campaigns and are sent as before.
-- Your plan includes a **number of emails per month** (1,000 for every account). The **Email campaigns** tab shows how many you sent and how many are left. See [The monthly limit](create-and-send-a-campaign.md#the-monthly-limit).
 - **Demo and test sites never email your clients.** On such a site a campaign only reaches the addresses of your own team; the other clients are shown as skipped, with the reason *Not allowed on a test site*.
 - Sending a campaign to your clients from your live site is switched on together with the unsubscribe page, which lets a client stop one type of email. Until then you can prepare campaigns and send test emails.

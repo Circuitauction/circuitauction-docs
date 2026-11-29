@@ -68,17 +68,7 @@ Read the test in your mail program and click its links before you send the campa
 - **Send now**: the page asks you to confirm, with the number of clients and the name of the list. After you confirm, the email cannot be recalled.
 - **Schedule**: pick a date and time next to **or on**, then click **Schedule**. The campaign waits with the status *Scheduled* and leaves by itself. **Back to draft** cancels the schedule.
 
-**Send now** stays disabled until the campaign has a template and a type of email, your changes are saved, at least one client can receive the email, and the campaign fits in [the emails left this month](#the-monthly-limit).
-
-## The monthly limit
-
-Your plan includes a number of emails per calendar month: 1,000 for every account, more with a paid plan. Every email counts, the test emails too. **Emails this month**, at the top of the **Email campaigns** tab, shows how many you sent, how many are left and the limit of your plan. A draft repeats it under **Who receives it**.
-
-- A campaign that is **larger than what is left** cannot be sent now: the page says so and **Send now** is disabled. You can **schedule** it for next month, send it to a smaller list, or ask Circuit Auction to raise your limit.
-- When the limit is **reached**, test emails are refused too.
-- A campaign that is being sent while the limit is reached **pauses itself** and says why. **Resume** it next month, or once your limit is raised.
-
-The count starts again on the first day of each month. Only Circuit Auction can change the limit.
+**Send now** stays disabled until the campaign has a template and a type of email, your changes are saved and at least one client can receive the email.
 
 ## While it is being sent
 
