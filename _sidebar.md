@@ -118,6 +118,14 @@
   * [The Shipments Page](shipping/shipments-page.md)
   * [Shipping Settings](shipping/shipping-settings.md)
 
+* **FFL (Firearms)**
+  * [Overview](ffl/README.md)
+  * [Dealer Licences](ffl/dealer-licences.md)
+  * [Invoices and the Buyer's Dealer](ffl/invoices-and-buyer-request.md)
+  * [FFL Shipments](ffl/ffl-shipments.md)
+  * [The Bound Book](ffl/bound-book.md)
+  * [FFL Settings](ffl/ffl-settings.md)
+
 * **Bids**
   * [Overview](bids/README.md)
   * [Bids Page](bids/bids-page.md)
@@ -168,6 +176,7 @@
 
 * **Release Notes**
   * [Overview](release-notes/README.md)
+  * [Version 3.7](release-notes/version-3.7.md)
   * [Version 3.6](release-notes/version-3.6.md)
   * [Version 3.5](release-notes/version-3.5.md)
   * [Version 3.4](release-notes/version-3.4.md)

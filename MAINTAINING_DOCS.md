@@ -100,9 +100,12 @@ cypress/docs-shots/email-campaigns.cy.js`) at 1680×950, then copied from
 The template shot hides any other template of the *Email campaigns* group.
 
 Tutorial videos: the three specs in `client/cypress/e2e-tutorials/email-campaigns/` are
-read-only and have **no timings files yet** (run `author_tutorial` for each, then
-`render_tutorial`). Record with Chrome or Chromium: Electron crashes at 1080p on this page.
-Once rendered, embed the videos at the top of the three help pages, as on `client/client-crm.md`.
+read-only and have their timings files. They are rendered with the circuit-video MCP
+(`render_tutorial`, project ids `email-campaigns-mailing-lists`, `email-campaigns-campaign-setup`,
+`email-campaigns-campaign-results`, which are also the S3 folders the pages link to) and
+embedded at the top of the three help pages and in the 3.7 release notes. Record with Chrome
+or Chromium: Electron crashes at 1080p on this page. Cypress needs `BACKEND_URL` (the Drupal
+URL) in its environment or in `cypress.env.json`, or the login of the capture fails.
 
 ## 2. Authentication for headless captures
 
