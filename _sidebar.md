@@ -9,6 +9,7 @@
 * **Tutorials**
   * [Login and intro](tutorials/login-and-intro.md)
   * [Shipping](tutorials/shipping.md)
+  * [FFL (Firearms)](tutorials/ffl.md)
   * **Backoffice tours**
     * [Login page](tutorials/login.md)
     * [Dashboard](tutorials/dashboard.md)

@@ -4,8 +4,32 @@
   <meta charset="UTF-8">
   <title>CircuitAuction Documentation</title>
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-  <meta name="description" content="Help documentation for the CircuitAuction backoffice project">
+  <meta name="description" content="Help documentation for the Circuit Auction backoffice: sales, items, clients, invoices, live bidding and reports.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <meta name="theme-color" content="#07091a">
+
+  <!-- Link previews (Slack, WhatsApp, Teams, LinkedIn, Facebook, X). Crawlers do not run
+       JavaScript and never see the #/ route, so every shared link gets this site-wide card. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Circuit Auction Docs">
+  <meta property="og:title" content="Circuit Auction Documentation">
+  <meta property="og:description" content="Help documentation for the Circuit Auction backoffice: sales, items, clients, invoices, live bidding and reports.">
+  <meta property="og:url" content="https://docs.circuitauction.com/">
+  <meta property="og:image" content="https://docs.circuitauction.com/assets/brand/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Circuit Auction AI logo with the word Documentation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@circuitauction">
+  <meta name="twitter:title" content="Circuit Auction Documentation">
+  <meta name="twitter:description" content="Help documentation for the Circuit Auction backoffice: sales, items, clients, invoices, live bidding and reports.">
+  <meta name="twitter:image" content="https://docs.circuitauction.com/assets/brand/og-image.png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 
   <!-- Theme: Vue (similar to GitBook) -->
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
@@ -97,6 +121,8 @@
       subMaxLevel: 3,
       maxLevel: 4,
       homepage: 'README.md',
+      // Scroll back to the top when the route changes (pager Previous/Next, sidebar links).
+      auto2top: true,
 
       // Serve the English page when a translated one does not exist (yet).
       fallbackLanguages: LANGS,

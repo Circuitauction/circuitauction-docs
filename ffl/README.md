@@ -4,6 +4,8 @@ For auction houses that sell firearms in the United States. A firearm lot may on
 
 The feature is an optional module. When it is switched off, nothing described here shows in the backoffice.
 
+Prefer to watch? Six short videos cover the feature: [Tutorials: FFL (Firearms)](tutorials/ffl.md).
+
 ## Where to find it
 
 * **On a client:** the **FFL** tab lists the dealer licences of the client. See [Dealer Licences](dealer-licences.md).
