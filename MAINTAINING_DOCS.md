@@ -107,6 +107,31 @@ embedded at the top of the three help pages and in the 3.7 release notes. Record
 or Chromium: Electron crashes at 1080p on this page. Cypress needs `BACKEND_URL` (the Drupal
 URL) in its environment or in `cypress.env.json`, or the login of the capture fails.
 
+### FFL fixtures (demo firearms sale)
+
+The FFL help pages and tutorials use sale 19 "Sporting & Military Firearms" of the demo
+database (`server_migrate_demo`, group `demo_firearms`: `drush dfl`, then
+`drush mi --group=demo_firearms`; EZ mode *Off*).
+
+- **Daniel Carter**, **Robert Hayes** and the **Reed Family Collection** consignment: the five
+  feature tutorials (`client-licences`, `invoice-dealer`, `shipments-ffl-view`,
+  `morning-validation`, `bound-book`). They change the demo and reset what they need.
+- **James Walker** (consignor), lot 21 **Remington Model 700 BDL** and **Grace Mitchell** (buyer):
+  kept for the `full-flow` tutorial alone, which takes the rifle from the bound book log-in to
+  the sent parcel (ShipStation sandbox label). The spec resets them through the API before each
+  take; `ddev drush scr /var/www/html/server/scripts/demo/reset-ffl-full-flow.php` then removes
+  the cancelled bound book rows and the unpublished shipments that pile up. Run it before a
+  take you keep.
+
+Screenshots `ffl-*.png`: `client/cypress/e2e-tutorials/ffl/_docs-screenshots.cy.js` (run line in
+its header, Chrome, after the feature tutorials so Carter has his licence and shipments).
+`ffl-packing-slip.png` is a page of a real demo slip (`pdftoppm`, trimmed).
+
+Tutorial videos: rendered with the circuit-video MCP, then uploaded under fixed names
+(`upload_video`, `render_id` `ffl-client-licences`, `ffl-invoice-dealer`,
+`ffl-shipments-ffl-view`, `ffl-morning-validation`, `ffl-bound-book`; `ffl-full-flow` is
+rendered with that project id), which are the S3 folders the pages link to.
+
 ## 2. Authentication for headless captures
 
 Get a token and seed it **before the app boots** (the login form is not needed):

@@ -2,6 +2,8 @@
 
 The **E-Invoice** tab of the Server Settings holds what every e-invoice needs to know about the auction house. It shows once Circuit Auction has switched the module on for your site.
 
+![The E-Invoice tab of the Server Settings with the details of the auction house](../assets/screenshots/einvoice-settings.png)
+
 ## Switching it on
 
 | Setting | Meaning |

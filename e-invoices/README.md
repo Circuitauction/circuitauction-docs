@@ -42,7 +42,7 @@ The law asks for an e-invoice only for German business customers. The other buye
 1. You finish an invoice, as today. The invoice gets its number.
 2. A moment later the e-invoice is issued and checked. The box on the invoice shows **Valid**.
 3. You send the invoice by e-mail, as today. The attachment is now the ZUGFeRD PDF.
-4. The e-invoice is marked **Delivered**. The invoice can no longer be reopened; a mistake is corrected with **Cancel & reissue**.
+4. The e-invoice is marked **Delivered**. The invoice can no longer be reopened; a mistake is corrected with **Cancel and reissue**.
 5. At the end of the sale or the month, the accountant exports the e-invoices as a ZIP from the [E-Invoices tab](e-invoices-tab.md).
 
 ## Before you switch it on

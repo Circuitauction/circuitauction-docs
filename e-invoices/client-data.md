@@ -9,6 +9,8 @@ An e-invoice names the customer in a way a computer can read. Three fields on th
 | **E-invoice customer type** | **Automatic**, **Private** or **Business**. See below. |
 | **Invoice e-mail** | The address written inside the e-invoice as the customer's invoice address, when it is not the client's main e-mail. |
 
+![The VAT No. of a client and the three e-invoice fields under it](../assets/screenshots/einvoice-client-fields.png)
+
 A tax number typed in the **VAT No.** field is recognised: it is used as the tax number and never sent as a VAT No.
 
 ## Business or private

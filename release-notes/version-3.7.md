@@ -10,6 +10,10 @@ Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoi
 
 The FFL feature is an optional module, switched on per site. The full guide is in [FFL (Firearms)](../ffl/README.md).
 
+One firearm, from its arrival at the auction house to the parcel leaving for the dealer:
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Download the video</a>.</video>
+
 ### Dealer licences on the client
 
 <video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Download the video</a>.</video>
@@ -87,7 +91,7 @@ From 1 January 2027, German law asks for an **e-invoice** for every invoice to a
 - The page of an invoice, a credit note and a consignment statement shows the e-invoice with its status, the **PDF**, the **XML** and the result of the check.
 - **Valid**: this is what the customer receives. **Blocked**: the check failed for a German business customer, and the invoice cannot be sent by e-mail until it is corrected. **Invalid**: the check failed for another customer; the invoice is flagged and can still be sent as a normal PDF.
 - Sending an invoice by e-mail attaches the ZUGFeRD PDF by itself.
-- An invoice can be reopened until its e-invoice has left the house. After that it is corrected with **Cancel & reissue**, never changed.
+- An invoice can be reopened until its e-invoice has left the house. After that it is corrected with **Cancel and reissue**, never changed.
 
 See [Issuing and Sending](../e-invoices/issuing-and-sending.md).
 

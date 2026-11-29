@@ -2,6 +2,8 @@
 
 The **Export Accounting** page has a tab **E-Invoices**. It lists every e-invoice that was issued and is the place to find the ones that need attention and to export them. The tab shows only when the e-invoice feature is switched on.
 
+![The E-Invoices tab: the filters, the count by status and the list of e-invoices of the sale](../assets/screenshots/einvoices-tab.png)
+
 ## The list
 
 Each line is one e-invoice:
