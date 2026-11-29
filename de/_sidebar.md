@@ -112,6 +112,13 @@
   * [Die Seite Sendungen](/de/shipping/shipments-page.md)
   * [Versandeinstellungen](/de/shipping/shipping-settings.md)
 
+* **E-Rechnungen (ZUGFeRD)**
+  * [Übersicht](/de/e-invoices/README.md)
+  * [Ausstellen und Versenden](/de/e-invoices/issuing-and-sending.md)
+  * [Kundendaten für E-Rechnungen](/de/e-invoices/client-data.md)
+  * [Der Tab E-Rechnungen](/de/e-invoices/e-invoices-tab.md)
+  * [Einstellungen für E-Rechnungen](/de/e-invoices/e-invoice-settings.md)
+
 * **Gebote**
   * [Übersicht](/de/bids/README.md)
   * [Gebotsseite](/de/bids/bids-page.md)

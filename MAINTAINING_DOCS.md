@@ -69,6 +69,31 @@ Cypress spec `client/cypress/docs-shots/item-moves.cy.js`:
 answered at once as an alert in the form, nothing is queued, so the refusal and the ticked
 "Force clone items" are one shot).
 
+### E-invoice fixtures (seeded 2026-11-29)
+
+Seeded by `circuitauction-backoffice/server/scripts/demo/seed-einvoices.php` (`ddev drush scr`;
+run once, a second run only prints the ids). The demo is a USD site with Hong Kong tax rules, so
+the script switches it to German rules and EUR while it runs, issues real e-invoices through the
+e-invoice service (it must be reachable, see `docs/einvoice/README.md` in the backoffice repo) and
+puts the tax settings back. It enables the `server_einvoice` module and fills in the E-Invoice
+settings with a fictitious house, "Auktionshaus Muster GmbH".
+
+- **Sale "Briefmarken Frühjahrsauktion"** (sale number 400), consignment "Weber Philatelie"
+  (dealer with VAT), seven lots, five new German / Swiss clients.
+- **Invoices 400/1001 to 400/1004**: Briefmarken Müller GmbH (valid), Anna Schmidt (private,
+  valid), Lukas Meier (Swiss, valid and delivered), Philatelie Hoffmann KG (**blocked**: the
+  status and its error are written straight into the table, the files are real).
+- **Statement 400/2**: the self-billing e-invoice (389) of the consignor, valid.
+- "Issue e-invoices" must be **on** while capturing, otherwise the client hides the whole
+  feature. Leave it off afterwards (`ddev drush vset server_einvoice_enabled 0`): with it on,
+  every invoice finished on the demo gets an invalid e-invoice, because the demo is not in EUR.
+
+Screenshots: `einvoice-box-valid`, `einvoice-box-blocked`, `einvoice-box-statement`,
+`einvoices-tab`, `einvoice-client-fields` (English and `de/`), captured with
+`client/cypress/docs-shots/einvoices.cy.js` (the command and the ids are in its header; run it
+with `docsLang=en` and `docsLang=de`), and `einvoice-settings` (the Drupal settings tab, English
+only) with `client/cypress/docs-shots/einvoice-settings.cy.js`.
+
 ### Email campaign fixtures (seeded 2026-11-29)
 
 Seeded by `circuitauction-backoffice/server/scripts/demo/seed-email-campaigns.php`

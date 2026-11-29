@@ -1,88 +1,88 @@
 <!-- i18n source=e-invoices/issuing-and-sending.md sha=fb796f72930a -->
-# Issuing and Sending
+# Ausstellen und Versenden
 
-## When an e-invoice is issued
+## Wann eine E-Rechnung ausgestellt wird
 
-An e-invoice is issued when an invoice, a credit note or a consignment statement becomes **Finished**. This is when the document gets its number.
+Eine E-Rechnung wird ausgestellt, wenn eine Rechnung, eine Stornorechnung oder eine Einlieferungsabrechnung den Status **Fertig** erhält. In diesem Moment bekommt das Dokument seine Nummer.
 
-It takes a moment: the totals are saved first, then the e-invoice is built from them and checked. The figures of the e-invoice are always the figures printed on the PDF. If they could not be made to match to the cent, no e-invoice is sent and the document is flagged instead.
+Das dauert einen Moment: Zuerst werden die Summen gespeichert, dann wird die E-Rechnung daraus erstellt und geprüft. Die Beträge der E-Rechnung sind immer die Beträge, die auf dem PDF stehen. Lassen sie sich nicht auf den Cent in Übereinstimmung bringen, wird keine E-Rechnung verschickt und das Dokument stattdessen markiert.
 
-An invoice finished before the feature was switched on has no e-invoice.
+Eine Rechnung, die vor dem Einschalten der Funktion fertiggestellt wurde, hat keine E-Rechnung.
 
-## The e-invoice box
+## Das Feld der E-Rechnung
 
-![The e-invoice box under the print buttons of an invoice: status Valid, the number, and the PDF and XML files](../../assets/screenshots/einvoice-box-valid.png)
+![Das Feld der E-Rechnung unter den Druckschaltflächen einer Rechnung: Status Gültig, die Nummer und die Dateien PDF und XML](../../assets/screenshots/einvoice-box-valid.png)
 
-On the page of an invoice, a credit note or a consignment statement, next to the PDF, a box shows:
+Auf der Seite einer Rechnung, einer Stornorechnung oder einer Einlieferungsabrechnung zeigt ein Feld neben dem PDF:
 
-* the **status** of the e-invoice;
-* its number and type;
-* **PDF**: the ZUGFeRD file, the one the customer receives;
-* **XML**: the data alone, as a download;
-* the date it was **delivered**, once it has left the house;
-* the errors and warnings of the check, if there are any;
-* **Retry**, when the e-invoice could not be created.
+* den **Status** der E-Rechnung;
+* ihre Nummer und ihre Art;
+* **PDF**: die ZUGFeRD-Datei, die der Kunde erhält;
+* **XML**: nur die Daten, als Download;
+* das Datum, an dem sie **zugestellt** wurde, sobald sie das Haus verlassen hat;
+* die Fehler und Warnungen der Prüfung, falls es welche gibt;
+* **Erneut versuchen**, wenn die E-Rechnung nicht erstellt werden konnte.
 
-## Statuses
+## Status
 
-| Status | Meaning | What to do |
+| Status | Bedeutung | Was zu tun ist |
 | :--- | :--- | :--- |
-| **Pending** | The e-invoice is being created. | Wait a moment. |
-| **Valid** | The e-invoice passed every check. It is what the customer receives. | Nothing. |
-| **Invalid** | The check found an error. The customer is not a German business, so the invoice can still be sent, as a normal PDF. | Read the errors, correct the data, issue again. |
-| **Blocked** | The check found an error and the customer is a German business. The invoice **cannot be sent by e-mail**: without a valid e-invoice it is not a valid invoice. | Read the errors, correct the data, issue again. |
-| **Failed** | The e-invoice could not be created for a technical reason. It is tried again by itself. | Click **Retry** if it stays. |
-| **Superseded** | The invoice was reopened before the e-invoice left the house. A new one replaced it. | Nothing. |
-| **Stale** | An administrator reopened an invoice whose e-invoice was already delivered. The e-invoice no longer matches the invoice. | Correct the invoice with **Cancel and reissue**. |
+| **In Arbeit** | Die E-Rechnung wird erstellt. | Einen Moment warten. |
+| **Gültig** | Die E-Rechnung hat jede Prüfung bestanden. Der Kunde erhält sie. | Nichts. |
+| **Ungültig** | Die Prüfung hat einen Fehler gefunden. Der Kunde ist kein deutsches Unternehmen, die Rechnung kann daher weiterhin verschickt werden, als normales PDF. | Fehler lesen, Daten korrigieren, erneut ausstellen. |
+| **Gesperrt** | Die Prüfung hat einen Fehler gefunden und der Kunde ist ein deutsches Unternehmen. Die Rechnung **kann nicht per E-Mail verschickt werden**: Ohne gültige E-Rechnung ist sie keine gültige Rechnung. | Fehler lesen, Daten korrigieren, erneut ausstellen. |
+| **Fehlgeschlagen** | Die E-Rechnung konnte aus einem technischen Grund nicht erstellt werden. Es wird von selbst erneut versucht. | **Erneut versuchen** anklicken, wenn der Status bleibt. |
+| **Ersetzt** | Die Rechnung wurde wieder geöffnet, bevor die E-Rechnung das Haus verlassen hat. Eine neue hat sie ersetzt. | Nichts. |
+| **Veraltet** | Ein Administrator hat eine Rechnung wieder geöffnet, deren E-Rechnung bereits zugestellt war. Die E-Rechnung passt nicht mehr zur Rechnung. | Die Rechnung mit **Stornieren und neu ausstellen** korrigieren. |
 
-![A blocked e-invoice with its error opened](../../assets/screenshots/einvoice-box-blocked.png)
+![Eine gesperrte E-Rechnung mit geöffnetem Fehler](../../assets/screenshots/einvoice-box-blocked.png)
 
-### The most common errors
+### Die häufigsten Fehler
 
-* **The seller or the buyer has no VAT No. or tax number.** Add it on the client, or in the [settings](/e-invoices/e-invoice-settings.md) for the auction house.
-* **The buyer needs a VAT No.** A business buyer in another EU country is invoiced without VAT only with a VAT No. on the client.
-* **Totals reconciliation.** The total of the invoice cannot be split by VAT rate to the cent. Ask Circuit Auction support.
+* **Der Verkäufer oder der Käufer hat keine USt-IdNr. oder Steuernummer.** Tragen Sie sie beim Kunden ein, oder für das Auktionshaus in den [Einstellungen](/de/e-invoices/e-invoice-settings.md).
+* **Der Käufer braucht eine USt-IdNr.** Ein Geschäftskunde in einem anderen EU-Land erhält nur dann eine Rechnung ohne Umsatzsteuer, wenn beim Kunden eine USt-IdNr. eingetragen ist.
+* **Summenabgleich.** Die Summe der Rechnung lässt sich nicht auf den Cent nach Steuersätzen aufteilen. Wenden Sie sich an den Support von Circuit Auction.
 
-To issue again after a correction: reopen the invoice, correct it, and finish it again. This is possible as long as the e-invoice was not delivered.
+Erneut ausstellen nach einer Korrektur: die Rechnung wieder öffnen, korrigieren und erneut fertigstellen. Das ist möglich, solange die E-Rechnung nicht zugestellt wurde.
 
-## Sending by e-mail
+## Versand per E-Mail
 
-Sending an invoice by e-mail works as before. The difference is the attachment:
+Der Versand einer Rechnung per E-Mail funktioniert wie bisher. Der Unterschied ist der Anhang:
 
-* With a **Valid** e-invoice, the attachment is the ZUGFeRD PDF, named after the invoice number: `Rechnung-365-1001.pdf`, `Rechnungskorrektur-…` for a credit note, `Gutschrift-…` for a consignment statement.
-* With a **Blocked** e-invoice, the e-mail is refused with a message that names the invoice.
-* With any other status, the normal PDF is attached.
+* Bei einer **gültigen** E-Rechnung ist der Anhang das ZUGFeRD-PDF, benannt nach der Rechnungsnummer: `Rechnung-365-1001.pdf`, `Rechnungskorrektur-…` für eine Stornorechnung, `Gutschrift-…` für eine Einlieferungsabrechnung.
+* Bei einer **gesperrten** E-Rechnung wird die E-Mail abgelehnt, mit einer Meldung, die die Rechnung nennt.
+* Bei jedem anderen Status wird das normale PDF angehängt.
 
-The e-mail goes to the address you choose when you send, as before. The **Invoice e-mail** of the client is the address written inside the e-invoice. See [Client Data for E-Invoices](/e-invoices/client-data.md).
+Die E-Mail geht wie bisher an die Adresse, die Sie beim Versenden wählen. Die **Rechnungs-E-Mail** des Kunden ist die Adresse, die in der E-Rechnung selbst steht. Siehe [Kundendaten für E-Rechnungen](/de/e-invoices/client-data.md).
 
-## Delivered, and reopening an invoice
+## Zugestellt, und eine Rechnung wieder öffnen
 
-An e-invoice is **delivered** the first time it leaves the house:
+Eine E-Rechnung ist **zugestellt**, sobald sie das Haus zum ersten Mal verlässt:
 
-* it was sent by e-mail;
-* it was exported in a ZIP from the [E-Invoices tab](/e-invoices/e-invoices-tab.md);
-* it was fetched by the archive of the auction house;
-* the invoice became **Locked**.
+* sie wurde per E-Mail verschickt;
+* sie wurde im [Tab E-Rechnungen](/de/e-invoices/e-invoices-tab.md) in einem ZIP exportiert;
+* sie wurde vom Archiv des Auktionshauses abgeholt;
+* die Rechnung wurde **gesperrt**.
 
-What reopening does depends on it:
+Davon hängt ab, was beim Wiederöffnen geschieht:
 
-* **Not delivered yet:** the invoice can be reopened. The e-invoice becomes **Superseded**, and a new one is issued under the same number when the invoice is finished again. Nobody received the first one.
-* **Delivered:** the invoice cannot be reopened. An invoice the customer holds is never changed. Use **Cancel and reissue**: the customer gets a cancellation invoice for the old one and a new invoice with a new number, each with its own e-invoice.
+* **Noch nicht zugestellt:** Die Rechnung kann wieder geöffnet werden. Die E-Rechnung wird **Ersetzt**, und beim erneuten Fertigstellen wird unter derselben Nummer eine neue ausgestellt. Niemand hat die erste erhalten.
+* **Zugestellt:** Die Rechnung kann nicht wieder geöffnet werden. Eine Rechnung, die der Kunde in Händen hält, wird nie geändert. Verwenden Sie **Stornieren und neu ausstellen**: Der Kunde erhält eine Stornorechnung für die alte und eine neue Rechnung mit neuer Nummer, jede mit ihrer eigenen E-Rechnung.
 
-## Consignment statements
+## Einlieferungsabrechnungen
 
-A consignment statement to a business consignor is an invoice the house writes in the consignor's name, so it is an e-invoice too. It stays **one document, under the number of the statement**:
+Eine Einlieferungsabrechnung an einen gewerblichen Einlieferer ist eine Rechnung, die das Haus im Namen des Einlieferers schreibt, also ebenfalls eine E-Rechnung. Sie bleibt **ein Dokument, unter der Nummer der Abrechnung**:
 
-* the sold lots at hammer price are the lines of the e-invoice;
-* the commission, the insurance and the other charges of the house are shown as deductions, with their VAT;
-* the total of the e-invoice is the settlement amount of the statement.
+* die verkauften Lose zum Zuschlag sind die Positionen der E-Rechnung;
+* die Provision, die Versicherung und die weiteren Gebühren des Hauses erscheinen als Abzüge, mit ihrer Umsatzsteuer;
+* die Summe der E-Rechnung ist der Abrechnungsbetrag.
 
-The PDF of the statement looks as before. Nothing changes in the export to accounting.
+Das PDF der Abrechnung sieht aus wie bisher. Am Export in die Buchhaltung ändert sich nichts.
 
-![The e-invoice of a consignment statement, next to its print buttons: type 389, under the statement number](../../assets/screenshots/einvoice-box-statement.png)
+![Die E-Rechnung einer Einlieferungsabrechnung neben den Druckschaltflächen: Art 389, unter der Abrechnungsnummer](../../assets/screenshots/einvoice-box-statement.png)
 
-A consignor counts as a business when the tax type of the consignment is a dealer type, or when the client is a business (see [Client Data for E-Invoices](/e-invoices/client-data.md#business-or-private)). A private consignor gets the statement as a PDF, with no e-invoice.
+Ein Einlieferer gilt als gewerblich, wenn der Steuertyp der Einlieferung ein Händlertyp ist oder wenn der Kunde ein Unternehmen ist (siehe [Kundendaten für E-Rechnungen](/de/e-invoices/client-data.md#unternehmen-oder-privat)). Ein privater Einlieferer erhält die Abrechnung als PDF, ohne E-Rechnung.
 
-> A business consignor needs a VAT No. or a tax number on their client page. Without one the e-invoice of the statement is **Blocked**.
+> Ein gewerblicher Einlieferer braucht auf seiner Kundenseite eine USt-IdNr. oder eine Steuernummer. Ohne sie ist die E-Rechnung der Abrechnung **Gesperrt**.
 
-A statement on which no lot was sold has no e-invoice; it is flagged in the list.
+Eine Abrechnung, auf der kein Los verkauft wurde, hat keine E-Rechnung; sie wird in der Liste markiert.

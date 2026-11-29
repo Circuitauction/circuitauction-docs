@@ -1,41 +1,41 @@
 <!-- i18n source=e-invoices/client-data.md sha=13fc462a2780 -->
-# Client Data for E-Invoices
+# Kundendaten für E-Rechnungen
 
-An e-invoice names the customer in a way a computer can read. Three fields on the client page, next to **VAT No.**, hold what it needs. They show only when the e-invoice feature is switched on.
+Eine E-Rechnung nennt den Kunden so, dass ein Computer es lesen kann. Drei Felder auf der Kundenseite, neben **USt-IdNr.**, enthalten, was dafür nötig ist. Sie erscheinen nur, wenn die E-Rechnung eingeschaltet ist.
 
-| Field | What it is for |
+| Feld | Wofür |
 | :--- | :--- |
-| **VAT No.** | The VAT identification number of the client, for example `DE123456789`. It is written in the e-invoice, and it is required for a business buyer in another EU country. |
-| **Tax number** | The German tax number (Steuernummer) of a client who has no VAT No., for example `12/345/67890`. |
-| **E-invoice customer type** | **Automatic**, **Private** or **Business**. See below. |
-| **Invoice e-mail** | The address written inside the e-invoice as the customer's invoice address, when it is not the client's main e-mail. |
+| **USt-IdNr.** | Die Umsatzsteuer-Identifikationsnummer des Kunden, zum Beispiel `DE123456789`. Sie steht in der E-Rechnung und ist für einen Geschäftskunden in einem anderen EU-Land erforderlich. |
+| **Steuernummer** | Die deutsche Steuernummer eines Kunden ohne USt-IdNr., zum Beispiel `12/345/67890`. |
+| **E-Rechnung Kundentyp** | **Automatisch**, **Privat** oder **Unternehmen**. Siehe unten. |
+| **Rechnungs-E-Mail** | Die Adresse, die in der E-Rechnung als Rechnungsadresse des Kunden steht, wenn sie nicht die Haupt-E-Mail des Kunden ist. |
 
-![The VAT No. of a client and the three e-invoice fields under it](../../assets/screenshots/einvoice-client-fields.png)
+![Die USt-IdNr. eines Kunden und darunter die drei Felder für E-Rechnungen](../../assets/screenshots/einvoice-client-fields.png)
 
-A tax number typed in the **VAT No.** field is recognised: it is used as the tax number and never sent as a VAT No.
+Eine Steuernummer, die im Feld **USt-IdNr.** eingetragen ist, wird erkannt: Sie wird als Steuernummer verwendet und nie als USt-IdNr. übermittelt.
 
-## Business or private
+## Unternehmen oder privat
 
-Every invoice gets an e-invoice. Whether the client is a business decides one thing: what happens when the e-invoice fails its check.
+Jede Rechnung erhält eine E-Rechnung. Ob der Kunde ein Unternehmen ist, entscheidet nur eines: was geschieht, wenn die E-Rechnung ihre Prüfung nicht besteht.
 
-* For a **German business**, the invoice is **Blocked** and cannot be sent by e-mail until it is corrected.
-* For everyone else, the invoice is flagged **Invalid** and can still be sent as a normal PDF.
+* Bei einem **deutschen Unternehmen** ist die Rechnung **Gesperrt** und kann nicht per E-Mail verschickt werden, bis sie korrigiert ist.
+* Bei allen anderen wird die Rechnung als **Ungültig** markiert und kann weiterhin als normales PDF verschickt werden.
 
-With **Automatic**, a client is a business when one of these is true:
+Mit **Automatisch** ist ein Kunde ein Unternehmen, wenn eines davon zutrifft:
 
-* the client has a VAT No.;
-* the client has a tax number;
-* the tax type of the client is a dealer type.
+* der Kunde hat eine USt-IdNr.;
+* der Kunde hat eine Steuernummer;
+* der Steuertyp des Kunden ist ein Händlertyp.
 
-Choose **Business** or **Private** to decide yourself, for example for a company that has not given its number yet, or a collector who has a VAT No. but buys privately.
+Wählen Sie **Unternehmen** oder **Privat**, um selbst zu entscheiden, zum Beispiel für eine Firma, die ihre Nummer noch nicht mitgeteilt hat, oder für einen Sammler, der eine USt-IdNr. hat, aber privat kauft.
 
-## Clients with missing data
+## Kunden mit fehlenden Daten
 
-From 2027 a German business customer has to be able to receive invoices electronically. Each needs:
+Ab 2027 muss ein deutscher Geschäftskunde Rechnungen elektronisch empfangen können. Jeder braucht:
 
-* an e-mail address;
-* a VAT No. or a tax number.
+* eine E-Mail-Adresse;
+* eine USt-IdNr. oder eine Steuernummer.
 
-Circuit Auction support can give you the list of the German business clients who miss one or the other, as a spreadsheet, so that you can complete them before the first sale of the year.
+Der Support von Circuit Auction kann Ihnen die Liste der deutschen Geschäftskunden, denen das eine oder das andere fehlt, als Tabelle geben, damit Sie sie vor der ersten Auktion des Jahres ergänzen können.
 
-The same goes for business consignors: the e-invoice of a consignment statement is written in the consignor's name and needs their VAT No. or tax number.
+Dasselbe gilt für gewerbliche Einlieferer: Die E-Rechnung einer Einlieferungsabrechnung wird im Namen des Einlieferers geschrieben und braucht dessen USt-IdNr. oder Steuernummer.

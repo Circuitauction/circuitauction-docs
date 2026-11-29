@@ -1,51 +1,51 @@
 <!-- i18n source=e-invoices/e-invoices-tab.md sha=11455098d01b -->
-# The E-Invoices Tab
+# Der Tab E-Rechnungen
 
-The **Export Accounting** page has a tab **E-Invoices**. It lists every e-invoice that was issued and is the place to find the ones that need attention and to export them. The tab shows only when the e-invoice feature is switched on.
+Die Seite **Buchhaltung exportieren** hat einen Tab **E-Rechnungen**. Er listet jede ausgestellte E-Rechnung. Hier finden Sie die, die Aufmerksamkeit brauchen, und hier exportieren Sie sie. Der Tab erscheint nur, wenn die E-Rechnung eingeschaltet ist.
 
-![The E-Invoices tab: the filters, the count by status and the list of e-invoices of the sale](../../assets/screenshots/einvoices-tab.png)
+![Der Tab E-Rechnungen: die Filter, die Anzahl je Status und die Liste der E-Rechnungen der Auktion](../../assets/screenshots/einvoices-tab.png)
 
-## The list
+## Die Liste
 
-Each line is one e-invoice:
+Jede Zeile ist eine E-Rechnung:
 
-| Column | Meaning |
+| Spalte | Bedeutung |
 | :--- | :--- |
-| **Number** | The invoice or statement number. Click it to open the invoice, the credit note or the statement. |
-| **Type** | Invoice, Credit note, Corrected invoice or Self-billing (a consignment statement). |
-| **Recipient** | The customer, and whether they are a domestic business, a domestic private client, an EU business or a foreign client. |
-| **Issue date** | The date of the invoice. |
-| **Status** | See [Statuses](/de/e-invoices/issuing-and-sending.md#statuses). |
-| **Delivered** | The date the e-invoice left the house, if it did. |
-| **Files** | **PDF** and **XML**. |
-| **Report** | The errors and warnings of the check. |
+| **Nummer** | Die Rechnungs- oder Abrechnungsnummer. Ein Klick öffnet die Rechnung, die Stornorechnung oder die Abrechnung. |
+| **Art** | Rechnung, Stornorechnung, Korrigierte Rechnung oder Gutschrift (Selbstfakturierung), also eine Einlieferungsabrechnung. |
+| **Empfänger** | Der Kunde, und ob er ein Unternehmen im Inland, ein Privatkunde im Inland, ein Unternehmen in der EU oder ein Kunde im Ausland ist. |
+| **Rechnungsdatum** | Das Datum der Rechnung. |
+| **Status** | Siehe [Status](/de/e-invoices/issuing-and-sending.md#status). |
+| **Zugestellt** | Das Datum, an dem die E-Rechnung das Haus verlassen hat, falls schon geschehen. |
+| **Dateien** | **PDF** und **XML**. |
+| **Prüfbericht** | Die Fehler und Warnungen der Prüfung. |
 
-**Retry** shows on a line whose status is **Failed**.
+**Erneut versuchen** erscheint in einer Zeile mit dem Status **Fehlgeschlagen**.
 
-Superseded e-invoices are hidden. Choose the status **Superseded** in the filter to see them.
+Ersetzte E-Rechnungen sind ausgeblendet. Wählen Sie im Filter den Status **Ersetzt**, um sie zu sehen.
 
-## Filters
+## Filter
 
-* **Number**
-* **Type**
+* **Nummer**
+* **Art**
 * **Status**
-* **Issue date**, from and to
-* **Current sale only**, ticked when you open the tab
+* **Rechnungsdatum**, von und bis
+* **Nur aktuelle Auktion**, beim Öffnen des Tabs angehakt
 
-Above the list, a line counts the e-invoices by status. Click a count to see only those: this is the quickest way to find the **Blocked** and **Invalid** ones after a sale.
+Über der Liste zählt eine Zeile die E-Rechnungen je Status. Ein Klick auf eine Zahl zeigt nur diese: So finden Sie nach einer Auktion am schnellsten die **gesperrten** und **ungültigen**.
 
-## Export ZIP
+## ZIP exportieren
 
-**Export ZIP** builds one file with the PDF and the XML of every e-invoice of the list, each named after its invoice number. It is meant for your archive and for your accountant.
+**ZIP exportieren** erstellt eine Datei mit dem PDF und dem XML jeder E-Rechnung der Liste, jeweils nach der Rechnungsnummer benannt. Sie ist für Ihr Archiv und für Ihre Buchhaltung gedacht.
 
-* Limit the list first: to the current sale, to an issue date, or to a number. The button is greyed out otherwise.
-* The export runs in the background. The download link appears in the notifications when it is ready.
-* **The exported e-invoices are marked as delivered.** Their invoices can no longer be reopened. Export once the invoices of the sale are final.
+* Grenzen Sie die Liste zuerst ein: auf die aktuelle Auktion, auf ein Rechnungsdatum oder auf eine Nummer. Sonst ist die Schaltfläche ausgegraut.
+* Der Export läuft im Hintergrund. Der Download-Link erscheint in den Benachrichtigungen, sobald er fertig ist.
+* **Die exportierten E-Rechnungen werden als zugestellt markiert.** Ihre Rechnungen können nicht mehr geöffnet werden. Exportieren Sie, wenn die Rechnungen der Auktion endgültig sind.
 
-## Keeping the e-invoices
+## Aufbewahrung der E-Rechnungen
 
-E-invoices have to be kept, unchanged, for at least eight years. Circuit Auction keeps every e-invoice it issued and never changes or deletes one. The ZIP export gives you your own copy.
+E-Rechnungen müssen mindestens acht Jahre lang unverändert aufbewahrt werden. Circuit Auction bewahrt jede ausgestellte E-Rechnung auf und ändert oder löscht keine. Der ZIP-Export gibt Ihnen Ihre eigene Kopie.
 
-## Automatic archiving
+## Automatische Archivierung
 
-An archive or accounting system can fetch the e-invoices by itself, by number or by date, without anyone clicking **Export ZIP**. It needs a user of its own with the role **einvoice archiver**. A document fetched this way is marked as delivered. Ask Circuit Auction support to set it up.
+Ein Archiv- oder Buchhaltungssystem kann die E-Rechnungen selbst abholen, nach Nummer oder nach Datum, ohne dass jemand **ZIP exportieren** anklickt. Es braucht dafür einen eigenen Benutzer mit der Rolle **einvoice archiver**. Ein so abgeholtes Dokument wird als zugestellt markiert. Der Support von Circuit Auction richtet das für Sie ein.

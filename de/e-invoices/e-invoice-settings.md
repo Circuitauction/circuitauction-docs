@@ -1,42 +1,42 @@
 <!-- i18n source=e-invoices/e-invoice-settings.md sha=31af4b3de800 -->
-# E-Invoice Settings
+# Einstellungen für E-Rechnungen
 
-The **E-Invoice** tab of the Server Settings holds what every e-invoice needs to know about the auction house. It shows once Circuit Auction has switched the module on for your site.
+Der Tab **E-Invoice** der Server Settings enthält, was jede E-Rechnung über das Auktionshaus wissen muss. Er erscheint, sobald Circuit Auction das Modul für Ihre Installation eingeschaltet hat. Die Einstellungsseite ist auf Englisch; die Namen der Felder stehen hier deshalb so, wie sie dort erscheinen.
 
-![The E-Invoice tab of the Server Settings with the details of the auction house](../../assets/screenshots/einvoice-settings.png)
+![Der Tab E-Invoice der Server Settings mit den Angaben zum Auktionshaus](../../assets/screenshots/einvoice-settings.png)
 
-## Switching it on
+## Einschalten
 
-| Setting | Meaning |
+| Einstellung | Bedeutung |
 | :--- | :--- |
-| **Issue e-invoices** | When ticked, every invoice, credit note and business consignment statement that is finished from now on gets an e-invoice. Untick it and invoices are sent as plain PDFs again; the e-invoices already issued are kept. |
-| **Refuse to e-mail an invalid e-invoice to a domestic business customer** | Ticked by default. An invoice whose e-invoice failed its check cannot be e-mailed to a German business. Leave it ticked: such an invoice is not a valid invoice. |
+| **Issue e-invoices** | Wenn angehakt, erhält jede Rechnung, Stornorechnung und gewerbliche Einlieferungsabrechnung, die von nun an fertiggestellt wird, eine E-Rechnung. Ohne Haken werden Rechnungen wieder als einfache PDFs verschickt; die bereits ausgestellten E-Rechnungen bleiben erhalten. |
+| **Refuse to e-mail an invalid e-invoice to a domestic business customer** | Standardmäßig angehakt. Eine Rechnung, deren E-Rechnung die Prüfung nicht bestanden hat, kann nicht per E-Mail an ein deutsches Unternehmen verschickt werden. Lassen Sie den Haken gesetzt: Eine solche Rechnung ist keine gültige Rechnung. |
 
-Fill in the rest of the tab before you tick **Issue e-invoices**.
+Füllen Sie den Rest des Tabs aus, bevor Sie **Issue e-invoices** anhaken.
 
-## The auction house
+## Das Auktionshaus
 
-These are written in every e-invoice as the seller:
+Diese Angaben stehen in jeder E-Rechnung als Verkäufer:
 
-* **Legal name**, **Street and number**, **Postcode**, **City**, **Country code** (`DE`)
-* **VAT ID** and **Tax number**. At least one is required: without it every e-invoice fails its check.
-* **Contact name**, **Contact phone**, **Contact e-mail**
-* **IBAN**, **BIC**, **Account holder**: the account the customer pays into
+* **Legal name** (Firmenname), **Street and number** (Straße und Hausnummer), **Postcode** (Postleitzahl), **City** (Ort), **Country code** (Ländercode, `DE`)
+* **VAT ID** (USt-IdNr.) und **Tax number** (Steuernummer). Mindestens eine ist erforderlich: Ohne sie besteht keine E-Rechnung die Prüfung.
+* **Contact name**, **Contact phone**, **Contact e-mail**: der Ansprechpartner
+* **IBAN**, **BIC**, **Account holder** (Kontoinhaber): das Konto, auf das der Kunde zahlt
 
-## Payment and dates
+## Zahlung und Daten
 
-| Setting | Meaning |
+| Einstellung | Bedeutung |
 | :--- | :--- |
-| **Days until an invoice is due** | The due date written in the e-invoice: the invoice date plus this number of days. |
-| **Payment terms text** | One line about your payment terms. |
-| **Date of performance** | **Auction date**, the default, or **Invoice date**. German invoices have to state when the goods or the service were supplied. |
-| **Reference to the terms of sale** | A line added to the note of every e-invoice, for example "Es gelten unsere Versteigerungsbedingungen". |
+| **Days until an invoice is due** | Das Fälligkeitsdatum in der E-Rechnung: das Rechnungsdatum plus diese Anzahl Tage. |
+| **Payment terms text** | Eine Zeile zu Ihren Zahlungsbedingungen. |
+| **Date of performance** | Das Leistungsdatum: **Auction date** (Auktionsdatum, die Voreinstellung) oder **Invoice date** (Rechnungsdatum). Deutsche Rechnungen müssen angeben, wann die Ware geliefert oder die Leistung erbracht wurde. |
+| **Reference to the terms of sale** | Eine Zeile, die dem Hinweis jeder E-Rechnung hinzugefügt wird, zum Beispiel „Es gelten unsere Versteigerungsbedingungen“. |
 
-## VAT wording
+## Wortlaut zur Umsatzsteuer
 
-| Setting | Meaning |
+| Einstellung | Bedeutung |
 | :--- | :--- |
-| **Exemption text of lots of private consignors** | The reason printed in the e-invoice for a hammer price without VAT, when the lot is not sold under the margin scheme. Ask your tax adviser for the wording. |
-| **VAT category overrides** | For Circuit Auction support. It changes how a kind of line is described for VAT in the e-invoice, after advice from your tax adviser. Leave it empty. |
+| **Exemption text of lots of private consignors** | Der Grund, der in der E-Rechnung für einen Zuschlag ohne Umsatzsteuer steht, wenn das Los nicht differenzbesteuert verkauft wird. Fragen Sie Ihren Steuerberater nach dem Wortlaut. |
+| **VAT category overrides** | Für den Support von Circuit Auction. Ändert, wie eine Art von Position in der E-Rechnung umsatzsteuerlich beschrieben wird, nach Rücksprache mit Ihrem Steuerberater. Lassen Sie das Feld leer. |
 
-The VAT charged on an invoice is not set here. The e-invoice describes the VAT the invoice already shows; it never changes an amount.
+Die Umsatzsteuer, die auf einer Rechnung berechnet wird, wird nicht hier eingestellt. Die E-Rechnung beschreibt die Umsatzsteuer, die die Rechnung bereits ausweist; sie ändert nie einen Betrag.

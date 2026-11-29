@@ -1,52 +1,52 @@
 <!-- i18n source=e-invoices/README.md sha=405957a22097 -->
-# E-Invoices (ZUGFeRD)
+# E-Rechnungen (ZUGFeRD)
 
-For auction houses in Germany. From 1 January 2027 an invoice to a German business customer has to be an **e-invoice**: a document a computer can read, in the European format EN 16931. A plain PDF is then no longer a valid invoice for these customers.
+Für Auktionshäuser in Deutschland. Ab dem 1. Januar 2027 muss eine Rechnung an einen deutschen Geschäftskunden eine **E-Rechnung** sein: ein Dokument, das ein Computer lesen kann, im europäischen Format EN 16931. Ein einfaches PDF ist für diese Kunden dann keine gültige Rechnung mehr.
 
-Circuit Auction issues e-invoices in the **ZUGFeRD** format (also called Factur-X): the invoice stays a PDF that anyone can open and print, and the same file carries the invoice a second time as data (XML) for the customer's accounting software. The data part is the legal original.
+Circuit Auction stellt E-Rechnungen im Format **ZUGFeRD** aus (auch Factur-X genannt): Die Rechnung bleibt ein PDF, das jeder öffnen und drucken kann, und dieselbe Datei enthält die Rechnung ein zweites Mal als Daten (XML) für die Buchhaltungssoftware des Kunden. Der Datenteil ist das rechtliche Original.
 
-The feature is an optional module, switched on per site. When it is switched off, nothing described here shows in the backoffice and invoices are sent as before.
+Die Funktion ist ein optionales Modul und wird je Installation eingeschaltet. Ist sie ausgeschaltet, erscheint im Backoffice nichts von dem, was hier beschrieben ist, und Rechnungen werden wie bisher verschickt.
 
-## What becomes an e-invoice
+## Was zur E-Rechnung wird
 
-| Document | E-invoice |
+| Dokument | E-Rechnung |
 | :--- | :--- |
-| **Bidder invoice** | Yes, for every buyer: business or private, in Germany or abroad. |
-| **Credit note** | Yes. It names the invoice it corrects. |
-| **Consignment statement of a business consignor** | Yes, as one document under the statement number. See [Consignment statements](/e-invoices/issuing-and-sending.md#consignment-statements). |
-| **Consignment statement of a private consignor** | No. The statement is sent as a PDF, as before. |
-| Pro-forma invoices, payment reminders, statements of account | No. They are not invoices. |
+| **Käuferrechnung** | Ja, für jeden Käufer: Unternehmen oder privat, in Deutschland oder im Ausland. |
+| **Stornorechnung** | Ja. Sie nennt die Rechnung, die sie korrigiert. |
+| **Einlieferungsabrechnung eines gewerblichen Einlieferers** | Ja, als ein Dokument unter der Abrechnungsnummer. Siehe [Einlieferungsabrechnungen](/de/e-invoices/issuing-and-sending.md#einlieferungsabrechnungen). |
+| **Einlieferungsabrechnung eines privaten Einlieferers** | Nein. Die Abrechnung wird wie bisher als PDF verschickt. |
+| Proforma-Rechnungen, Zahlungserinnerungen, Kontoauszüge | Nein. Das sind keine Rechnungen. |
 
-The law asks for an e-invoice only for German business customers. The other buyers get one too, so that every invoice leaves the house the same way.
+Das Gesetz verlangt die E-Rechnung nur für deutsche Geschäftskunden. Die anderen Käufer erhalten sie ebenfalls, damit jede Rechnung das Haus auf demselben Weg verlässt.
 
-## Where to find it
+## Wo Sie es finden
 
-* **On an invoice, a credit note and a consignment statement:** a box shows the e-invoice, its status and its two files. See [Issuing and Sending](/e-invoices/issuing-and-sending.md).
-* **On a client:** the tax number, the customer type and the invoice e-mail. See [Client Data for E-Invoices](/e-invoices/client-data.md).
-* **On the Export Accounting page:** the **E-Invoices** tab lists every e-invoice and exports them as a ZIP. See [The E-Invoices Tab](/e-invoices/e-invoices-tab.md).
-* **Settings:** see [E-Invoice Settings](/e-invoices/e-invoice-settings.md).
+* **Auf einer Rechnung, einer Stornorechnung und einer Einlieferungsabrechnung:** Ein Feld zeigt die E-Rechnung, ihren Status und ihre beiden Dateien. Siehe [Ausstellen und Versenden](/de/e-invoices/issuing-and-sending.md).
+* **Auf einem Kunden:** die Steuernummer, der Kundentyp und die Rechnungs-E-Mail. Siehe [Kundendaten für E-Rechnungen](/de/e-invoices/client-data.md).
+* **Auf der Seite Buchhaltung exportieren:** Der Tab **E-Rechnungen** listet jede E-Rechnung und exportiert sie als ZIP. Siehe [Der Tab E-Rechnungen](/de/e-invoices/e-invoices-tab.md).
+* **Einstellungen:** siehe [Einstellungen für E-Rechnungen](/de/e-invoices/e-invoice-settings.md).
 
-## Key ideas
+## Wichtige Begriffe
 
-| Term | Meaning |
+| Begriff | Bedeutung |
 | :--- | :--- |
-| **E-invoice** | An invoice as structured data in the European format EN 16931. |
-| **ZUGFeRD / Factur-X** | A PDF with the e-invoice data inside it. One file per invoice. |
-| **XML** | The data part of the e-invoice. It can be downloaded on its own for an accounting system. |
-| **Issued** | The e-invoice is created when the invoice is **finished**. From then on it is kept unchanged. |
-| **Validation** | Each e-invoice is checked against the official rules when it is issued. The result is its status. |
-| **Delivered** | The e-invoice has left the house: sent by e-mail, exported, fetched by the archive, or the invoice was locked. |
-| **Self-billing** | The consignment statement of a business consignor: the house issues the invoice in the consignor's name ("Gutschrift"). |
+| **E-Rechnung** | Eine Rechnung als strukturierte Daten im europäischen Format EN 16931. |
+| **ZUGFeRD / Factur-X** | Ein PDF, das die Daten der E-Rechnung enthält. Eine Datei je Rechnung. |
+| **XML** | Der Datenteil der E-Rechnung. Er lässt sich für ein Buchhaltungssystem einzeln herunterladen. |
+| **Ausgestellt** | Die E-Rechnung entsteht, wenn die Rechnung **Fertig** ist. Von da an bleibt sie unverändert. |
+| **Prüfung** | Jede E-Rechnung wird beim Ausstellen gegen die offiziellen Regeln geprüft. Das Ergebnis ist ihr Status. |
+| **Zugestellt** | Die E-Rechnung hat das Haus verlassen: per E-Mail verschickt, exportiert, vom Archiv abgeholt, oder die Rechnung wurde gesperrt. |
+| **Gutschrift (Selbstfakturierung)** | Die Einlieferungsabrechnung eines gewerblichen Einlieferers: Das Haus stellt die Rechnung im Namen des Einlieferers aus. |
 
-## The usual flow
+## Der übliche Ablauf
 
-1. You finish an invoice, as today. The invoice gets its number.
-2. A moment later the e-invoice is issued and checked. The box on the invoice shows **Valid**.
-3. You send the invoice by e-mail, as today. The attachment is now the ZUGFeRD PDF.
-4. The e-invoice is marked **Delivered**. The invoice can no longer be reopened; a mistake is corrected with **Cancel and reissue**.
-5. At the end of the sale or the month, the accountant exports the e-invoices as a ZIP from the [E-Invoices tab](/e-invoices/e-invoices-tab.md).
+1. Sie stellen eine Rechnung fertig, wie heute. Die Rechnung erhält ihre Nummer.
+2. Einen Moment später wird die E-Rechnung ausgestellt und geprüft. Das Feld auf der Rechnung zeigt **Gültig**.
+3. Sie verschicken die Rechnung per E-Mail, wie heute. Der Anhang ist jetzt das ZUGFeRD-PDF.
+4. Die E-Rechnung wird als **Zugestellt** markiert. Die Rechnung kann nicht mehr geöffnet werden; ein Fehler wird mit **Stornieren und neu ausstellen** korrigiert.
+5. Am Ende der Auktion oder des Monats exportiert die Buchhaltung die E-Rechnungen als ZIP im [Tab E-Rechnungen](/de/e-invoices/e-invoices-tab.md).
 
-## Before you switch it on
+## Bevor Sie es einschalten
 
-* Fill in the [E-Invoice settings](/e-invoices/e-invoice-settings.md): the legal name, address, VAT No. and bank account of the auction house.
-* Check your business clients: each needs an e-mail address, and a VAT No. or a tax number. See [Client Data for E-Invoices](/e-invoices/client-data.md#clients-with-missing-data).
+* Füllen Sie die [Einstellungen für E-Rechnungen](/de/e-invoices/e-invoice-settings.md) aus: Firmenname, Adresse, USt-IdNr. und Bankverbindung des Auktionshauses.
+* Prüfen Sie Ihre Geschäftskunden: Jeder braucht eine E-Mail-Adresse und eine USt-IdNr. oder eine Steuernummer. Siehe [Kundendaten für E-Rechnungen](/de/e-invoices/client-data.md#kunden-mit-fehlenden-daten).
