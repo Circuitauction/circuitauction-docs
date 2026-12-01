@@ -4,6 +4,8 @@ Upcoming release. Version 3.7 brings FFL compliance for auction houses that sell
 
 Version 3.7 also adds **email campaigns**: one email sent to every client of a list, in the language of each client, with its results per client: delivered, opened, clicked or bounced.
 
+Version 3.7 also lets you **import the items of one consignment** from a sheet, on the consignment page.
+
 Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoice to a German business customer has to be an e-invoice, and Circuit Auction issues every invoice in the ZUGFeRD format, a PDF that carries the invoice as data.
 
 ## FFL (Firearms)
@@ -65,6 +67,7 @@ See [FFL Shipments](../ffl/ffl-shipments.md).
 <video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Download the video</a>.</video>
 
 - Firearm lots are logged in the bound book from the consignment (**Log in bound book**), or automatically when the consignment is marked received.
+- The firearm lots of a consignment can be loaded from a sheet first: see [Import items on the consignment page](#import-items-on-the-consignment-page).
 - They are logged out when the carrier scans the parcel, or at a pickup with the Form 4473 reference.
 - Each lot shows its inventory state; the items list has a new **Inventory (FFL)** column and filter.
 - A new **FFL bound book** page lists every line and what needs attention: failed lines, lines pending for more than a day, lots that left but are still in the book, lots not logged in, and labelled parcels the carrier never scanned.
@@ -74,6 +77,17 @@ See [The Bound Book](../ffl/bound-book.md).
 ### Settings
 
 A new **FFL** tab in the Server Settings holds the connection to EZ (off, dry run, live or demo), the times of the daily checks, the buyer request emails and the house's own licence. See [FFL Settings](../ffl/ffl-settings.md).
+
+## Import items on the consignment page
+
+The consignment page has a new **Import items** tab: load the items of that consignment from a Google Sheet or a CSV file, the way the sale's **Item Import** does for a whole sale.
+
+- The sheet needs **no consignment or consignor column**: every row becomes an item of the consignment you are on, in its sale. The import never creates a consignment or a client.
+- Each consignment has **its own import and its own results table**. Several consignments of one sale can each be loaded from their own sheet, and the row ids of a sheet only have to be unique within that consignment.
+- The same actions as on the sale: **Queue import items** (new rows only), **Queue failed import items**, **Queue update All items data**, and **Load Results** with the reason of each failed row.
+- A consignment with no sale yet can be loaded; its items are created without a sale.
+
+See [Items of a Consignment](../data-migration/items-consignment.md).
 
 ## E-Invoices for Germany (ZUGFeRD)
 

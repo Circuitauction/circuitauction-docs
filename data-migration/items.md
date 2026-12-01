@@ -38,6 +38,8 @@ This is the main item importer. It creates new item nodes from a CSV / Google Sh
 
    {% hint style="info" %}
    The **Item Import** page has tabs for the related per-sale imports that share this flow: **Items** (this page), [Catalogs](items-catalogs.md), [Dimensions](items-dimensions.md) and [Sold Results](items-sold-result.md). Each tab has its own URL / file input, queue buttons and results table, plus a **Help** link to its page in this documentation.
+
+   To load the items of a single consignment, with no `_consignment` column in the sheet, use the **Import items** tab of the consignment page: see [Items of a Consignment](items-consignment.md).
    {% endhint %}
 
 3. Click **Queue import items** (see **2**) to start the import.

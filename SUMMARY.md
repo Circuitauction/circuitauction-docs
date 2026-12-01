@@ -52,6 +52,7 @@
   * [Under extension worflow](items/under-extension-worflow.md)
 * [Data Migration](data-migration/README.md)
   * [Items (Self-Service)](data-migration/items.md)
+  * [Items of a Consignment](data-migration/items-consignment.md)
   * [Items Update](data-migration/items-update.md)
   * [Items Sold Result](data-migration/items-sold-result.md)
   * [Item Catalogs](data-migration/items-catalogs.md)

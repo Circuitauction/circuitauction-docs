@@ -28,6 +28,7 @@ https://docs.google.com/spreadsheets/d/<SPREADSHEET_ID>/export?format=csv&gid=<S
 | Handler | Purpose |
 |---|---|
 | [Items (Self-Service)](items.md) | Import new items in bulk, auto-create consignment and consignor when needed. |
+| [Items of a Consignment](items-consignment.md) | Import the items of one consignment from its page; the sheet needs no consignment column. |
 | [Items Update](items-update.md) | Update existing items by `nid`, `_internal_id` or by lot. Will not create new items. |
 | [Items Sold Result](items-sold-result.md) | Import sold prices and winning bidders, creates item history records. |
 | [Item Catalogs](items-catalogs.md) | Attach catalog references (multifield) to existing items. |
