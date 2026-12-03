@@ -157,6 +157,21 @@ Tutorial videos: rendered with the circuit-video MCP, then uploaded under fixed 
 `ffl-shipments-ffl-view`, `ffl-morning-validation`, `ffl-bound-book`; `ffl-full-flow` is
 rendered with that project id), which are the S3 folders the pages link to.
 
+Their videos are embedded in `email-campaigns/email-preferences.md`, `automatic-campaign.md`, the
+section *From the clients list* of `create-and-send-a-campaign.md`, and the 3.7 release notes
+(English narration, also on the German pages).
+
+The three later specs (`email-preferences`, `automatic-campaign`, `bulk-email-campaign`) also
+need `server/scripts/demo/seed-email-campaigns-automatic.php`, run on the demo database after the
+first seed: the template *Lots chosen for you*, the automatic draft *Stamps: lots for you* (sale
+792, with its lots chosen) and the email preferences of William Brown (client 12).
+
+Recording against demo while the site uses another database: the local `settings.ddev.php` serves
+any request whose User-Agent contains `CircuitDemoDb` from the `demo` database, and
+`cypress.tutorial.config.js` sets the User-Agent from `TUTORIAL_USER_AGENT` (in `cypress.env.json`
+or `--env`). Add both `BACKEND_URL` and `TUTORIAL_USER_AGENT` to `cypress.env.json` for the time
+of a render, and run `drush` on demo with `CIRCUIT_SIMPLETEST_DB=demo`.
+
 ## 2. Authentication for headless captures
 
 Get a token and seed it **before the app boots** (the login form is not needed):

@@ -53,7 +53,9 @@
   * [Overview](email-campaigns/README.md)
   * [Lists of Clients](email-campaigns/mailing-lists.md)
   * [Create and Send a Campaign](email-campaigns/create-and-send-a-campaign.md)
+  * [Automatic Campaign for a Sale](email-campaigns/automatic-campaign.md)
   * [Campaign Results](email-campaigns/campaign-results.md)
+  * [Email Preferences and Unsubscribe](email-campaigns/email-preferences.md)
 
 * **Items**
   * [Overview](items/README.md)

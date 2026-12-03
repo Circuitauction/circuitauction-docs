@@ -37,4 +37,6 @@ A campaign is made of three things you already know:
 - Emails leave in small batches, so a large campaign takes a while: about an hour and a half for 50,000 clients. You can follow the progress on the campaign page and pause it at any time.
 - Invoices, statements and the other emails of the system are not campaigns and are sent as before.
 - **Demo and test sites never email your clients.** On such a site a campaign only reaches the addresses of your own team; the other clients are shown as skipped, with the reason *Not allowed on a test site*.
-- Sending a campaign to your clients from your live site is switched on together with the unsubscribe page, which lets a client stop one type of email. Until then you can prepare campaigns and send test emails.
+- Every campaign email carries an **unsubscribe link**, and a client can stop one type of email or all of them. See [Email Preferences and Unsubscribe](email-preferences.md).
+- An email sent from the batch actions of the **Clients** list to ten clients or more is sent as a campaign. See [From the clients list](create-and-send-a-campaign.md#from-the-clients-list).
+- An **automatic campaign** sends each client the lots of a sale that suit them. See [Automatic Campaign for a Sale](automatic-campaign.md).

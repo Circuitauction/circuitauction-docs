@@ -1,7 +1,7 @@
-<!-- i18n source=tutorials/address-export.md sha=6dde140ee46e -->
-# Adressexport
+<!-- i18n source=tutorials/address-export.md sha=fa4eafa548f6 -->
+# Adress-/ Mailinglisten
 
-Über den Adressexport erstellt das Auktionshaus Versandlisten genehmigter Kunden. Dieses kurze Video ist ein geführter Rundgang durch den Adressexport.
+Über **Adress-/ Mailinglisten** (früher *Adressexport*) erstellt das Auktionshaus Listen genehmigter Kunden, für einen Postversand oder für eine [E-Mail-Kampagne](/de/email-campaigns/README.md). Dieses kurze Video ist ein geführter Rundgang durch den Reiter **Exporte**; es wurde aufgenommen, bevor die Seite ihre Reiter **Kundenliste** und **E-Mail-Kampagnen** erhielt.
 
 <video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour-de/final.mp4">Download the video</a>.</video>
 
@@ -10,6 +10,8 @@
 1. Nur genehmigte Kunden werden exportiert. Der blaue Hinweis sorgt dafür, dass niemand an eine ungeprüfte Adresse verschickt.
 2. Mit **Aus früherem Export duplizieren** können Sie von einer früheren Liste ausgehen. Die Schaltfläche bleibt inaktiv, bis Sie einen Export auswählen.
 3. Unter **Create New Export** legen Sie Adresstyp, Titel und optionale Kundenfilter fest.
-4. **Export History** listet jede Liste, die bereits erstellt wurde. Öffnen Sie eine, um ihre Adressen zu prüfen.
+4. **Export History** listet jede Liste, die bereits erstellt wurde. Klicken Sie auf den Titel einer Liste, um ihre Kunden im Reiter **Kundenliste** zu sehen.
 
 Siehe auch [Kunden freigeben](/de/client/how-to-approve-a-client.md).
+
+Siehe auch [Kundenlisten](/de/email-campaigns/mailing-lists.md).

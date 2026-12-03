@@ -31,7 +31,7 @@
     * [Auswertungen](/de/tutorials/reports.md)
     * [Zuschlag nach Sessionen](/de/tutorials/accounting-reports.md)
     * [Kundenberichte](/de/tutorials/clients-reports.md)
-    * [Adressexport](/de/tutorials/address-export.md)
+    * [Adress-/ Mailinglisten](/de/tutorials/address-export.md)
     * [Support-Tickets](/de/tutorials/support-tickets.md)
     * [Dokumentation](/de/tutorials/documentation.md)
 
@@ -47,6 +47,14 @@
   * [Gebot für einen Kunden abgeben](/de/client/how-to-place-a-bid-for-a-client.md)
   * [Gebote eines Kunden anzeigen](/de/client/how-to-view-clients-bids.md)
   * [Gebotsbericht an einen Kunden senden](/de/client/how-to-send-a-bidding-report-to-a-client.md)
+
+* **E-Mail-Kampagnen**
+  * [Übersicht](/de/email-campaigns/README.md)
+  * [Kundenlisten](/de/email-campaigns/mailing-lists.md)
+  * [Kampagne erstellen und senden](/de/email-campaigns/create-and-send-a-campaign.md)
+  * [Automatische Kampagne für eine Auktion](/de/email-campaigns/automatic-campaign.md)
+  * [Kampagnenergebnisse](/de/email-campaigns/campaign-results.md)
+  * [E-Mail-Einstellungen und Abmeldung](/de/email-campaigns/email-preferences.md)
 
 * **Lose**
   * [Übersicht](/de/items/README.md)
@@ -169,6 +177,7 @@
 
 * **Release-Notes**
   * [Übersicht](/de/release-notes/README.md)
+  * [Version 3.7](/de/release-notes/version-3.7.md)
   * [Version 3.6](/de/release-notes/version-3.6.md)
   * [Version 3.5](/de/release-notes/version-3.5.md)
   * [Version 3.4](/de/release-notes/version-3.4.md)

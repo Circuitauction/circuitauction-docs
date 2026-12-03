@@ -4,13 +4,14 @@ A list is a saved selection of clients. You build it once, with filters, and use
 
 <video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Download the video</a>.</video>
 
-The page has three tabs:
+The page has four tabs:
 
 | Tab | What you do there |
 | :--- | :--- |
 | **Exports** | Create a list and see every list that was built. |
 | **Client list** | See the clients of one list, add or remove a client. |
 | **Email campaigns** | See the campaigns sent to a list and create a new one. |
+| **Automatic campaign** | Prepare a campaign in which each client gets the lots of a sale that suit them. See [Automatic Campaign for a Sale](automatic-campaign.md). |
 
 ## Create a list
 

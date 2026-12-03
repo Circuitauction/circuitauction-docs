@@ -211,19 +211,63 @@ An address that bounced, and a client who marked an email as spam, are left out 
 
 See [Campaign Results](../email-campaigns/campaign-results.md) and [What to do with bounces](../email-campaigns/campaign-results.md#what-to-do-with-bounces).
 
-### Emails per month
+### Units per month
 
-![The Email campaigns tab: the emails of the month, the list selector and the campaigns of the list](../assets/screenshots/email-campaigns-tab.png)
+![The Email campaigns tab: the units of the month, the list selector and the campaigns of the list](../assets/screenshots/email-campaigns-tab.png)
 
-Every account includes **1,000 emails per calendar month**; a paid plan raises the number. Every email counts, the test emails too.
+Email campaigns are counted in **units**. A unit is one client who received 1 to 10 campaign emails in a calendar month; 11 to 20 emails to the same client are 2 units, and so on. Test emails are not counted, and neither are invoices, statements and the other emails of the system.
 
-- **Emails this month**, at the top of the **Email campaigns** tab, shows how many emails were sent, how many are left and the limit of your plan. A draft repeats it under **Who receives it**.
-- A campaign larger than what is left cannot be sent now: schedule it for next month, send it to a smaller list, or ask Circuit Auction to raise your limit.
-- A campaign that is being sent when the limit is reached pauses itself, and can be resumed next month or once the limit is raised.
+- **Units this month**, at the top of the **Email campaigns** tab, shows the units used, the units included in your plan, the extra units, how many are left before sending stops, the clients emailed and the emails sent. A short text under the numbers explains the unit.
+- Every account includes **300 units a month**. A paid plan includes more, and lets you go over it: units above the plan are **extra units**, billed with the invoice of the following month.
+- Under the numbers you see your **plan** and its price, the units **projected** for the month at the current rate, the cost of the extra units so far with the **estimated bill**, and the **next plan**. When the next plan would cost less than your plan with its extra units, the page says so.
+- You get an email when your plan is used up, when sending stops at the limit, and when the next plan would cost less.
+- A draft shows how many units it adds before you send it, and tells you when sending it takes you over your plan.
+- A campaign that adds more units than are left cannot be sent now: schedule it for next month, send it to a smaller list, or ask Circuit Auction for a larger plan.
+- A campaign that is being sent when the limit is reached pauses itself, and can be resumed next month or with a larger plan.
+
+### Email preferences and unsubscribe
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
+
+A client now chooses which emails they receive, type by type, instead of one *Block emails* tick.
+
+- **Types of email.** The types a campaign can have (*Auction announcements*, *Catalogue online*, *Results*, *News and offers*, and any type you add) plus two for the emails the system sends by itself: **Operational notices** (the emails of the standard templates: outbid notices, payment reminders, shipment tracking and so on) and **Bid confirmations**.
+- **On the client page**, the block **Emails this client receives** lists the types with a tick each, and **Block all emails**. A change is saved at once, and **Changes** shows who changed what and when.
+- **Unsubscribe link.** Every campaign email ends with a link that opens the client's email preferences on your website, without a login. The client unticks what they do not want and clicks **Save**. Mail programs that show their own *Unsubscribe* button stop the type of that email in one click.
+- A client who stopped a type is skipped by the campaigns of that type, with the reason *Unsubscribed from this type of email*, and counted as unsubscribed on the campaign they clicked from.
+- Invoices, statements and the emails that give access to the account (registration, password, login) are always sent, unless the client blocked all emails.
+- **Open this client's unsubscribe page**, on the client page, shows the page the client sees. Use it on a demo client to check your website.
+
+See [Email Preferences and Unsubscribe](../email-campaigns/email-preferences.md).
+
+### Bulk email of the clients list as a campaign
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Download the video</a>.</video>
+
+An email sent from the batch actions of the **Clients** list to **ten clients or more** now goes out as an email campaign: it counts in your units, carries the unsubscribe link, skips the clients who do not want that type of email, and shows its results.
+
+- The form asks for the **type of email** and links to the campaign once it is sent.
+- A campaign cannot carry attachments: remove them and link the files in the text.
+- Fewer than ten clients, and the prints, work as before.
+
+See [From the clients list](../email-campaigns/create-and-send-a-campaign.md#from-the-clients-list).
+
+### Automatic campaign for a sale
+
+<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Download the video</a>.</video>
+
+A new tab **Automatic campaign** on **Address/ Mailing lists** prepares a campaign in which each client gets the lots of a sale that suit them.
+
+- Choose the sale, the clients (every approved client, or one of your lists), a campaign template, the type of email and the number of lots per email.
+- A lot suits a client when it is in a category they bought or bid in, and its price is close to what they usually pay there. A purchase counts twice a bid that did not win, and recent activity counts more than old activity.
+- Clients who never bought or bid can be left out, or receive the highlights of the sale: the lots tagged **Featured item**. The form tells you when the sale has no featured lot; these clients are then left out.
+- The tab only creates a **draft**. On its page you see each client with the lots chosen for them, **Show the email** displays the email of that client, and you send or schedule it with the usual buttons.
+- In the template, the token `@recommended-items` marks where the lots stand.
+
+See [Automatic Campaign for a Sale](../email-campaigns/automatic-campaign.md).
 
 ### Good to know
 
 - Campaigns are sent through a mail service of their own. Invoices, statements and the other emails of the system are sent as before.
 - **Demo and test sites never email your clients.** On such a site a campaign only reaches the addresses of your own team.
-- Sending a campaign to your clients from your live site is switched on together with the unsubscribe page, which lets a client stop one type of email. Until then you can prepare campaigns and send test emails.
 - Email campaigns are switched on per site by Circuit Auction, who also set up the sender address of your domain.
