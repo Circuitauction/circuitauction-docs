@@ -21,6 +21,8 @@ The page has four tabs:
 4. Choose the filters: tags to include or exclude, countries, zones, the language of the client, buyers or consignors of a sale, and so on.
 5. Click **Create a single export**. The list appears in **Export History** with the number of clients it holds.
 
+![The Exports tab: duplicate a previous export, create a new one, and the history of the lists](../assets/screenshots/mailing-lists-exports.png)
+
 To start from a list you already have, choose it under **Duplicate from a previous export**.
 
 Only approved clients are put on a list. See [How to Approve a Client](../client/how-to-approve-a-client.md).

@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/automatic-campaign.md sha=e1569fbaf121 -->
+<!-- i18n source=email-campaigns/automatic-campaign.md sha=0198fb00a648 -->
 # Automatische Kampagne für eine Auktion
 
 Eine automatische Kampagne sendet jedem Kunden die Lose einer Auktion, die zu ihm passen. Sie wählen die Auktion und die Kunden; das System wählt die Lose. Es bereitet nur einen **Entwurf** vor: Sie prüfen ihn und senden ihn selbst.
@@ -18,6 +18,8 @@ Schreiben Sie dafür eine Kampagnenvorlage. Siehe [E-Mail schreiben](/de/email-c
 5. Legen Sie **Lose pro E-Mail** fest, von 1 bis 6. Der Standardwert ist 3.
 6. Aktivieren Sie **Auch Kunden anschreiben, die nie gekauft oder geboten haben**, wenn diese von der Auktion erfahren sollen. Sie erhalten die Highlights der Auktion: die Lose, die Sie mit **Featured item** markiert haben. Ist das Kästchen nicht aktiviert, werden sie ausgelassen.
 7. Klicken Sie auf **Kampagnenentwurf erstellen**. Es wird nichts gesendet.
+
+![Der Tab Automatische Kampagne: die Auktion mit ihren Zahlen, wer sie erhält und wie die Lose gewählt werden](../../assets/screenshots/email-campaign-automatic.png)
 
 Die Kampagne öffnet sich mit dem Status *Lose werden gewählt*. Nach einem Moment wird sie zum **Entwurf**, und eine Zeile oben nennt, wie viele Kunden eigene Lose erhalten haben.
 

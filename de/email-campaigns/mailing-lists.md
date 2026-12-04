@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/mailing-lists.md sha=e30835610b17 -->
+<!-- i18n source=email-campaigns/mailing-lists.md sha=3cfbe21dad15 -->
 # Kundenlisten
 
 Eine Liste ist eine gespeicherte Auswahl von Kunden. Sie erstellen sie einmal, mit Filtern, und verwenden sie für eine Postsendung, für eine E-Mail-Kampagne oder für beides. Die Listen finden Sie auf der Seite **Adress-/ Mailinglisten**, unter **Kunden** im Hauptmenü.
@@ -21,6 +21,8 @@ Die Seite hat vier Tabs:
 3. Geben Sie der Liste einen Titel. Ohne Titel heißt sie *Kundenliste* mit dem Datum des Tages.
 4. Wählen Sie die Filter: Tags, die ein- oder ausgeschlossen werden, Länder, Zonen, die Sprache des Kunden, Käufer oder Einlieferer einer Auktion und so weiter.
 5. Klicken Sie auf **Einzelexport erstellen**. Die Liste erscheint in **Export History** mit der Anzahl der Kunden, die sie enthält.
+
+![Der Tab Exporte: einen früheren Export duplizieren, einen neuen erstellen und der Verlauf der Listen](../../assets/screenshots/mailing-lists-exports.png)
 
 Um von einer vorhandenen Liste auszugehen, wählen Sie sie unter **Aus früherem Export duplizieren** aus.
 

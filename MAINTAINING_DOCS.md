@@ -118,7 +118,7 @@ the three `email-campaigns` tutorials and the Email Campaigns help pages.
 
 Screenshots: `mailing-lists-client-list`, `email-campaigns-tab`, `email-templates-campaign-group`,
 `email-campaign-setup`, `email-campaign-preview-send`, `email-campaign-results`,
-`email-campaign-recipients`, captured with `client/cypress/docs-shots/email-campaigns.cy.js`
+`email-campaign-recipients`, `mailing-lists-exports`, `email-campaign-automatic`, captured with `client/cypress/docs-shots/email-campaigns.cy.js`
 (`npx cypress run --browser chrome --config-file cypress.docs.config.js --spec
 cypress/docs-shots/email-campaigns.cy.js`) at 1680×950, then copied from
 `client/cypress/screenshots/`. A later Cypress run empties that folder, so copy them at once.

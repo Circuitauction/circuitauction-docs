@@ -18,6 +18,8 @@ Write a campaign template for it. See [Write the email](create-and-send-a-campai
 6. Tick **Also email the clients who never bought or bid** if you want them to hear about the sale. They get the highlights of the sale: the lots you tagged **Featured item**. Unticked, they are left out.
 7. Click **Create the draft campaign**. Nothing is sent.
 
+![The Automatic campaign tab: the sale with its numbers, who receives it, and how the lots are chosen](../assets/screenshots/email-campaign-automatic.png)
+
 The campaign opens with the status *Choosing the lots*. After a moment it becomes a **Draft**, and a line at the top says how many clients got lots of their own.
 
 ## What the form tells you
