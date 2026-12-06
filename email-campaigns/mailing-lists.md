@@ -2,7 +2,7 @@
 
 A list is a saved selection of clients. You build it once, with filters, and use it for a mailing by post, for an email campaign, or both. Lists are on the **Address/ Mailing lists** page, under **Clients** in the main menu.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-mailing-lists/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-mailing-lists/final.mp4">Download the video</a>.</video>
 
 The page has four tabs:
 

@@ -2,7 +2,7 @@
 
 Sales by sessions holds the accounting reports that finance uses after the sale. This short video is a guided tour of them.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/accounting-reports-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/accounting-reports-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/accounting-reports-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/accounting-reports-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

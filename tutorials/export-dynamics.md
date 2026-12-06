@@ -2,7 +2,7 @@
 
 Export accounting is how invoices and consignment statements leave the backoffice for the finance system. This short video is a guided tour of it.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/export-dynamics-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/export-dynamics-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/export-dynamics-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/export-dynamics-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

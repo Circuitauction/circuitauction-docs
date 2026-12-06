@@ -3,7 +3,7 @@
 
 Das Dashboard ist die Startseite, die Sie nach der Anmeldung sehen. Es gibt einen Überblick über die aktuelle Auktion. Dieses kurze Video ist ein geführter Rundgang durch das Dashboard.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/dashboard-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/dashboard-tour-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/dashboard-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/dashboard-tour-de/final.mp4">Download the video</a>.</video>
 
 ## Was das Video zeigt
 

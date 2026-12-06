@@ -3,7 +3,7 @@
 
 Über **Adress-/ Mailinglisten** (früher *Adressexport*) erstellt das Auktionshaus Listen genehmigter Kunden, für einen Postversand oder für eine [E-Mail-Kampagne](/de/email-campaigns/README.md). Dieses kurze Video ist ein geführter Rundgang durch den Reiter **Exporte**; es wurde aufgenommen, bevor die Seite ihre Reiter **Kundenliste** und **E-Mail-Kampagnen** erhielt.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/address-export-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/address-export-tour-de/final.mp4">Download the video</a>.</video>
 
 ## Was das Video zeigt
 

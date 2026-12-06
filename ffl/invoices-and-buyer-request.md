@@ -4,7 +4,7 @@
 
 An invoice that holds a firearm lot shows an FFL box, and the lots that require an FFL carry an icon in the **Lot** column of the items table.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-invoice-dealer/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-invoice-dealer/final.mp4">Download the video</a>.</video>
 
 The box tells you where the invoice stands:
 

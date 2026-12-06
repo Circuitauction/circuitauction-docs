@@ -31,7 +31,7 @@ Prefer to watch? Six short videos cover the feature: [Tutorials: FFL (Firearms)]
 
 The video follows one rifle through the whole process, from its arrival at the auction house to the parcel leaving for the dealer.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-full-flow/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-full-flow/final.mp4">Download the video</a>.</video>
 
 1. A consignment with firearms arrives. Its firearm lots are [logged in the bound book](bound-book.md#logging-firearms-in).
 2. After the sale, the invoice of a buyer who won a firearm lot shows **FFL Required**. If the buyer has no valid dealer on file, the backoffice [emails them a request](invoices-and-buyer-request.md#the-request-to-the-buyer).

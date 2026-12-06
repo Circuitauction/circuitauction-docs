@@ -3,7 +3,7 @@
 
 Ab Version 3.5 funktioniert die Kundenseite wie ein kleines CRM. Alles, was mit einem Kunden geschehen ist, steht in einer **Zeitleiste**, die Unterlagen des Kunden liegen in einem Tab **Dokumente** mit Ablaufdaten, und Einlieferungsanfragen werden in der **Einlieferungs-Pipeline** vom ersten Kontakt bis zur angelegten Einlieferung verfolgt.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-client-crm-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-client-crm-de/final.mp4">Download the video</a>.</video>
 
 ## Die Tabs der Kundenseite
 

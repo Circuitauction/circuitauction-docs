@@ -3,7 +3,7 @@
 
 Öffnen Sie eine Kampagne, um zu sehen, was mit ihr geschehen ist: **Adress-/ Mailinglisten**, Tab **E-Mail-Kampagnen**, dann klicken Sie auf den Titel der Kampagne. Der Tab listet die Kampagnen mit ihrem Status und ihren wichtigsten Zahlen auf; wählen Sie **Alle Listen** in der Auswahl **Liste**, um die Kampagnen aller Listen zu sehen.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
 
 ![Die Seite einer gesendeten Kampagne: die Zahlen, die Öffnungen und Klicks im Zeitverlauf und die angeklickten Links](../../assets/screenshots/email-campaign-results.png)
 

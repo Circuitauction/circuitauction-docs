@@ -14,11 +14,11 @@ The FFL feature is an optional module, switched on per site. The full guide is i
 
 One firearm, from its arrival at the auction house to the parcel leaving for the dealer:
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-full-flow/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-full-flow/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-full-flow/final.mp4">Download the video</a>.</video>
 
 ### Dealer licences on the client
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-client-licences/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-client-licences/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-client-licences/final.mp4">Download the video</a>.</video>
 
 A new **FFL** tab on the client page lists the dealer licences the client may use, each with its status: *Valid*, *To review*, *Address not checked*, *Expired* or *Inactive*.
 
@@ -30,7 +30,7 @@ See [Dealer Licences](../ffl/dealer-licences.md).
 
 ### FFL box and firearm lots on the invoice
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-invoice-dealer/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-invoice-dealer/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-invoice-dealer/final.mp4">Download the video</a>.</video>
 
 - A lot whose **Type** is ticked **Requires FFL** is a firearm lot. It carries an icon in the lot column of the invoice.
 - The invoice shows an FFL box: the buyer's dealer, its status, and what is missing.
@@ -47,9 +47,9 @@ See [Invoices and the Buyer's Dealer](../ffl/invoices-and-buyer-request.md).
 
 ### FFL shipments
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-shipments-ffl-view/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-shipments-ffl-view/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-shipments-ffl-view/final.mp4">Download the video</a>.</video>
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-morning-validation/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-morning-validation/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-morning-validation/final.mp4">Download the video</a>.</video>
 
 - Firearm lots go in an **FFL shipment**, addressed to the dealer and never to the buyer. The other lots of the invoice, ammunition included, go in a normal shipment to the buyer.
 - Both shipments are created with the invoice, and the FFL box can create the ones that are missing.
@@ -64,7 +64,7 @@ See [FFL Shipments](../ffl/ffl-shipments.md).
 
 ### The bound book
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/ffl-bound-book/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ffl-bound-book/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ffl-bound-book/final.mp4">Download the video</a>.</video>
 
 - Firearm lots are logged in the bound book from the consignment (**Log in bound book**), or automatically when the consignment is marked received.
 - The firearm lots of a consignment can be loaded from a sheet first: see [Import items on the consignment page](#import-items-on-the-consignment-page).
@@ -148,7 +148,7 @@ Start with the [overview of email campaigns](../email-campaigns/README.md): what
 
 ### Address/ Mailing lists: one page, three tabs
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-mailing-lists/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-mailing-lists/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-mailing-lists/final.mp4">Download the video</a>.</video>
 
 ![The Client list tab: the list selector and the clients of the list with their email address](../assets/screenshots/mailing-lists-client-list.png)
 
@@ -170,7 +170,7 @@ See [Write the email](../email-campaigns/create-and-send-a-campaign.md#write-the
 
 ### Create a campaign and check who receives it
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-setup/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-setup/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-campaign-setup/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-campaign-setup/final.mp4">Download the video</a>.</video>
 
 ![A draft campaign: name, type of email, template, sender, and who receives it](../assets/screenshots/email-campaign-setup.png)
 
@@ -196,7 +196,7 @@ See [Preview and test](../email-campaigns/create-and-send-a-campaign.md#preview-
 
 ### Campaign results
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
 
 ![The page of a sent campaign: the numbers, the opens and clicks over time, and the links clicked](../assets/screenshots/email-campaign-results.png)
 
@@ -227,7 +227,7 @@ Email campaigns are counted in **units**. A unit is one client who received 1 to
 
 ### Email preferences and unsubscribe
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
 
 A client now chooses which emails they receive, type by type, instead of one *Block emails* tick.
 
@@ -242,7 +242,7 @@ See [Email Preferences and Unsubscribe](../email-campaigns/email-preferences.md)
 
 ### Bulk email of the clients list as a campaign
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Download the video</a>.</video>
 
 An email sent from the batch actions of the **Clients** list to **ten clients or more** now goes out as an email campaign: it counts in your units, carries the unsubscribe link, skips the clients who do not want that type of email, and shows its results.
 
@@ -254,7 +254,7 @@ See [From the clients list](../email-campaigns/create-and-send-a-campaign.md#fro
 
 ### Automatic campaign for a sale
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-automatic-campaign/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-automatic-campaign/final.mp4">Download the video</a>.</video>
 
 A new tab **Automatic campaign** on **Address/ Mailing lists** prepares a campaign in which each client gets the lots of a sale that suit them.
 

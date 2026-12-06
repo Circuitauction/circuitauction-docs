@@ -7,7 +7,7 @@ Kommendes Release. Version 3.5 konzentriert sich auf Auswertungen, die Kommunika
 
 ### Auction Timeline
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-auction-timeline-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-auction-timeline-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-auction-timeline-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-auction-timeline-de/final.mp4">Download the video</a>.</video>
 
 ![Die Seite Auction Timeline mit der Zusammenfassung der Session und der Zeitleiste der Auktion](../../assets/screenshots/release-3.5-auction-timeline.png)
 
@@ -21,7 +21,7 @@ Eine neue Seite **Auction Timeline** (Seitenleiste, unter Auswertungen) bietet e
 
 ### Neugestaltung der Kundenstatistik
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-statistics-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-statistics-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-client-statistics-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-client-statistics-de/final.mp4">Download the video</a>.</video>
 
 ![Der Tab Statistiken eines Kunden mit den Übersichtskarten, dem Diagramm der Gebotsaktivität und den Top-Kategorien](../../assets/screenshots/release-3.5-client-statistics.png)
 
@@ -35,7 +35,7 @@ Der Tab **Statistiken** auf der Kundenseite wurde neu gestaltet.
 
 ### Neugestaltung der Gebotsberichte
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-bids-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-bids-reports-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-bids-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-bids-reports-de/final.mp4">Download the video</a>.</video>
 
 ![Die Seite Gebotsberichte mit ihren Tabs und der Gebotsliste](../../assets/screenshots/release-3.5-bids-reports.png)
 
@@ -50,7 +50,7 @@ Die Seite **Bids reports** (Seitenleiste) wurde als Satz von Tabs neu aufgebaut,
 
 ### Neue Einlieferungsberichte
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-consignment-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-consignment-reports-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-consignment-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-consignment-reports-de/final.mp4">Download the video</a>.</video>
 
 ![Der Block Reports der Einlieferungsseite mit den Optionen Phase, Detail und Umfang des Einlieferer-Berichts](../../assets/screenshots/release-3.5-consignment-reports.png)
 
@@ -62,7 +62,7 @@ Die Einlieferungsseite bietet neue Berichtsaktionen:
 
 ### Buchhaltungsexport als CSV und XLSX
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-export-accounting-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-export-accounting-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-export-accounting-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-export-accounting-de/final.mp4">Download the video</a>.</video>
 
 ![Die Seite Export Accounting mit den Schaltflächen CSV und XLSX im Block Export](../../assets/screenshots/release-3.5-export-accounting.png)
 
@@ -70,7 +70,7 @@ Auf der Seite **Export Accounting** gibt es im Block Export jetzt die Schaltflä
 
 ### Auswertungen als integrierte Tabellen
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-embedded-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-embedded-reports-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-embedded-reports-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-embedded-reports-de/final.mp4">Download the video</a>.</video>
 
 Die Auswertungen, die bisher in einem eingebetteten Rahmen der alten Verwaltungsoberfläche geöffnet wurden, sind jetzt normale Backoffice-Tabellen, mit demselben Aussehen und denselben Bedienelementen wie die übrigen Listen. Der Inhalt der einzelnen Auswertungen ist unverändert.
 
@@ -96,7 +96,7 @@ Der Tab **Auction Protocol** benötigt eine ausgewählte Auktion und zeigt jetzt
 
 ### Kunden-CRM: Zeitleiste, Dokumente und Einlieferungs-Pipeline
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-client-crm-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-client-crm-de/final.mp4">Download the video</a>.</video>
 
 ![Der Tab Zeitleiste eines Kunden: Quellenfilter, Zeitraumauswahl und die nach Tagen gruppierten Einträge](../../assets/screenshots/client-crm-timeline.png)
 
@@ -116,7 +116,7 @@ Die Kundenseite funktioniert jetzt wie ein kleines CRM. Die vollständige Anleit
 
 ### Vorschau von E-Mail und PDF in den Sammelaktionen für Bestellungen
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-orders-preview-email-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-orders-preview-email-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-orders-preview-email-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-orders-preview-email-de/final.mp4">Download the video</a>.</video>
 
 ![Die Sammelaktionen der Rechnungsliste](../../assets/screenshots/release-3.5-orders-preview-email.png)
 
@@ -124,7 +124,7 @@ Im Block **Batch actions** der Seite Rechnungen zeigt die neue Schaltfläche **P
 
 ### Liste gesendeter E-Mails auf der Rechnungsseite
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-invoice-email-list-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-invoice-email-list-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-invoice-email-list-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-invoice-email-list-de/final.mp4">Download the video</a>.</video>
 
 ![Die Liste E-Mails und Dokumente am Ende der Rechnungsseite](../../assets/screenshots/release-3.5-invoice-email-list.png)
 
@@ -132,7 +132,7 @@ Jede Rechnungsseite endet jetzt mit einer Tabelle **Emails and Documents**, die 
 
 ### Editor für E-Mail-Vorlagen
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-email-templates-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-email-templates-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-email-templates-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-email-templates-de/final.mp4">Download the video</a>.</video>
 
 ![Die Seite E-Mail-Vorlagen mit der Vorlagenliste und dem Editor der ausgewählten Vorlage](../../assets/screenshots/release-3.5-email-templates.png)
 
@@ -145,7 +145,7 @@ Auf der neuen Seite **Email Templates** (Seitenleiste) können Sie alle globalen
 
 ### Automatische Zahlungserinnerungen für Rechnungen
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-payment-reminders-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-payment-reminders-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-payment-reminders-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-payment-reminders-de/final.mp4">Download the video</a>.</video>
 
 ![Die Einstellungen der Zahlungserinnerungen einer Auktion](../../assets/screenshots/release-3.5-payment-reminders.png)
 
@@ -158,7 +158,7 @@ Unbezahlte Rechnungen können jetzt automatisch in drei Stufen angemahnt werden:
 
 ### Adressaufkleber auf A4-Bögen drucken
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-address-sticker-sheet-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-address-sticker-sheet-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-address-sticker-sheet-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-address-sticker-sheet-de/final.mp4">Download the video</a>.</video>
 
 ![Die Sammelaktion Adressaufkleber der Kundenliste mit der Option Format](../../assets/screenshots/release-3.5-address-sticker-sheet.png)
 
@@ -168,7 +168,7 @@ In der Sammelaktion **Address sticker** auf der Seite Kunden bietet die Liste **
 
 ### Auf Aufgaben vom Typ "Ask about item" antworten
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-task-reply-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-task-reply-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-task-reply-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-task-reply-de/final.mp4">Download the video</a>.</video>
 
 ![Das Antwortfenster einer Aufgabe vom Typ "Ask about item" mit der E-Mail an den Kunden](../../assets/screenshots/release-3.5-task-reply.png)
 
@@ -181,7 +181,7 @@ Fragen, die Bieter zu einem Los senden, erscheinen unter [Aufgaben](/de/tasks.md
 
 ### Integrierte Support-Tickets
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-support-tickets-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-support-tickets-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-support-tickets-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-support-tickets-de/final.mp4">Download the video</a>.</video>
 
 ![Die Seite Support Tickets mit den Statuszählern und der Schaltfläche Create Bug report](../../assets/screenshots/release-3.5-support-tickets.png)
 
@@ -191,7 +191,7 @@ Eine neue Seite **Support-Tickets** (Seitenleiste und ein Verknüpfungssymbol in
 
 ### Import von HiBid-Geboten
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-hibid-import-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-hibid-import-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-hibid-import-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-hibid-import-de/final.mp4">Download the video</a>.</video>
 
 ![Der Tab HiBid Import der Auktion mit dem Datei-Upload und den Import-Schaltflächen](../../assets/screenshots/release-3.5-hibid-import.png)
 
@@ -204,7 +204,7 @@ Der Tab **Gebotsimport** der Auktionsseite bietet neben den vorhandenen Importen
 
 ### Auktion zurücksetzen und synchronisieren
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-reset-sale-sync-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-reset-sale-sync-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-reset-sale-sync-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-reset-sale-sync-de/final.mp4">Download the video</a>.</video>
 
 ![Die Auktionsseite mit der Schaltfläche Sale zurücksetzen und synchronisieren](../../assets/screenshots/release-3.5-reset-sale-sync.png)
 
@@ -214,7 +214,7 @@ Die neue Schaltfläche **Sale zurücksetzen und synchronisieren** auf der Auktio
 
 ### Zwei-Faktor-Authentifizierung mit einer Authenticator-App
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup-de/final.mp4">Download the video</a>.</video>
 
 ![Die Einrichtungsseite der Authenticator-App: QR-Code, manueller Schlüssel und das Feld für den ersten Code](../../assets/screenshots/authenticator-setup-page.png)
 
@@ -228,7 +228,7 @@ Für Mitarbeiter-Logins kann jetzt zusätzlich zum Passwort ein sechsstelliger C
 
 ### Dunkler Modus
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-dark-mode-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-dark-mode-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-dark-mode-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-dark-mode-de/final.mp4">Download the video</a>.</video>
 
 ![Die Kundenliste im dunklen Modus](../../assets/screenshots/release-3.5-dark-mode.png)
 
@@ -236,7 +236,7 @@ Ein Mond-Symbol in der oberen Leiste neben der Benachrichtigungsglocke schaltet 
 
 ### Gesundheitsmonitor des Bid-Servers
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-health-monitor-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-health-monitor-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-health-monitor-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-health-monitor-de/final.mp4">Download the video</a>.</video>
 
 ![Der Queue-Monitor der Gesundheitsseite des Bid-Servers](../../assets/screenshots/release-3.5-health-monitor.png)
 

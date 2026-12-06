@@ -2,7 +2,7 @@
 
 This one-minute video shows how to log in, check the Bid Server connection and choose the sale you work on.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/getting-started-logging-in/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/getting-started-logging-in/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/getting-started-logging-in/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/getting-started-logging-in/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

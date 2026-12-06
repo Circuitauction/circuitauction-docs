@@ -2,7 +2,7 @@
 
 Items is where every lot of a sale is managed. This short video is a guided tour of the items list and the item form.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/items-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/items-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/items-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/items-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

@@ -6,7 +6,7 @@ Upcoming release. Version 3.5 focuses on reporting, communication with clients, 
 
 ### Auction Timeline
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-auction-timeline/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-auction-timeline/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-auction-timeline/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-auction-timeline/final.mp4">Download the video</a>.</video>
 
 ![The Auction Timeline page with the session summary and the timeline of the sale](../assets/screenshots/release-3.5-auction-timeline.png)
 
@@ -20,7 +20,7 @@ A new **Auction Timeline** page (sidebar, under Reports) gives a retrospective v
 
 ### Client statistics redesign
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-statistics/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-statistics/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-client-statistics/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-client-statistics/final.mp4">Download the video</a>.</video>
 
 ![The Statistics tab of a client with the summary cards, the bidding activity chart and the top categories](../assets/screenshots/release-3.5-client-statistics.png)
 
@@ -34,7 +34,7 @@ The **Statistics** tab on the client page has been redesigned.
 
 ### Bids reports redesign
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-bids-reports/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-bids-reports/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-bids-reports/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-bids-reports/final.mp4">Download the video</a>.</video>
 
 ![The Bids reports page with its report tabs and the bids list](../assets/screenshots/release-3.5-bids-reports.png)
 
@@ -49,7 +49,7 @@ The **Bids reports** page (sidebar) has been rebuilt as a set of tabs, each with
 
 ### New consignment reports
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-consignment-reports/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-consignment-reports/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-consignment-reports/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-consignment-reports/final.mp4">Download the video</a>.</video>
 
 ![The Reports block of the consignment page with the Phase, Detail and Scope options of the consignor report](../assets/screenshots/release-3.5-consignment-reports.png)
 
@@ -61,7 +61,7 @@ The consignment page gained new report actions:
 
 ### Export accounting in CSV and XLSX
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-export-accounting/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-export-accounting/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-export-accounting/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-export-accounting/final.mp4">Download the video</a>.</video>
 
 ![The Export Accounting page with the CSV and XLSX buttons in the Export block](../assets/screenshots/release-3.5-export-accounting.png)
 
@@ -69,7 +69,7 @@ The **Export Accounting** page now has **CSV** and **XLSX** buttons in the Expor
 
 ### Reports as built-in tables
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-embedded-reports/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-embedded-reports/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-embedded-reports/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-embedded-reports/final.mp4">Download the video</a>.</video>
 
 The reports that used to open inside an embedded frame of the old admin interface are now regular backoffice tables, with the same look and controls as the other lists. The content of each report is unchanged.
 
@@ -95,7 +95,7 @@ The **Auction Protocol** tab needs a selected sale and now lists the newest mess
 
 ### Client CRM: timeline, documents and consignment pipeline
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-client-crm/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-client-crm/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-client-crm/final.mp4">Download the video</a>.</video>
 
 ![The Timeline tab of a client: source filters, period selector and the entries grouped by day](../assets/screenshots/client-crm-timeline.png)
 
@@ -115,7 +115,7 @@ The client page now works as a small CRM. See [Client CRM: Timeline, Documents a
 
 ### Preview email and PDF in orders batch actions
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-orders-preview-email/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-orders-preview-email/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-orders-preview-email/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-orders-preview-email/final.mp4">Download the video</a>.</video>
 
 ![The batch actions of the invoices list](../assets/screenshots/release-3.5-orders-preview-email.png)
 
@@ -123,7 +123,7 @@ In the **Batch actions** block of the Invoices page, a new **Preview email & PDF
 
 ### Sent email list on the invoice page
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-invoice-email-list/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-invoice-email-list/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-invoice-email-list/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-invoice-email-list/final.mp4">Download the video</a>.</video>
 
 ![The Emails and Documents list at the bottom of the invoice page](../assets/screenshots/release-3.5-invoice-email-list.png)
 
@@ -131,7 +131,7 @@ Each invoice page now ends with an **Emails and Documents** table listing every 
 
 ### Email template editor
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-email-templates/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-email-templates/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-email-templates/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-email-templates/final.mp4">Download the video</a>.</video>
 
 ![The Email Templates page with the list of templates and the editor of the selected template](../assets/screenshots/release-3.5-email-templates.png)
 
@@ -144,7 +144,7 @@ A new **Email Templates** page (sidebar) lets you view and edit every global ema
 
 ### Automatic invoice payment reminders
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-payment-reminders/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-payment-reminders/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-payment-reminders/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-payment-reminders/final.mp4">Download the video</a>.</video>
 
 ![The payment reminder settings of a sale](../assets/screenshots/release-3.5-payment-reminders.png)
 
@@ -157,7 +157,7 @@ Unpaid invoices can now be reminded automatically, in three steps: a **payment r
 
 ### Print address stickers on A4 sheets
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-address-sticker-sheet/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-address-sticker-sheet/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-address-sticker-sheet/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-address-sticker-sheet/final.mp4">Download the video</a>.</video>
 
 ![The Address sticker batch action of the clients list with the Format option](../assets/screenshots/release-3.5-address-sticker-sheet.png)
 
@@ -167,7 +167,7 @@ In the **Address sticker** batch action on the Clients page, the **Format** list
 
 ### Reply to "Ask about item" tasks
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-task-reply/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-task-reply/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-task-reply/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-task-reply/final.mp4">Download the video</a>.</video>
 
 ![The reply window of an "Ask about item" task with the email to the client](../assets/screenshots/release-3.5-task-reply.png)
 
@@ -180,7 +180,7 @@ Questions sent by bidders about a lot appear in [Tasks](../tasks.md) as *Ask abo
 
 ### Integrated support tickets
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-support-tickets/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-support-tickets/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-support-tickets/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-support-tickets/final.mp4">Download the video</a>.</video>
 
 ![The Support Tickets page with the status counters and the Create Bug report button](../assets/screenshots/release-3.5-support-tickets.png)
 
@@ -190,7 +190,7 @@ A new **Support Tickets** page (sidebar, and a shortcut icon in the top bar) lis
 
 ### HiBid bids import
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-hibid-import/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-hibid-import/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-hibid-import/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-hibid-import/final.mp4">Download the video</a>.</video>
 
 ![The HiBid Import tab of the sale with the file upload and the import buttons](../assets/screenshots/release-3.5-hibid-import.png)
 
@@ -203,7 +203,7 @@ The **Bids Import** tab of the sale page has a new **HiBid Import** next to the 
 
 ### Reset sale and sync
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-reset-sale-sync/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-reset-sale-sync/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-reset-sale-sync/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-reset-sale-sync/final.mp4">Download the video</a>.</video>
 
 ![The sale page with the Reset sale and sync button](../assets/screenshots/release-3.5-reset-sale-sync.png)
 
@@ -213,7 +213,7 @@ A new **Reset sale and sync** button on the sale page re-queues every lot in the
 
 ### Two-factor authentication with an authenticator app
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup/final.mp4">Download the video</a>.</video>
 
 ![The authenticator setup page: QR code, manual key and the field for the first code](../assets/screenshots/authenticator-setup-page.png)
 
@@ -227,7 +227,7 @@ Staff logins can now require a six-digit code from an authenticator app (Authy, 
 
 ### Dark mode
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-dark-mode/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-dark-mode/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-dark-mode/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-dark-mode/final.mp4">Download the video</a>.</video>
 
 ![The clients list in dark mode](../assets/screenshots/release-3.5-dark-mode.png)
 
@@ -235,7 +235,7 @@ A moon icon in the top bar, next to the notifications bell, switches the whole b
 
 ### Bid server health monitor
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-health-monitor/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-health-monitor/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-health-monitor/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-health-monitor/final.mp4">Download the video</a>.</video>
 
 ![The queue monitor of the bid server health page](../assets/screenshots/release-3.5-health-monitor.png)
 

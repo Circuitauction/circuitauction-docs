@@ -2,7 +2,7 @@
 
 From version 3.5 the backoffice can protect staff accounts with **two-factor authentication**: besides your username and password, every login asks for a six-digit code from an authenticator app on your phone, such as Authy, Google Authenticator or Microsoft Authenticator.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-authenticator-setup/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.5-authenticator-setup/final.mp4">Download the video</a>.</video>
 
 ## First login: set up the app
 

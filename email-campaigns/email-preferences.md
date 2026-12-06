@@ -2,7 +2,7 @@
 
 A client chooses which emails they receive, one type at a time. You see and change the choice on the client page; the client changes it through the unsubscribe link of any campaign email.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
 
 ## The types of email
 

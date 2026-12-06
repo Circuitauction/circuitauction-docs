@@ -2,7 +2,7 @@
 
 Bidding limit requests are how buyers ask for a higher bidding limit before they bid. This short video is a guided tour of the page.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/credit-requests-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/credit-requests-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/credit-requests-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/credit-requests-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

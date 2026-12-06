@@ -3,7 +3,7 @@
 
 Ein Kunde wählt, welche E-Mails er erhält, jeweils für eine Art. Sie sehen und ändern die Auswahl auf der Kundenseite; der Kunde ändert sie über den Abmeldelink jeder Kampagnen-E-Mail.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-email-preferences/final.mp4">Download the video</a>.</video>
 
 ## Die Arten von E-Mails
 

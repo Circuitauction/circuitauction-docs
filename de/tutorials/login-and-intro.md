@@ -3,7 +3,7 @@
 
 Dieses einminütige Video zeigt, wie Sie sich anmelden, die Bid-Server-Verbindung prüfen und die Auktion auswählen, an der Sie arbeiten.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/getting-started-logging-in-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/getting-started-logging-in-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/getting-started-logging-in-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/getting-started-logging-in-de/final.mp4">Download the video</a>.</video>
 
 ## Was das Video zeigt
 

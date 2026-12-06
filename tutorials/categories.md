@@ -2,7 +2,7 @@
 
 Categories are the lot categories used on the public catalogue. This short video is a guided tour of the category tree and its translations.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/categories-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/categories-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/categories-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/categories-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

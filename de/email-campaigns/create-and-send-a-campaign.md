@@ -1,7 +1,7 @@
 <!-- i18n source=email-campaigns/create-and-send-a-campaign.md sha=afafd0748f0c -->
 # Kampagne erstellen und senden
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-setup/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-setup/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-campaign-setup/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-campaign-setup/final.mp4">Download the video</a>.</video>
 
 ## E-Mail schreiben
 
@@ -74,7 +74,7 @@ Lesen Sie den Test in Ihrem E-Mail-Programm und klicken Sie auf seine Links, bev
 
 ## Aus der Kundenliste
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-bulk-email-campaign/final.mp4">Download the video</a>.</video>
 
 Eine E-Mail, die aus der Liste **Kunden** mit **Stapelaktionen** und **Massen-E-Mail** an **zehn oder mehr Kunden** gesendet wird, wird als Kampagne versendet.
 

@@ -2,7 +2,7 @@
 
 Phone bidder cards are printed by the clerks so that each phone bidder has a paddle for each session. This short video is a guided tour of the page.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/phone-bidder-cards-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/phone-bidder-cards-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/phone-bidder-cards-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/phone-bidder-cards-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

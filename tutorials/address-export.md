@@ -2,7 +2,7 @@
 
 **Address/ Mailing lists** (called *Address export* before) is how the auction house builds lists of approved clients, for a mailing by post or for an [email campaign](email-campaigns/README.md). This short video is a guided tour of the **Exports** tab; it was recorded before the page got its **Client list** and **Email campaigns** tabs.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/address-export-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/address-export-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/address-export-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

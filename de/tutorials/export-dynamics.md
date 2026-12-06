@@ -3,7 +3,7 @@
 
 Über Buchhaltung exportieren gelangen Rechnungen und Einlieferungsabrechnungen aus dem Backoffice in das Finanzsystem. Dieses kurze Video ist ein geführter Rundgang durch die Seite.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/export-dynamics-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/export-dynamics-tour-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/export-dynamics-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/export-dynamics-tour-de/final.mp4">Download the video</a>.</video>
 
 ## Was das Video zeigt
 

@@ -1144,7 +1144,7 @@ Expected: `<name>.timings.de.json` written, `lang=de`.
 - [ ] **Step 6: Render and upload, one at a time (Cypress runs must not overlap)**
 
 For each name: `render_tutorial(tutorial=<name>, lang="de", project_id="release-3.5-<name>-de", base_url="https://backoffice.ddev.site:9010", upload=true)`.
-Expected: `succeeded`, S3 key `openmontage/tutorials/release-3.5-<name>-de/final.mp4`; `curl -sI https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/release-3.5-<name>-de/final.mp4 | head -1` → `HTTP/1.1 200 OK`. Extract one frame per video and confirm German UI + German captions.
+Expected: `succeeded`, S3 key `openmontage/tutorials/release-3.5-<name>-de/final.mp4`; `curl -sI https://video.circuitauction.com/tutorials/release-3.5-<name>-de/final.mp4 | head -1` → `HTTP/1.1 200 OK`. Extract one frame per video and confirm German UI + German captions.
 
 For `auction-timeline`, repeat the bid-server preparation in `MAINTAINING_DOCS.md` §3 and the memory note (uid 1 mail swap to `robot@no-reply.com.test`, token domain fix) and restore uid 1 afterwards.
 

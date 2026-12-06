@@ -2,7 +2,7 @@
 
 An automatic campaign sends each client the lots of a sale that suit them. You choose the sale and the clients; the system chooses the lots. It only prepares a **draft**: you check it and send it yourself.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-automatic-campaign/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-automatic-campaign/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-automatic-campaign/final.mp4">Download the video</a>.</video>
 
 ## Before you start
 

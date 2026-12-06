@@ -3,7 +3,7 @@
 
 Aufgaben ist die To-do-Liste des Auktionshauses, mit Nachverfolgungen zu Auktionen und zu Kunden. Dieses kurze Video ist ein geführter Rundgang durch die Aufgaben.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/tasks-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/tasks-tour-de/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/tasks-tour-de/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/tasks-tour-de/final.mp4">Download the video</a>.</video>
 
 ## Was das Video zeigt
 

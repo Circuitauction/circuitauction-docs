@@ -2,7 +2,7 @@
 
 Invoices is where winning bids become bills. This short video is a guided tour of the invoices list and a single invoice.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/invoices-tour/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/invoices-tour/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/invoices-tour/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/invoices-tour/final.mp4">Download the video</a>.</video>
 
 ## What the video covers
 

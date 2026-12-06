@@ -2,7 +2,7 @@
 
 Open a campaign to see what happened to it: **Address/ Mailing lists**, tab **Email campaigns**, then click the title of the campaign. The tab lists the campaigns with their status and their main numbers; choose **All lists** in the **List** selector to see the campaigns of every list.
 
-<video class="release-video" controls preload="metadata" playsinline src="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://circuit-kubernetes.s3.eu-central-1.amazonaws.com/openmontage/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/email-campaigns-campaign-results/final.mp4">Download the video</a>.</video>
 
 ![The page of a sent campaign: the numbers, the opens and clicks over time, and the links clicked](../assets/screenshots/email-campaign-results.png)
 
