@@ -163,8 +163,9 @@ section *From the clients list* of `create-and-send-a-campaign.md`, and the 3.7 
 
 The three later specs (`email-preferences`, `automatic-campaign`, `bulk-email-campaign`) also
 need `server/scripts/demo/seed-email-campaigns-automatic.php`, run on the demo database after the
-first seed: the template *Lots chosen for you*, the automatic draft *Stamps: lots for you* (sale
-792, with its lots chosen) and the email preferences of William Brown (client 12).
+first seed: the automatic draft *Stamps: lots for you* (sale
+792, with its lots chosen) and the email preferences of William Brown (client 12). The draft uses the *Automatic campaign* template every site gets
+(`server_mail_update_7003`): run `drush updb` and drain the queue first, or the seed stops.
 
 Recording against demo while the site uses another database: the local `settings.ddev.php` serves
 any request whose User-Agent contains `CircuitDemoDb` from the `demo` database, and
