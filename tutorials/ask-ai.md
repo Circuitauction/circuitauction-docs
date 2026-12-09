@@ -50,7 +50,7 @@ More in [Finding things and actions](../ask-ai/actions.md).
 
 ## 8. Guided lessons
 
-The Train menu and the Sales lesson, step by step on the real screens.
+The Lessons window of the top bar (topics, search) and the sales list lesson, step by step on the real screens.
 
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Download the video</a>.</video>
 

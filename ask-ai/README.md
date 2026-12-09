@@ -31,7 +31,7 @@ Ask AI is switched on per backoffice by your administrator (Server Settings → 
 
 - [Asking questions](asking-questions.md): questions, sources, follow-ups, charts and the relationship graph.
 - [Finding things and actions](actions.md): opening records and filtered lists, actions you confirm, safety.
-- [Guided lessons](training.md): the Train menu.
+- [Guided lessons](training.md): the Lessons window of the top bar.
 - [Similar lots and AI cataloguing](similar-items.md): similar by meaning, suggestions for a client, writing a lot's text from its photos.
 - [The RAG Inspector](inspector.md): for administrators.
 - [Connecting Claude (MCP)](connect-claude.md): use your backoffice from Claude or another AI app.
