@@ -173,6 +173,33 @@ any request whose User-Agent contains `CircuitDemoDb` from the `demo` database, 
 or `--env`). Add both `BACKEND_URL` and `TUTORIAL_USER_AGENT` to `cypress.env.json` for the time
 of a render, and run `drush` on demo with `CIRCUIT_SIMPLETEST_DB=demo`.
 
+### Ask AI fixtures (recorded 2026-12-08)
+
+The Ask AI pages (`ask-ai/`) and their eleven videos (`tutorials/ask-ai.md`) use the demo
+database with the DDEV RAG stack of `circuitauction-backoffice` (RAG branch):
+
+- `ddev rag-enable --neo4j`, `ddev restart`, `ddev rag-configure` (it also turns on
+  `server_rag_site_filter`, so a Weaviate that still holds another site's objects answers from
+  demo only), then `ddev drush rag-ingest`, `ddev drush rggi` and `ddev drush rggi bid`.
+- Server Settings → Ai Agent: RAG on, agent on, rollout wave 4, charts on, Neo4j on, chat
+  provider *anthropic* (`claude-sonnet-5-5`); the OpenAI key for AI cataloguing.
+- Sale context: sale 858 "Memorabilia" (WWI militaria, 315 lots with photos, 27 sold). Its lot 62
+  was set to a 6,000 hammer (and its 220,000 floor bid to 6,000) so the charts are readable.
+- The Neo4j graph must hold demo only: if it was built from another database, delete every node
+  and run `rggi` + `rggi bid` again.
+
+Specs: `client/cypress/e2e-tutorials/ask-ai/` (helpers in `_askai.js`). The answers are written by
+a model, so the narration never quotes a figure. `ask-ai-actions` creates a *Payment approval
+required* task on John Johnson (client 9) on every run; remove it after a render with
+`ddev drush scr /var/www/html/server/scripts/demo/cleanup-ask-ai-tasks.php`. The others change
+nothing (the bulk email is cancelled, the AI cataloguing text is not accepted).
+
+Rendered with the circuit-video MCP under fixed project ids, which are the S3 folders the pages
+link to: `ask-ai-intro`, `ask-ai-sale-questions`, `ask-ai-charts`, `ask-ai-relationship-graph`,
+`ask-ai-find-and-open`, `ask-ai-actions`, `ask-ai-bulk-email`, `ask-ai-training`,
+`ask-ai-similar-items`, `ai-item-cataloguing`, `ask-ai-inspector`. As for the other renders,
+`cypress.env.json` needs `BACKEND_URL` and `BASE_URL` of the checkout for the time of the render.
+
 ## 2. Authentication for headless captures
 
 Get a token and seed it **before the app boots** (the login form is not needed):

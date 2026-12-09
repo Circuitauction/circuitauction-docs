@@ -9,6 +9,7 @@
 * Tutorials
   * [Login and intro](tutorials/login-and-intro.md)
   * [Shipping](tutorials/shipping.md)
+  * [Ask AI](tutorials/ask-ai.md)
   * Backoffice tours
     * [Login page](tutorials/login.md)
     * [Dashboard](tutorials/dashboard.md)
@@ -34,6 +35,13 @@
     * [Address export](tutorials/address-export.md)
     * [Support tickets](tutorials/support-tickets.md)
     * [Documentation](tutorials/documentation.md)
+* [Ask AI](ask-ai/README.md)
+  * [Asking questions](ask-ai/asking-questions.md)
+  * [Finding things and actions](ask-ai/actions.md)
+  * [Guided lessons](ask-ai/training.md)
+  * [Similar lots and AI cataloguing](ask-ai/similar-items.md)
+  * [The RAG Inspector](ask-ai/inspector.md)
+  * [Connecting Claude (MCP)](ask-ai/connect-claude.md)
 * [Clients](client/README.md)
   * [How to Create a Client](client/how-to-create-a-client.md)
   * [How to Find an Existing Client](client/how-to-find-an-existing-client.md)

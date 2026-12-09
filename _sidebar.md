@@ -9,6 +9,7 @@
 * **Tutorials**
   * [Login and intro](tutorials/login-and-intro.md)
   * [Shipping](tutorials/shipping.md)
+  * [Ask AI](tutorials/ask-ai.md)
   * [FFL (Firearms)](tutorials/ffl.md)
   * **Backoffice tours**
     * [Login page](tutorials/login.md)
@@ -35,6 +36,15 @@
     * [Address/ Mailing lists](tutorials/address-export.md)
     * [Support tickets](tutorials/support-tickets.md)
     * [Documentation](tutorials/documentation.md)
+
+* **Ask AI**
+  * [Overview](ask-ai/README.md)
+  * [Asking questions](ask-ai/asking-questions.md)
+  * [Finding things and actions](ask-ai/actions.md)
+  * [Guided lessons](ask-ai/training.md)
+  * [Similar lots and AI cataloguing](ask-ai/similar-items.md)
+  * [The RAG Inspector](ask-ai/inspector.md)
+  * [Connecting Claude (MCP)](ask-ai/connect-claude.md)
 
 * **Clients**
   * [Overview](client/README.md)
