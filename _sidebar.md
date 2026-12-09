@@ -148,6 +148,15 @@
   * [The E-Invoices Tab](e-invoices/e-invoices-tab.md)
   * [E-Invoice Settings](e-invoices/e-invoice-settings.md)
 
+* **Accounting**
+  * [Overview](accounting/README.md)
+  * [Bank Reconciliation](accounting/bank-reconciliation.md)
+  * [Loading a Bank Statement](accounting/bank-statement.md)
+  * [Bank Deposit Log and Card Payments](accounting/deposit-log-and-card-payments.md)
+  * [PayPal Import](accounting/paypal-import.md)
+  * [Export Accounting: QuickBooks and Avalara](accounting/export-accounting.md)
+  * [Accounting Settings](accounting/accounting-settings.md)
+
 * **Bids**
   * [Overview](bids/README.md)
   * [Bids Page](bids/bids-page.md)
@@ -198,6 +207,7 @@
 
 * **Release Notes**
   * [Overview](release-notes/README.md)
+  * [Version 3.8](release-notes/version-3.8.md)
   * [Version 3.7](release-notes/version-3.7.md)
   * [Version 3.6](release-notes/version-3.6.md)
   * [Version 3.5](release-notes/version-3.5.md)

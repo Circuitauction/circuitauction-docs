@@ -94,6 +94,34 @@ Screenshots: `einvoice-box-valid`, `einvoice-box-blocked`, `einvoice-box-stateme
 with `docsLang=en` and `docsLang=de`), and `einvoice-settings` (the Drupal settings tab, English
 only) with `client/cypress/docs-shots/einvoice-settings.cy.js`.
 
+### Accounting fixtures (seeded 2026-12-09)
+
+Seeded by `circuitauction-backoffice/server/scripts/demo/seed-accounting.php`
+(`ddev drush scr ../scripts/demo/seed-accounting.php`, safe to run again: it removes the payments
+it made, marked `[demo-accounting]` in their raw gateway answer, and its PayPal import first). Nothing
+is sent to Authorize.Net or PayPal. Used by the Accounting help pages.
+
+- **Sale 858 "Memorabilia"**: its invoices without a number get `678/1002` to `678/1007` (only the
+  number; 678/1001 of Michael Jones existed).
+- **Ten payments**, 12 Nov to 3 Dec 2026: a wire and an ACH of William Brown, a check and a wire of
+  Thomas Taylor, two checks of Serge Gainsbourg in the deposit `DEP-1201`, two cards of John Johnson
+  (authorized and cleared, pending settlement), a declined card and a card pending review of Test
+  User. Three are cleared.
+- **Settings**: bank accounts `CC, PAYPAL = Sales & Receipts 5756` / `* = Operating Account 1042`,
+  cut-off `2026-10-01`, shipping e-mail `shipping@demo-auctions.com`.
+- **PayPal import** `paypal-activity-demo-november.csv`, applied as admin on 23 Nov (Yoav Kremener,
+  $936).
+- **Files to load** (written by the seed in `server/scripts/demo/accounting/`):
+  `bank-statement-demo.csv` (4 lines matched, 2 with no payment) and `paypal-activity-demo.csv`
+  (2 to apply, 2 exceptions, 1 already recorded, 2 not payments). The spec only checks them: never
+  apply them, or the shots change.
+
+Screenshots: `import-accounting-filters`, `import-accounting-bank-reconciliation`,
+`import-accounting-bank-statement`, `import-accounting-deposit-log`, `import-accounting-card-payments`,
+`import-accounting-paypal-check`, `import-accounting-paypal-imports`, `import-accounting-paypal-reports`,
+captured with `client/cypress/docs-shots/accounting.cy.js` (command in its header). The Export
+Accounting page has no shots: the demo has neither the Avalara nor the QuickBooks export switched on.
+
 ### Email campaign fixtures (seeded 2026-11-29)
 
 Seeded by `circuitauction-backoffice/server/scripts/demo/seed-email-campaigns.php`
