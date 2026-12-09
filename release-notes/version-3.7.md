@@ -78,9 +78,17 @@ See [Similar Lots and AI Cataloguing](../ask-ai/similar-items.md).
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Download the video</a>.</video>
 
 - Administrators look after Ask AI on the new **RAG Inspector** page: the state of the services, how much of your data is indexed, the AI models in use, a playground that shows every step of an answer, the latest questions and actions, and the list of actions Ask AI can take.
-- Your backoffice can also be connected to Claude or another AI app that supports MCP. The app then answers questions about your data with the same rights and rules as Ask AI.
+See [The RAG Inspector](../ask-ai/inspector.md).
 
-See [The RAG Inspector](../ask-ai/inspector.md) and [Connecting Claude (MCP)](../ask-ai/connect-claude.md).
+### Claude, ChatGPT and Grok (MCP)
+
+Your backoffice can be connected to **Claude** (claude.ai, Claude Desktop, Claude Code), **ChatGPT** or **Grok** through MCP. You then ask the AI app you already use about your auction data, in a normal chat, and it answers from your records with links to them.
+
+- Add your backoffice's MCP address as a custom connector in the app, and sign in with your own backoffice user: the app only sees and does what you may.
+- Reading is the default. The app may also prepare actions when you allow it on the sign-in page, and run the ones that change data only when Circuit Auction allowed it for your site and you confirm each one.
+- Administrators see the MCP server and its tools on the **MCP** tab of the RAG Inspector.
+
+The step-by-step guide for each app is in [Connecting Claude, ChatGPT or Grok (MCP)](../ask-ai/mcp.md).
 
 ### Good to know
 
@@ -88,6 +96,17 @@ See [The RAG Inspector](../ask-ai/inspector.md) and [Connecting Claude (MCP)](..
 - Three permissions control it: **Use Ask AI**, **Use the Ask AI agent** (find records and prepare actions) and **Administer Ask AI** (the RAG Inspector).
 - Client emails, phone numbers and street addresses are never part of the text Ask AI searches; an address only counts by its city and country. Your administrator can let Ask AI look a client up by email.
 - The answers are written by an AI model: check the sources before you act on an important figure.
+
+## Suggested lots for a client
+
+The client page lists the lots of the selected sale that fit the client, best first, on its **Emails** tab: **Suggested lots in this sale**.
+
+- Each lot says why it is suggested: similar to a lot the client won or bid on, on their watch list, or in a category they buy in.
+- **Add to email** puts the lot's link to your website into the email below, ready to send.
+- With Ask AI on, lots that mean the same thing as the client's past lots are found too, even in another category (**AI** badge).
+- Every night, a tier A or B client with at least 3 matching lots in an upcoming sale gets a task **CRM: lot matches** that links to these suggestions.
+
+See [Suggested Lots](../client/suggested-lots.md).
 
 ## Lessons
 

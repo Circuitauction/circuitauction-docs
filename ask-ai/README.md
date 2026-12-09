@@ -34,6 +34,6 @@ Ask AI is switched on per backoffice by your administrator (Server Settings → 
 - [Guided lessons](training.md): the Lessons window of the top bar.
 - [Similar lots and AI cataloguing](similar-items.md): similar by meaning, suggestions for a client, writing a lot's text from its photos.
 - [The RAG Inspector](inspector.md): for administrators.
-- [Connecting Claude (MCP)](connect-claude.md): use your backoffice from Claude or another AI app.
+- [Connecting Claude, ChatGPT or Grok (MCP)](mcp.md): use your backoffice from Claude or another AI app.
 
 All the videos are on one page: [Tutorials → Ask AI](../tutorials/ask-ai.md).

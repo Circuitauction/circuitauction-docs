@@ -1,4 +1,4 @@
-<!-- i18n source=release-notes/version-3.7.md sha=ea038bc0e12f -->
+<!-- i18n source=release-notes/version-3.7.md sha=afccb2dafaf9 -->
 # Version 3.7
 
 > **Ask AI:** Wenden Sie sich an Circuit Auction, um diese Funktion freizuschalten. Für die verbrauchten KI-Tokens fallen zusätzliche Kosten an.
@@ -79,9 +79,17 @@ Siehe [Similar Lots and AI Cataloguing](/ask-ai/similar-items.md).
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Download the video</a>.</video>
 
 - Administratoren betreuen Ask AI auf der neuen Seite **RAG Inspector**: der Zustand der Dienste, wie viel Ihrer Daten indexiert ist, die verwendeten KI-Modelle, ein Playground, der jeden Schritt einer Antwort zeigt, die letzten Fragen und Aktionen und die Liste der Aktionen, die Ask AI ausführen kann.
-- Ihr Backoffice lässt sich außerdem mit Claude oder einer anderen KI-App verbinden, die MCP unterstützt. Die App beantwortet dann Fragen zu Ihren Daten mit denselben Rechten und Regeln wie Ask AI.
+Siehe [The RAG Inspector](/ask-ai/inspector.md).
 
-Siehe [The RAG Inspector](/ask-ai/inspector.md) und [Connecting Claude (MCP)](/ask-ai/connect-claude.md).
+### Claude, ChatGPT und Grok (MCP)
+
+Ihr Backoffice lässt sich über MCP mit **Claude** (claude.ai, Claude Desktop, Claude Code), **ChatGPT** oder **Grok** verbinden. Sie fragen dann die KI-App, die Sie ohnehin nutzen, in einem normalen Chat nach Ihren Auktionsdaten, und sie antwortet aus Ihren Datensätzen, mit Links dorthin.
+
+- Fügen Sie die MCP-Adresse Ihres Backoffice in der App als benutzerdefinierten Connector hinzu und melden Sie sich mit Ihrem eigenen Backoffice-Benutzer an: Die App sieht und tut nur, was Sie dürfen.
+- Standardmäßig wird nur gelesen. Die App darf außerdem Aktionen vorbereiten, wenn Sie das auf der Anmeldeseite erlauben, und Aktionen, die Daten ändern, nur ausführen, wenn Circuit Auction das für Ihre Website freigegeben hat und Sie jede einzeln bestätigen.
+- Administratoren sehen den MCP-Server und seine Werkzeuge im Reiter **MCP** des RAG Inspector.
+
+Die Schritt-für-Schritt-Anleitung für jede App finden Sie unter [Connecting Claude, ChatGPT or Grok (MCP)](/ask-ai/mcp.md) (auf Englisch).
 
 ### Gut zu wissen
 
@@ -89,6 +97,17 @@ Siehe [The RAG Inspector](/ask-ai/inspector.md) und [Connecting Claude (MCP)](/a
 - Drei Berechtigungen steuern es: **Use Ask AI**, **Use the Ask AI agent** (Datensätze finden und Aktionen vorbereiten) und **Administer Ask AI** (der RAG Inspector).
 - E-Mail-Adressen, Telefonnummern und Straßenadressen der Kunden sind nie Teil des Textes, den Ask AI durchsucht; eine Adresse zählt nur mit Stadt und Land. Ihr Administrator kann Ask AI erlauben, einen Kunden über seine E-Mail-Adresse zu finden.
 - Die Antworten schreibt ein KI-Modell: Prüfen Sie die Quellen, bevor Sie auf Grundlage einer wichtigen Zahl handeln.
+
+## Vorgeschlagene Lose für einen Kunden
+
+Die Kundenseite listet im Reiter **E-Mails** die Lose der gewählten Auktion, die zum Kunden passen, die besten zuerst: **Vorgeschlagene Lose in dieser Auktion**.
+
+- Jedes Los sagt, warum es vorgeschlagen wird: ähnlich einem Los, das der Kunde gewonnen oder auf das er geboten hat, auf seiner Merkliste oder in einer Kategorie, in der er kauft.
+- **Zur E-Mail hinzufügen** fügt den Link des Loses auf Ihrer Website in die E-Mail darunter ein, bereit zum Senden.
+- Mit Ask AI werden auch Lose gefunden, die dasselbe bedeuten wie die früheren Lose des Kunden, selbst in einer anderen Kategorie (Kennzeichen **AI**).
+- Jede Nacht erhält ein Kunde der Stufe A oder B mit mindestens 3 passenden Losen in einer kommenden Auktion eine Aufgabe **CRM: lot matches**, die auf diese Vorschläge verweist.
+
+Siehe [Suggested Lots](/client/suggested-lots.md) (auf Englisch).
 
 ## Lektionen
 

@@ -44,7 +44,7 @@
   * [Guided lessons](ask-ai/training.md)
   * [Similar lots and AI cataloguing](ask-ai/similar-items.md)
   * [The RAG Inspector](ask-ai/inspector.md)
-  * [Connecting Claude (MCP)](ask-ai/connect-claude.md)
+  * [Connecting Claude, ChatGPT or Grok (MCP)](ask-ai/mcp.md)
 
 * **Clients**
   * [Overview](client/README.md)
@@ -52,6 +52,7 @@
   * [How to Find an Existing Client](client/how-to-find-an-existing-client.md)
   * [Understanding the Client Page](client/understanding-client-page.md)
   * [Client CRM: Timeline, Documents and Consignment Pipeline](client/client-crm.md)
+  * [Suggested Lots](client/suggested-lots.md)
   * [How to Approve a Client](client/how-to-approve-a-client.md)
   * [How to Create a Bidder Number](client/how-to-create-bidder-number.md)
   * [How to Download the Phone Bidder Cards List](client/how-to-download-phone-bidder-cards-list.md)

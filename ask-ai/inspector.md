@@ -9,7 +9,7 @@ The **RAG Inspector**, in the menu, is where administrators look after Ask AI. I
 | **Status** | The services Ask AI uses and how much of your data is indexed. |
 | **Models** | Which AI model does each job: routing the question, writing the answer, charts, the graph, the agent. |
 | **Playground** | Ask a question and see every step the answer went through: the search, the records found, the final prompt. |
-| **MCP** | The connection for Claude and other AI apps (see [Connecting Claude](connect-claude.md)). |
+| **MCP** | The connection for Claude and other AI apps (see [Connecting Claude, ChatGPT or Grok](mcp.md)). |
 | **Agent activity** | The latest questions and actions, by user, with their timing. |
 | **Action catalog** | Every action Ask AI can take, with its level and risk. |
 | **Help coverage** | Which screens have a help article. |

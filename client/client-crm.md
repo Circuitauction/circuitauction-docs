@@ -103,7 +103,7 @@ It also creates follow-up tasks, at most one open task of each kind per client o
 | Task | Created when |
 | --- | --- |
 | CRM: lapsing client | A tier A or B client becomes cooling or lapsed. |
-| CRM: lot matches | A tier A or B client has at least 3 lots matching their interests in an upcoming sale. |
+| CRM: lot matches | A tier A or B client has at least 3 lots matching their interests in an upcoming sale. See [Suggested Lots](suggested-lots.md). |
 | CRM: post-sale offer | A new post-sale offer arrives on a lot. |
 | CRM: document expiring | A client document expires within 30 days. |
 | CRM: new enquiry | An enquiry arrives from the website. |

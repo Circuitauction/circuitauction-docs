@@ -6,7 +6,7 @@ On a lot, the **AI Catalog** tab has **Find similar**. It looks for lots that me
 
 ## Suggestions for a client
 
-Ask: "Which lots of the Memorabilia sale should I suggest to John Johnson?" Ask AI looks at what the client bought, bid on and is interested in, and answers with lot cards, best match first. Use the list for a call or a personal email.
+Ask: "Which lots of the Memorabilia sale should I suggest to John Johnson?" Ask AI looks at what the client bought, bid on and is interested in, and answers with lot cards, best match first. Use the list for a call or a personal email. The same lots are listed on the client's **Emails** tab: see [Suggested Lots](../client/suggested-lots.md).
 
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Download the video</a>.</video>
 
