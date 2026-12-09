@@ -32,6 +32,28 @@ Requests that touch many records, like a bulk email, are split into steps you ca
 
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Download the video</a>.</video>
 
+## In the Marketing & SEO dashboard
+
+The **Assistant** of the [Marketing & SEO dashboard](../release-notes/version-3.8.md#marketing--seo-dashboard), and Ask AI when you ask about marketing, know the dashboard's own actions. They follow the same rules: a plan first, then your confirmation for every step that changes something.
+
+| Ask for | What Ask AI does | Level |
+|---|---|---|
+| "Open the bidders section for the Memorabilia sale" | Opens a section of the dashboard for a sale. | 2 |
+| "Summarise the revenue section" | Gives the plain-English summary of a section: what changed, what to do next. | 2 |
+| "How many bidders registered so far?" | Compares the registrations of a sale with the comparison sale at the same number of days before its date. | 2 |
+| "How many underbidders of the last sale are there?" | Counts the clients of a win-back segment: underbidders of the last sale, last-sale bidders not registered yet, clients lapsed for 2 sales or more, interest matches. | 2 |
+| "Is the sale on track?" | Checks the pre-sale milestones: catalogue published, preview email, video, lot spotlights, viewing, absentee close. | 2 |
+| "Draft three posts about the top lots" | Writes social posts, an email or page text with AI and saves it as a **draft** in the content studio. | 3 |
+| "Schedule that post for Friday at 10" | Schedules a saved item to be published at a date and time. | 3 |
+| "Refresh the Search Console data" | Queues a refresh of one data source (at most once per source and day). | 3 |
+| "Propose a marketing plan for this sale" | Proposes targets (registrations, bidders, hammer, consignments) and the dates of the pre-sale milestones. | 3 |
+| "Change the opening hours on the contact page" | Proposes a text edit of one page of your website. | 3 |
+| "Publish it now" | Publishes a saved item to every enabled channel: Facebook, Instagram, YouTube, Google Business Profile, email. | 4 |
+| "Email the underbidders of the last sale" | Sends an email to every client of a win-back segment. | 4 |
+| "Open the pull request for that edit" | Opens a pull request on your website's repository; the site changes only when someone merges it. | 4 |
+
+Publishing, emailing a segment and site pull requests are level 4: they reach the public or your clients, so they need the highest level and always your confirmation.
+
 ## Safety
 
 - **Nothing runs without you**: a plan first, then your confirmation for every step that changes data.

@@ -4,6 +4,8 @@ Upcoming release. Version 3.8 brings the bank and PayPal side of accounting into
 
 The full guide is in the new [Accounting](../accounting/README.md) section.
 
+Version 3.8 also brings the **Marketing & SEO dashboard**: your sales, your website, search and social media in one place, with AI summaries, a content studio, sale plans and an assistant that can prepare and publish for you.
+
 ## Import Accounting
 
 **Import Accounting** is a new page of the sidebar, with five tabs. See [Accounting](../accounting/README.md).
@@ -63,3 +65,43 @@ See [Export Accounting: QuickBooks and Avalara](../accounting/export-accounting.
 ## Settings
 
 The **Bank reconciliation** section of the Server Settings: the cut-off date, the bank account of each payment method, the automatic exchange difference of the PayPal import, and the shipping address of the PayPal report. See [Accounting Settings](../accounting/accounting-settings.md).
+
+## Marketing & SEO dashboard
+
+> Contact Circuit Auction to enable this function. It is subject to extra costs for the AI tokens it uses.
+
+A new **Marketing** link in the sidebar opens the Marketing & SEO dashboard, a page of its own next to the backoffice. Everything is shown for one sale, chosen at the top, compared with an earlier sale.
+
+### The sections
+
+* **Overview**: registrations so far against the comparison sale at the same point, where the new registrants came from, and the pre-sale runway of the sale.
+* **Revenue**, **Bidders** and **Consignments**: hammer and sell-through, first-time and returning bidders, and the consignments coming in, with the **win-back segments** (underbidders of the last sale, last-sale bidders not registered yet, clients lapsed for 2 sales or more, interest matches) that open as a list of clients.
+* **Geo / local**: where your bidders and visitors are.
+* **User flow**, **Search position** and **Technical**: your website's traffic (Google Analytics), its positions on Google (Search Console and keyword tracking), and its speed and health (PageSpeed, Microsoft Clarity, nightly checks of the site).
+* **Social**: your Facebook, Instagram, YouTube and Google Business Profile accounts.
+* Each section has an **In plain English** summary written by AI: what changed, and what to do next.
+
+### Content studio and publishing
+
+* Write social posts, emails and page text about a sale and its lots with AI, and generate images; every text is a draft until you accept it.
+* Schedule an item, or publish it now, to Facebook, Instagram, YouTube, Google Business Profile and email. Links carry tracking tags, so registrations can be traced back to the post or email that brought them.
+
+### Sale plan and weekly digest
+
+* **Sale plan**: targets for registrations, bidders, hammer and consignments, proposed by AI from an earlier sale, and the eight milestones of the pre-sale runway (catalogue online, preview email, video, lot spotlights, viewing, absentee close...), checked by themselves where the backoffice can tell.
+* **Next actions**: what to do this week for the sale.
+* A **weekly digest** email sums up the week for the team.
+
+### Edit site
+
+Ask for a text change on a page of your website ("change the opening hours on the contact page"). AI proposes the edit, you check it, and it becomes a pull request on your website's repository: the site changes only when it is merged.
+
+### The Assistant
+
+The dashboard has its own Ask AI page, the **Assistant**, which knows the dashboard: open a section, explain a figure, draft a post, propose a plan, email a win-back segment. Changes always wait for your confirmation. See [In the Marketing & SEO dashboard](../ask-ai/actions.md#in-the-marketing--seo-dashboard).
+
+### Settings and permissions
+
+* **Server Settings → Marketing** switches the dashboard on and sets its nightly data refresh.
+* The **Settings** page of the dashboard connects the data sources and channels (Google Analytics, Search Console, Meta, YouTube, Google Business Profile, GitHub and others). Keys are kept encrypted and never shown again.
+* Two permissions: **View the Marketing & SEO dashboard**, and **Administer marketing connectors, keys and publishing** for the settings.
