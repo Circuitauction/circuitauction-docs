@@ -22,4 +22,4 @@ The settings are under Server Settings → **Ai Agent**:
 - **Enable the agent**: lets Ask AI find records and prepare actions, for users with the *Use the Ask AI agent* permission.
 - **Agent rollout wave**: how far the agent may go (see [Finding things and actions](actions.md#safety)).
 - **Generate charts** and **Neo4j relationship graphs**: the charts and the graph.
-- **Index client emails**: off by default. Client emails, phones and addresses are never used to build the search index.
+- **Index client emails**: off by default; on, Ask AI can look a client up by email. Emails, phone numbers and street addresses are never part of the text Ask AI searches.

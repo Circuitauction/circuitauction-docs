@@ -2,7 +2,7 @@
 
 ## Similar lots
 
-On a lot, the **AI Tools** tab has **Find similar**. It looks for lots that mean the same thing, not only lots with the same words: a camouflaged helmet finds other helmets and headgear, even when they are described differently. *Similar by meaning* lists them with their photos; **Add** builds a selection.
+On a lot, the **AI Catalog** tab has **Find similar**. It looks for lots that mean the same thing, not only lots with the same words: a camouflaged helmet finds other helmets and headgear, even when they are described differently. *Similar by meaning* lists them with their photos; **Add** builds a selection.
 
 ## Suggestions for a client
 
@@ -12,9 +12,9 @@ Ask: "Which lots of the Memorabilia sale should I suggest to John Johnson?" Ask 
 
 ## AI cataloguing
 
-The **AI Tools** tab of a lot also writes its catalogue text for you, from its photos and what the lot already says.
+The **AI Catalog** tab of a lot also writes its catalogue text for you, from its photos and what the lot already says.
 
-1. Click **Generate**. In a few seconds you get a title, a subtitle and a description, plus a suggested category, estimate and condition.
+1. Click **Generate with AI**. In a few seconds you get a title, a subtitle and a description, plus a suggested category, estimate and condition.
 2. Not quite right? Type what to change under a field ("shorter, start with the year") and click **Refine**. Every version is kept, so you can go back to an earlier one.
 3. Accept the fields one by one, or **Accept all**, then save the lot. Translations are further down the tab.
 

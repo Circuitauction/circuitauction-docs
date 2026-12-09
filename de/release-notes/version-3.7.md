@@ -1,5 +1,7 @@
-<!-- i18n source=release-notes/version-3.7.md sha=c06b40815416 -->
+<!-- i18n source=release-notes/version-3.7.md sha=ea038bc0e12f -->
 # Version 3.7
+
+> **Ask AI:** Wenden Sie sich an Circuit Auction, um diese Funktion freizuschalten. Für die verbrauchten KI-Tokens fallen zusätzliche Kosten an.
 
 Kommende Version. Version 3.7 bringt die FFL-Compliance für Auktionshäuser, die in den Vereinigten Staaten Schusswaffen verkaufen: Schusswaffen-Lose werden nur an einen lizenzierten Händler versendet, der Käufer benennt seinen Händler auf der Website, die Lizenz und die Adresse des Händlers werden geprüft, bevor ein Paket das Haus verlässt, und das Waffenbuch (Bound Book) des Hauses wird aktuell gehalten.
 
@@ -7,7 +9,100 @@ Version 3.7 bringt außerdem **E-Mail-Kampagnen**: eine E-Mail an alle Kunden ei
 
 Mit Version 3.7 können Sie außerdem **die Lose einer Einlieferung** aus einer Tabelle importieren, direkt auf der Einlieferungsseite.
 
+Version 3.7 bringt außerdem **Ask AI**, einen Assistenten in der oberen Leiste: Stellen Sie eine Frage in einfachen Worten zu Ihren Auktionsdaten oder zum Backoffice und erhalten Sie die Antwort mit ihren Quellen, einem Diagramm oder einem Graphen. Ask AI findet außerdem Datensätze, öffnet gefilterte Listen und bereitet Aktionen vor, die Sie bestätigen.
+
+Version 3.7 macht außerdem aus den geführten **Lektionen** einen ganzen Kurs: mehr als 80 Lektionen, nach Themen geordnet, in einem Fenster **Lektionen** der oberen Leiste, auf jeder Website.
+
 Version 3.7 bringt außerdem **E-Rechnungen für Deutschland**: Ab dem 1. Januar 2027 muss eine Rechnung an einen deutschen Geschäftskunden eine E-Rechnung sein, und Circuit Auction stellt jede Rechnung im Format ZUGFeRD aus, einem PDF, das die Rechnung als Daten enthält.
+
+## Ask AI
+
+> Wenden Sie sich an Circuit Auction, um Ask AI freizuschalten. Für die verbrauchten KI-Tokens fallen zusätzliche Kosten an.
+
+**Ask AI** in der oberen Leiste beantwortet Fragen zu Ihren eigenen Auktionsdaten und zur Bedienung des Backoffice. Es öffnet sich als Bereich auf der rechten Seite, sodass Ihre Seite sichtbar bleibt. Die vollständige Anleitung finden Sie unter [Ask AI](/ask-ai/README.md), alle Videos unter [Tutorials → Ask AI](/tutorials/ask-ai.md) (auf Englisch).
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-intro/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-intro/final.mp4">Download the video</a>.</video>
+
+### Fragen zu Ihren Daten
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-sale-questions/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-sale-questions/final.mp4">Download the video</a>.</video>
+
+- Fragen Sie in einfachen Worten: „Welche Lose der Auktion Memorabilia wurden am teuersten verkauft?“, „Welche Rechnungen haben einen offenen Betrag?“, „Welche Kunden interessieren sich für China?“.
+- Ask AI kennt Ihre Lose, Auktionen und Sessions, Rechnungen und Zahlungen, Kunden mit ihren Geboten und Käufen, Einlieferungen und Abrechnungen, Sendungen, Aufgaben und Prüfungen. Die Zahlen einer Antwort werden beim Fragen aus der Datenbank gelesen.
+- Antworten zu mehreren Datensätzen kommen als Tabelle, und jedes Los, jede Rechnung und jeder Kunde darin ist ein Link. **Quellen** unter der Antwort listet die Datensätze, aus denen sie entstanden ist, Lose mit ihrem Foto.
+- Fragen zur Bedienung („Wie erstelle ich eine Einlieferungsabrechnung?“) beantwortet Ask AI aus diesem Handbuch, mit einem Link zur Seite.
+- Stellen Sie Anschlussfragen in derselben Unterhaltung, ohne alles zu wiederholen. Unterhaltungen bleiben erhalten, **+** beginnt eine neue.
+- Der **Auktionskontext** der Seite wird berücksichtigt, und Ask AI sieht nur, was Ihr Benutzerkonto sehen darf.
+
+Siehe [Asking Questions](/ask-ai/asking-questions.md).
+
+### Diagramme und der Beziehungsgraph
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-charts/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-charts/final.mp4">Download the video</a>.</video>
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-relationship-graph/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-relationship-graph/final.mp4">Download the video</a>.</video>
+
+- Eine Antwort mit vergleichbaren Zahlen erhält ein Diagramm, das nur aus den zitierten Datensätzen gezeichnet wird. Fragen Sie mit dem Wort *Diagramm* gezielt danach.
+- Fragen nach Verbindungen („Welche Kunden haben auf dieselben Lose geboten wie Thomas Taylor?“) beantwortet ein interaktiver Graph aus Kunden, Losen, Auktionen und Rechnungen. Ziehen Sie einen Punkt, um ihn zu entwirren, klicken Sie darauf, um den Datensatz zu öffnen.
+
+### Finden, öffnen und handeln
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-find-and-open/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-find-and-open/final.mp4">Download the video</a>.</video>
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-actions/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-actions/final.mp4">Download the video</a>.</video>
+
+- Fragen Sie nach einem Kunden, einem Los oder einer gefilterten Liste („Filtere die Kundenliste auf die freigegebenen Kunden“): Ask AI bereitet einen kurzen **Plan** vor, Sie klicken auf **Plan ausführen**, die Seite öffnet sich und ein Zeiger zeigt, wo Sie sind.
+- Ask AI kann auch Daten ändern: eine Aufgabe anlegen, einen Status ändern, eine E-Mail senden, eine Zahlung erfassen und mehr. Nichts geschieht ohne Sie: Zuerst kommt der Plan, dann hält jeder Schritt, der Daten ändert, an einer eigenen Schaltfläche mit den genauen Werten an. Manche Aktionen lassen sich rückgängig machen.
+- Ask AI kennt den Datensatz, den Sie gerade ansehen: Öffnen Sie einen Kunden und fragen Sie dann nach „diesem Kunden“.
+- Massenaktionen wie eine Massen-E-Mail werden in Schritte aufgeteilt, die Sie prüfen; die Bestätigung nennt die Vorlage und die Zahl der Kunden.
+- Ihr Administrator legt fest, wie weit Ask AI gehen darf, vom reinen Öffnen von Seiten bis zu Massenaktionen, und jede Aktion wird mit Ihrem Namen unter **Aktivitäten** protokolliert.
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Download the video</a>.</video>
+
+Siehe [Finding Things and Actions](/ask-ai/actions.md).
+
+### Ähnliche Lose, Vorschläge und KI-Katalogisierung
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Download the video</a>.</video>
+
+- **Ähnliche finden** im Reiter **AI Tools** eines Loses findet die Lose mit derselben Bedeutung, nicht nur die mit denselben Wörtern.
+- Fragen Sie „Welche Lose dieser Auktion sollte ich John Johnson vorschlagen?“: Ask AI berücksichtigt, was der Kunde gekauft, geboten und als Interesse angegeben hat, und antwortet mit Loskarten, die beste Übereinstimmung zuerst.
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ai-item-cataloguing/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ai-item-cataloguing/final.mp4">Download the video</a>.</video>
+
+- **Mit KI erzeugen** im selben Reiter schreibt Titel, Untertitel und Beschreibung eines Loses aus seinen Fotos, mit einem Vorschlag für Kategorie, Schätzpreis und Zustand. Mit **Verfeinern** bitten Sie Feld für Feld um Änderungen; jede Version bleibt erhalten. Am Los ändert sich nichts, bis Sie übernehmen und speichern.
+
+Siehe [Similar Lots and AI Cataloguing](/ask-ai/similar-items.md).
+
+### Der RAG Inspector und Claude
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Download the video</a>.</video>
+
+- Administratoren betreuen Ask AI auf der neuen Seite **RAG Inspector**: der Zustand der Dienste, wie viel Ihrer Daten indexiert ist, die verwendeten KI-Modelle, ein Playground, der jeden Schritt einer Antwort zeigt, die letzten Fragen und Aktionen und die Liste der Aktionen, die Ask AI ausführen kann.
+- Ihr Backoffice lässt sich außerdem mit Claude oder einer anderen KI-App verbinden, die MCP unterstützt. Die App beantwortet dann Fragen zu Ihren Daten mit denselben Rechten und Regeln wie Ask AI.
+
+Siehe [The RAG Inspector](/ask-ai/inspector.md) und [Connecting Claude (MCP)](/ask-ai/connect-claude.md).
+
+### Gut zu wissen
+
+- Ask AI wird von Circuit Auction pro Website freigeschaltet; die verbrauchten KI-Tokens werden zusätzlich zu Ihrem Tarif berechnet.
+- Drei Berechtigungen steuern es: **Use Ask AI**, **Use the Ask AI agent** (Datensätze finden und Aktionen vorbereiten) und **Administer Ask AI** (der RAG Inspector).
+- E-Mail-Adressen, Telefonnummern und Straßenadressen der Kunden sind nie Teil des Textes, den Ask AI durchsucht; eine Adresse zählt nur mit Stadt und Land. Ihr Administrator kann Ask AI erlauben, einen Kunden über seine E-Mail-Adresse zu finden.
+- Die Antworten schreibt ein KI-Modell: Prüfen Sie die Quellen, bevor Sie auf Grundlage einer wichtigen Zahl handeln.
+
+## Lektionen
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Download the video</a>.</video>
+
+Die geführten Lektionen sind jetzt ein Kurs aus mehr als 80 Lektionen, eine für jede Seite des Backoffice, auf Deutsch und Englisch.
+
+- Ein neuer Link **Lektionen** in der oberen Leiste (der Doktorhut) öffnet ein Fenster mit den Lektionen nach Themen: Erste Schritte, Kunden & CRM, Auktionen & Lose, Gebote, Einlieferungen & Abrechnungen, Rechnungen & Zahlungen, Versand, FFL, Berichte & Buchhaltung, Nachrichten, Aufgaben & Support.
+- Ein **Suchfeld** oben filtert die Liste beim Tippen; die Eingabetaste startet die erste passende Lektion.
+- Eine Lektion führt über die echte Seite: Ein Zeiger zeigt jedes Bedienelement und erklärt es. Wo ein Klick nötig ist, klicken Sie auf das hervorgehobene Element, sonst geht es mit **Weiter** voran. Schließen Sie den Zeiger, um jederzeit aufzuhören.
+- Eine Lektion zu einem Datensatz sagt, was Sie zuerst öffnen müssen („Öffnen Sie zuerst eine Rechnung“), und die Lektionen zu einer neuen Funktion zeigen deren Version („Neu in 3.5“).
+- Die Lektionen gibt es auf **jeder Website**, mit oder ohne Ask AI, ohne zusätzliche Kosten.
+
+Siehe [Guided Lessons](/ask-ai/training.md).
 
 ## FFL (Schusswaffen)
 

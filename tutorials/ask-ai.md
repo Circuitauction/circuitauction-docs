@@ -58,7 +58,7 @@ More in [Guided lessons](../ask-ai/training.md).
 
 ## 9. Similar lots and suggestions
 
-Lots similar by meaning on the AI Tools tab, and lots to suggest to a client.
+Lots similar by meaning on the AI Catalog tab, and lots to suggest to a client.
 
 <video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Download the video</a>.</video>
 

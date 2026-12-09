@@ -1,12 +1,107 @@
 # Version 3.7
 
+> **Ask AI:** contact Circuit Auction to enable this function. It is subject to extra costs for the AI tokens it uses.
+
 Upcoming release. Version 3.7 brings FFL compliance for auction houses that sell firearms in the United States: firearm lots ship to a licensed dealer only, the buyer names their dealer on the website, the dealer's licence and address are checked before a parcel leaves, and the house's bound book is kept up to date.
 
 Version 3.7 also adds **email campaigns**: one email sent to every client of a list, in the language of each client, with its results per client: delivered, opened, clicked or bounced.
 
 Version 3.7 also lets you **import the items of one consignment** from a sheet, on the consignment page.
 
+Version 3.7 also brings **Ask AI**, an assistant in the top bar: ask a question in plain words about your auction data or about the backoffice, and get the answer with its sources, a chart or a graph. Ask AI can also find a record, open a filtered list and prepare actions that you confirm.
+
+Version 3.7 also turns the guided **lessons** into a full course: more than 80 lessons, grouped by topic, in a **Lessons** window of the top bar, on every site.
+
 Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoice to a German business customer has to be an e-invoice, and Circuit Auction issues every invoice in the ZUGFeRD format, a PDF that carries the invoice as data.
+
+## Ask AI
+
+> Contact Circuit Auction to enable Ask AI. It is subject to extra costs for the AI tokens it uses.
+
+**Ask AI**, in the top bar, answers questions about your own auction data and about how to use the backoffice. It opens as a panel on the right, so your page stays in view. The full guide is in [Ask AI](../ask-ai/README.md), and all the videos are on [Tutorials → Ask AI](../tutorials/ask-ai.md).
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-intro/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-intro/final.mp4">Download the video</a>.</video>
+
+### Questions about your data
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-sale-questions/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-sale-questions/final.mp4">Download the video</a>.</video>
+
+- Ask in plain words: "What were the top sold lots of the Memorabilia sale?", "Which invoices have an outstanding balance?", "Which clients are interested in China?".
+- Ask AI knows your lots, sales and sessions, invoices and payments, clients with their bids and purchases, consignments and statements, shipments, tasks and expertising. The figures of an answer are read from the database when you ask.
+- Answers about several records come as a table, and every lot, invoice or client in it is a link. **Sources**, under the answer, lists the records it was built from, lots with their photo.
+- How-to questions ("How do I create a consignment statement?") are answered from this manual, with a link to the screen.
+- Ask a follow-up in the same conversation without repeating yourself. Conversations are kept, and **+** starts a new one.
+- The **Sale context** of the page is taken into account, and Ask AI only sees what your user account may see.
+
+See [Asking Questions](../ask-ai/asking-questions.md).
+
+### Charts and the relationship graph
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-charts/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-charts/final.mp4">Download the video</a>.</video>
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-relationship-graph/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-relationship-graph/final.mp4">Download the video</a>.</video>
+
+- An answer with figures to compare gets a chart, drawn only from the records the answer cites. Ask for one with the word *chart*.
+- Questions about connections ("Which clients bid on the same lots as Thomas Taylor?") are answered with an interactive graph of clients, lots, sales and invoices. Drag a dot to untangle it, click one to open the record.
+
+### Find, open and act
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-find-and-open/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-find-and-open/final.mp4">Download the video</a>.</video>
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-actions/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-actions/final.mp4">Download the video</a>.</video>
+
+- Ask for a client, a lot or a filtered list ("Filter the clients list to the approved clients"): Ask AI prepares a short **plan**, you click **Run plan**, the page opens and a pointer shows where you are.
+- Ask AI can also change data: create a task, change a status, send an email, record a payment and more. Nothing runs without you: the plan comes first, then every step that changes data stops on its own button with the exact values. Some actions can be undone.
+- Ask AI knows the record you are looking at: open a client, then ask for "this client".
+- Bulk actions, like a bulk email, are split into steps you check, and the confirm button names the template and the number of clients.
+- Your administrator chooses how far Ask AI may go, from opening pages only to bulk actions, and every action is logged in **Activities** with your name.
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-bulk-email/final.mp4">Download the video</a>.</video>
+
+See [Finding Things and Actions](../ask-ai/actions.md).
+
+### Similar lots, suggestions and AI cataloguing
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-similar-items/final.mp4">Download the video</a>.</video>
+
+- **Find similar**, on the **AI Catalog** tab of a lot, finds the lots that mean the same thing, not only the ones with the same words.
+- Ask "Which lots of this sale should I suggest to John Johnson?": Ask AI looks at what the client bought, bid on and is interested in, and answers with lot cards, best match first.
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ai-item-cataloguing/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ai-item-cataloguing/final.mp4">Download the video</a>.</video>
+
+- **Generate with AI**, on the same tab, writes a lot's title, subtitle and description from its photos, with a suggested category, estimate and condition. Ask for changes field by field with **Refine**; every version is kept. Nothing changes on the lot until you accept and save.
+
+See [Similar Lots and AI Cataloguing](../ask-ai/similar-items.md).
+
+### The RAG Inspector and Claude
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-inspector/final.mp4">Download the video</a>.</video>
+
+- Administrators look after Ask AI on the new **RAG Inspector** page: the state of the services, how much of your data is indexed, the AI models in use, a playground that shows every step of an answer, the latest questions and actions, and the list of actions Ask AI can take.
+- Your backoffice can also be connected to Claude or another AI app that supports MCP. The app then answers questions about your data with the same rights and rules as Ask AI.
+
+See [The RAG Inspector](../ask-ai/inspector.md) and [Connecting Claude (MCP)](../ask-ai/connect-claude.md).
+
+### Good to know
+
+- Ask AI is switched on per site by Circuit Auction, and the AI tokens it uses are billed on top of your plan.
+- Three permissions control it: **Use Ask AI**, **Use the Ask AI agent** (find records and prepare actions) and **Administer Ask AI** (the RAG Inspector).
+- Client emails, phone numbers and street addresses are never part of the text Ask AI searches; an address only counts by its city and country. Your administrator can let Ask AI look a client up by email.
+- The answers are written by an AI model: check the sources before you act on an important figure.
+
+## Lessons
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/ask-ai-training/final.mp4">Download the video</a>.</video>
+
+The guided lessons are now a course of more than 80 lessons, one for each screen of the backoffice, in English and German.
+
+- A new **Lessons** link in the top bar (the cap) opens a window with the lessons grouped by topic: getting started, clients and CRM, sales and lots, bids, consignments and statements, invoices and payments, shipping, FFL, reports and accounting, messages and tasks.
+- A **search box** at the top filters the list as you type; Enter starts the first lesson that matches.
+- A lesson tours its screen on the real page: a pointer shows each control and explains it. You click the highlighted control where a click is needed, and **Next** moves on elsewhere. Close the pointer to stop at any time.
+- A lesson about one record says what to open first ("Open an invoice first"), and the lessons about a new feature show its version ("New in 3.5").
+- The lessons are available on **every site**, with or without Ask AI, and cost nothing extra.
+
+See [Guided Lessons](../ask-ai/training.md).
 
 ## FFL (Firearms)
 
