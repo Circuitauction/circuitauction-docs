@@ -107,6 +107,13 @@ is sent to Authorize.Net or PayPal. Used by the Accounting help pages.
   Thomas Taylor, two checks of Serge Gainsbourg in the deposit `DEP-1201`, two cards of John Johnson
   (authorized and cleared, pending settlement), a declined card and a card pending review of Test
   User. Three are cleared.
+- **Invoices finished**: the sale's bidder invoices are finished (lock date 30 Nov 2026 17:00 UTC), because
+  Export Accounting lists only finished and locked invoices. A new run opens them again first (a finished
+  invoice refuses payments) and finishes them at the end.
+- **QuickBooks accounts** of the payment methods (acctype terms CC, PAYPAL → 5756; CK, WIRE, ACH, CASH → 1042;
+  credit 1100), so the journal has no `UNMAPPED` lines. Generic on purpose:
+  `server_transaction/data/quickbooks_account_mapping.csv` is one client's chart of accounts.
+- **Recent exports**: the dry-run exports of sale 858 are deleted, so the spec's dry run is the only row.
 - **Settings**: bank accounts `CC, PAYPAL = Sales & Receipts 5756` / `* = Operating Account 1042`,
   cut-off `2026-10-01`, shipping e-mail `shipping@demo-auctions.com`.
 - **PayPal import** `paypal-activity-demo-november.csv`, applied as admin on 23 Nov (Yoav Kremener,
@@ -119,8 +126,11 @@ is sent to Authorize.Net or PayPal. Used by the Accounting help pages.
 Screenshots: `import-accounting-filters`, `import-accounting-bank-reconciliation`,
 `import-accounting-bank-statement`, `import-accounting-deposit-log`, `import-accounting-card-payments`,
 `import-accounting-paypal-check`, `import-accounting-paypal-imports`, `import-accounting-paypal-reports`,
-captured with `client/cypress/docs-shots/accounting.cy.js` (command in its header). The Export
-Accounting page has no shots: the demo has neither the Avalara nor the QuickBooks export switched on.
+`export-accounting-quickbooks`, `export-accounting-recent-exports`, `export-accounting-avalara`, captured
+with `client/cypress/docs-shots/accounting.cy.js` (command in its header). The demo exports to QuickBooks
+with Avalara on (`server_dynamics_export_type` = quickbooks, `server_export_avalara_enabled` = 1). The spec
+runs one **dry-run** QuickBooks export of sale 858 (nothing marked or locked) for the Recent exports shot;
+it never runs a real export.
 
 ### Email campaign fixtures (seeded 2026-11-29)
 

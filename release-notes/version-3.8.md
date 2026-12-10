@@ -54,6 +54,8 @@ See [PayPal Import](../accounting/paypal-import.md).
 
 ## Export Accounting
 
+![Recent exports of Export Accounting: a QuickBooks export with its Month-end summary file](../assets/screenshots/export-accounting-recent-exports.png)
+
 * **QuickBooks month-end summary**: next to the journal of an export, a summary file totalled per period and account, ready for a month-end journal entry in QuickBooks.
 * **Avalara, all sales**: tick **All sales** to export every invoice and credit note locked in the lock-date range, from every sale, for the monthly filing.
 * The Avalara tab exports invoices and credit notes only.
