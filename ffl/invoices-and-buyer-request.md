@@ -35,7 +35,7 @@ When lots are in no shipment yet, the box offers to create what is missing: the 
 
 When an invoice needs a dealer and the buyer has no usable licence, the backoffice:
 
-* emails the buyer a request, with the link **Click here to update your FFL Dealer of choice for the shipment**. The link logs the buyer in to their account on the website, on the FFL section;
+* emails the buyer a request, with the link **Click here to update your FFL Dealer of choice for the shipment**. The link logs the buyer in to their account on the website, on the FFL section, and is valid 7 days (after that the buyer logs in the usual way);
 * creates a task **FFL required**;
 * tags the invoice **FFL requested**.
 

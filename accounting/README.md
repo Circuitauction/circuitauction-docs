@@ -7,6 +7,8 @@ Two pages of the sidebar move money information between the backoffice and the b
 
 Both pages are hidden from the editor role.
 
+The surcharge of a card payment has its own page: [Credit Card Fee](credit-card-fee.md).
+
 ## The Import Accounting page
 
 **Import Accounting** in the sidebar has five tabs:

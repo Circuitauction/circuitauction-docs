@@ -15,6 +15,8 @@ Version 3.7 macht außerdem aus den geführten **Lektionen** einen ganzen Kurs: 
 
 Version 3.7 bringt außerdem **E-Rechnungen für Deutschland**: Ab dem 1. Januar 2027 muss eine Rechnung an einen deutschen Geschäftskunden eine E-Rechnung sein, und Circuit Auction stellt jede Rechnung im Format ZUGFeRD aus, einem PDF, das die Rechnung als Daten enthält.
 
+Version 3.7 ändert außerdem die **Kreditkartengebühr**: Die Gebühr steht auf der Rechnung unter der Zwischensumme (der deutsche Steuermodus bleibt, wie er ist), sie kann erst dann hinzugefügt werden, wenn der Käufer tatsächlich auf der Website mit Karte zahlt, und die Rechnung trägt einen QR-Code, der den Käufer zum Bezahlen anmeldet.
+
 ## Ask AI
 
 > Wenden Sie sich an Circuit Auction, um Ask AI freizuschalten. Für die verbrauchten KI-Tokens fallen zusätzliche Kosten an.
@@ -256,6 +258,59 @@ Ein neuer Reiter **E-Invoice** in den Server Settings enthält den rechtlichen N
 - Rechnungen, die vor dem Einschalten fertiggestellt wurden, haben keine E-Rechnung.
 - Proforma-Rechnungen, Zahlungserinnerungen und Kontoauszüge sind keine Rechnungen und bleiben, wie sie sind.
 - Die „korrigierte Rechnung“ des Standards ist nicht Teil dieser Version: Eine falsche Rechnung wird wie heute storniert und neu ausgestellt.
+
+## Kreditkartengebühr und der QR-Code zur Zahlung
+
+Die vollständige Anleitung steht unter [Credit Card Fee](/accounting/credit-card-fee.md).
+
+### Die Gebühr unter der Zwischensumme
+
+![Die Summen einer Rechnung mit der Zeile Kreditkartengebühr unter der Zwischensumme](../../assets/screenshots/cc-fee-invoice-under-subtotal.png)
+
+- Die **Kreditkartengebühr** wird als eigene Zeile direkt unter der Zwischensumme gedruckt, und sie ist Teil der Gesamtsumme.
+- MwSt. oder Sales Tax auf die Gebühr richtet sich nach der Einstellung der Zusatzkosten **Kreditkartengebühr** (mit oder ohne MwSt. / Sales Tax), wie bei allen Zusatzkosten.
+- Eine vor dieser Version abgeschlossene Rechnung behält ihre Beträge; erneut gedruckt zeigt sie die Gebühr unter der Zwischensumme.
+- Der deutsche Steuermodus bleibt unverändert: Die Gebühr steht weiterhin über der Zwischensumme, mit der Zeile **Total include fee**.
+
+### Die Gebühr beim Bezahlen mit Karte
+
+![Der Reiter Credit Card - payments mit den zwei neuen Einstellungen](../../assets/screenshots/cc-fee-settings.png)
+
+- Eine neue Einstellung, **Add CC fee dynamically** (Server Settings, **Credit Card - payments**, standardmäßig aus): Rechnungen werden ohne die Gebühr abgeschlossen, und die Gebühr wird hinzugefügt, wenn der Käufer auf der Website mit Karte zahlt.
+- **Eine Gebühr pro Kartenzahlung**, auf den gezahlten Betrag: Wer einen Teil mit Karte und den Rest per Scheck zahlt, zahlt die Gebühr nur auf den Kartenteil.
+- Die Kasse der Website zeigt den Betrag, die Gebühr und den abgebuchten Gesamtbetrag, bevor der Käufer bestätigt.
+- Eine abgelehnte Karte lässt die Rechnung, wie sie war. Wird eine Kartenzahlung erstattet, wird ihre Gebühr von der Rechnung genommen.
+- Keine Gebühr bei PayPal, bei von Mitarbeitern erfassten Zahlungen oder auf einer Rechnung, die bereits eine von Hand hinzugefügte Gebühr trägt.
+
+### Der Zahlungsabschnitt der Rechnung
+
+![Der Zahlungsabschnitt einer Rechnung mit dem QR-Code und den beiden Summen](../../assets/screenshots/cc-fee-invoice-payment-section.png)
+
+- Eine neue Einstellung, **Print the payment QR code on the invoice** (Server Settings, **Credit Card - payments**, standardmäßig aus): Die Standard-Rechnungsvorlage druckt auf einer Rechnung mit offenem Betrag einen **QR-Code**. Er meldet den Käufer auf der Website an und öffnet die Abrechnungsseite.
+- Der Code ist **7 Tage gültig**, und die Rechnung sagt das neben dem Code. Danach meldet sich der Käufer wie gewohnt an.
+- Ist **Add CC fee dynamically** eingeschaltet, druckt die Rechnung außerdem die beiden Summen: **Scheck / Überweisung (ohne Gebühr)** und **Kreditkarte (3 % Gebühr)**.
+- Der Ein-Klick-Link der E-Mail zur FFL-Händleranfrage ist jetzt ebenfalls 7 Tage gültig.
+
+### Die Überweisungsgebühr und die bevorzugte Zahlungsart
+
+- Ein neuer Typ von Zusatzkosten, **Wire fee**, und eine neue Einstellung, **Add wire fee dynamically** (Server Settings, **Credit Card - payments**, standardmäßig aus). Die Gebühr ist der Standardwert der Zusatzkosten: ein Betrag wie `25` oder ein Prozentsatz wie `1%`.
+- Die Gebühr wird einmal zur Rechnung hinzugefügt, wenn der Käufer auf der Website **Per Überweisung zahlen** wählt und bestätigt. Die Rechnung druckt einen **zweiten QR-Code**, der diese Bestätigung öffnet; das Scannen allein ändert nichts.
+- Ein Kunde hat ein neues Feld, **Bevorzugte Zahlungsart** (Kreditkarte, Überweisung, Scheck oder bar): Die Rechnungen eines Kunden, der die Karte bevorzugt, werden mit der prozentualen Kreditkartengebühr abgeschlossen, die eines Kunden, der die Überweisung bevorzugt, mit der Überweisungsgebühr.
+- Auf der Website kann der Käufer **Ich zahle per Scheck oder bar** antworten: Die Gebühren werden von der Rechnung genommen und die Kartenzahlung wird für sie ausgeblendet. Der Käufer kann wieder zur Karte oder zur Überweisung wechseln.
+- Eine bei der Zahlung hinzugefügte Gebühr (Karte oder Überweisung) ist jetzt ein fester Zusatzkostenposten der Rechnung: Steuern und Buchhaltungsexporte behandeln sie wie jeden anderen Posten, und sie wird unter der Zwischensumme gedruckt.
+
+### Gut zu wissen
+
+- Der Zahlungsabschnitt gehört zur Standard-Rechnungsvorlage. Eine Website mit eigener Rechnungsvorlage erhält ihn nicht.
+- Websites, die die Einstellung ausgeschaltet lassen, fügen die Gebühr weiterhin von Hand hinzu; für sie ändert sich nur die Stelle der Gebührenzeile.
+
+## US-Sales-Tax nach County
+
+- Eine neue Einstellung, **List of counties to include** (Server Settings, **Invoice & Tax**), neben **List of states to include**: Sie begrenzt die Sales Tax eines Bundesstaats auf die aufgeführten Countys, geschrieben `STATE:County`, zum Beispiel `CA:Los Angeles`.
+- Ein Bundesstaat mit einem County in der Liste wird nur in diesem County besteuert: Ein Käufer desselben Bundesstaats in einem anderen County zahlt keine Sales Tax. Das ist für ein Auktionshaus gedacht, dessen Umsatz unter der Schwelle für die Steuerpflicht im ganzen Bundesstaat liegt und das nur die Steuer seines eigenen Countys erhebt.
+- Ein Bundesstaat ohne County in der Liste wird wie bisher überall besteuert. Bleibt die Einstellung leer, werden weiterhin ganze Bundesstaaten besteuert.
+- Das County der Käuferadresse kommt vom selben Dienst, der den Steuersatz liefert. Lässt sich das County nicht ermitteln, zeigt die Rechnung einen Steuerfehler, statt die Steuer wegzulassen.
+- Die Einstellung gilt für Rechnungen, die ab dann berechnet werden.
 
 ## E-Mail-Kampagnen
 

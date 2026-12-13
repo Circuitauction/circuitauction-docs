@@ -14,6 +14,8 @@ Version 3.7 also turns the guided **lessons** into a full course: more than 80 l
 
 Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoice to a German business customer has to be an e-invoice, and Circuit Auction issues every invoice in the ZUGFeRD format, a PDF that carries the invoice as data.
 
+Version 3.7 also changes the **credit card fee**: the fee shows under the Subtotal on the invoice (German tax mode stays as it is), it can be added only when the buyer really pays by card on the website, and the invoice carries a QR code that logs the buyer in to pay.
+
 ## Ask AI
 
 > Contact Circuit Auction to enable Ask AI. It is subject to extra costs for the AI tokens it uses.
@@ -255,6 +257,59 @@ A new **E-Invoice** tab in the Server Settings holds the legal name, address, VA
 - Invoices finished before it is switched on have no e-invoice.
 - Pro-forma invoices, payment reminders and statements of account are not invoices and stay as they are.
 - The "corrected invoice" of the standard is not part of this version: a wrong invoice is cancelled and reissued, as today.
+
+## Credit card fee and the payment QR code
+
+The full guide is in [Credit Card Fee](../accounting/credit-card-fee.md).
+
+### The fee under the Subtotal
+
+![The totals of an invoice with the Credit card fee line under the Subtotal](../assets/screenshots/cc-fee-invoice-under-subtotal.png)
+
+- The **Credit card fee** is printed as a line of its own directly under the Subtotal, and it is part of the total.
+- VAT or sales tax on the fee follows the setting of the additional charge **Credit card fee** (with or without VAT / sales tax), as for every additional charge.
+- An invoice closed before this version keeps its amounts; printed again, it shows the fee under the Subtotal.
+- German tax mode is unchanged: the fee stays above the Subtotal, with the line **Total include fee**.
+
+### The fee added when the buyer pays by card
+
+![The Credit Card - payments tab with the two new settings](../assets/screenshots/cc-fee-settings.png)
+
+- A new setting, **Add CC fee dynamically** (Server Settings, **Credit Card - payments**, off by default): invoices are closed without the fee, and the fee is added when the buyer pays by card on the website.
+- **One fee per card payment**, on the amount paid: a buyer who pays a part by card and the rest by check pays the fee on the card part only.
+- The checkout of the website shows the amount, the fee and the total charged before the buyer confirms.
+- A declined card leaves the invoice as it was. A refunded card payment takes its fee off the invoice.
+- No fee on PayPal, on payments recorded by staff, or on an invoice that already carries a fee added by hand.
+
+### The payment section of the invoice
+
+![The payment section of an invoice with the QR code and the two totals](../assets/screenshots/cc-fee-invoice-payment-section.png)
+
+- A new setting, **Print the payment QR code on the invoice** (Server Settings, **Credit Card - payments**, off by default): the default invoice template prints a **QR code** on an invoice with a balance due. It logs the buyer in to the website and opens the billing page.
+- The code is **valid 7 days**, and the invoice says so beside it. After that the buyer logs in the usual way.
+- With **Add CC fee dynamically** on, the invoice also prints the two totals: **Check / bank transfer (no fee)** and **Credit card (3% fee)**.
+- The one-click link of the FFL dealer request email is now valid 7 days too.
+
+### The wire fee and the preferred payment way
+
+- A new additional charge type, **Wire fee**, and a new setting, **Add wire fee dynamically** (Server Settings, **Credit Card - payments**, off by default). The fee is the default value of the charge: an amount such as `25`, or a percentage such as `1%`.
+- The fee is added once to the invoice when the buyer chooses **Pay by wire transfer** on the website and confirms. The invoice prints a **second QR code** that opens this confirmation; a scan alone changes nothing.
+- A client has a new field, **Preferred payment way** (credit card, wire transfer, cheque or cash): the invoices of a client who prefers the card are closed with the percentage card fee, those of a client who prefers the wire with the wire fee.
+- On the website the buyer can answer **I will pay by cheque or cash**: the fees come off the invoice and the card payment is hidden for it. The buyer can change back to the card or the wire.
+- A fee added at payment (card or wire) is now a fixed additional charge of the invoice: taxes and the accounting exports treat it like any other charge, and it is printed under the Subtotal.
+
+### Good to know
+
+- The payment section is part of the default invoice template. A site with its own invoice template does not get it.
+- Sites that leave the setting off keep adding the fee by hand; only the place of the fee line changes for them.
+
+## US sales tax by county
+
+- A new setting, **List of counties to include** (Server Settings, **Invoice & Tax**), next to **List of states to include**: it limits the sales tax of a state to the counties you list, written `STATE:County`, for example `CA:Los Angeles`.
+- A state with a county in the list is taxed in that county only: a buyer of the same state in another county pays no sales tax. This is for an auction house under the turnover that makes it liable in the whole state, which charges the tax of its own county only.
+- A state with no county in the list is taxed everywhere, as before. Leave the setting empty to keep taxing whole states.
+- The county of the buyer's address comes from the same service that gives the tax rate. When the county cannot be found, the invoice shows a tax error instead of leaving the tax out.
+- The setting applies to invoices calculated from then on.
 
 ## Email campaigns
 
