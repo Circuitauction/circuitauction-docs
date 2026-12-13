@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/README.md sha=e928914b398c -->
+<!-- i18n source=email-campaigns/README.md sha=7041dee16845 -->
 # E-Mail-Kampagnen
 
 Eine E-Mail-Kampagne sendet eine E-Mail an jeden Kunden einer Liste und zeigt Ihnen anschließend, was mit jeder E-Mail geschehen ist: zugestellt, geöffnet, angeklickt oder unzustellbar. Sie nutzen sie, um eine Auktion anzukündigen, Ihren Kunden mitzuteilen, dass der Katalog online ist, oder die Ergebnisse zu veröffentlichen.
