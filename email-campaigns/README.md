@@ -35,7 +35,7 @@ A campaign is made of three things you already know:
 - A campaign is sent to the **email address of the client** (the first one), never to the secondary address.
 - Each client gets the email in **their own language** when the template is translated into it, otherwise in the default language of your site.
 - Emails leave in small batches, so a large campaign takes a while: about an hour and a half for 50,000 clients. You can follow the progress on the campaign page and pause it at any time.
-- Invoices, statements and the other emails of the system are not campaigns and are sent as before.
+- Invoices, statements and the other emails of the system are not campaigns. They can report their own delivery status; see [Delivery of the Backoffice Emails](email-delivery.md).
 - **Demo and test sites never email your clients.** On such a site a campaign only reaches the addresses of your own team; the other clients are shown as skipped, with the reason *Not allowed on a test site*.
 - Every campaign email carries an **unsubscribe link**, and a client can stop one type of email or all of them. See [Email Preferences and Unsubscribe](email-preferences.md).
 - An email sent from the batch actions of the **Clients** list to ten clients or more is sent as a campaign. See [From the clients list](create-and-send-a-campaign.md#from-the-clients-list).

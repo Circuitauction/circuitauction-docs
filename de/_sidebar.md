@@ -55,6 +55,7 @@
   * [Automatische Kampagne für eine Auktion](/de/email-campaigns/automatic-campaign.md)
   * [Kampagnenergebnisse](/de/email-campaigns/campaign-results.md)
   * [E-Mail-Einstellungen und Abmeldung](/de/email-campaigns/email-preferences.md)
+  * [Zustellung der Backoffice-E-Mails](/de/email-campaigns/email-delivery.md)
 
 * **Lose**
   * [Übersicht](/de/items/README.md)

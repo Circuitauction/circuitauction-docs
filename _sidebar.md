@@ -67,6 +67,7 @@
   * [Automatic Campaign for a Sale](email-campaigns/automatic-campaign.md)
   * [Campaign Results](email-campaigns/campaign-results.md)
   * [Email Preferences and Unsubscribe](email-campaigns/email-preferences.md)
+  * [Delivery of the Backoffice Emails](email-campaigns/email-delivery.md)
 
 * **Items**
   * [Overview](items/README.md)
