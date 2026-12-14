@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/README.md sha=e928914b398c -->
+<!-- i18n source=email-campaigns/README.md sha=7041dee16845 -->
 # E-Mail-Kampagnen
 
 Eine E-Mail-Kampagne sendet eine E-Mail an jeden Kunden einer Liste und zeigt Ihnen anschließend, was mit jeder E-Mail geschehen ist: zugestellt, geöffnet, angeklickt oder unzustellbar. Sie nutzen sie, um eine Auktion anzukündigen, Ihren Kunden mitzuteilen, dass der Katalog online ist, oder die Ergebnisse zu veröffentlichen.
@@ -36,7 +36,7 @@ Eine Kampagne besteht aus drei Dingen, die Sie bereits kennen:
 - Eine Kampagne wird an die **E-Mail-Adresse des Kunden** (die erste) gesendet, niemals an die weitere Adresse.
 - Jeder Kunde erhält die E-Mail in **seiner eigenen Sprache**, wenn die Vorlage in diese übersetzt ist, andernfalls in der Standardsprache Ihrer Website.
 - Die E-Mails gehen in kleinen Paketen hinaus, eine große Kampagne dauert daher eine Weile: etwa anderthalb Stunden für 50.000 Kunden. Sie können den Fortschritt auf der Kampagnenseite verfolgen und den Versand jederzeit pausieren.
-- Rechnungen, Abrechnungen und die anderen E-Mails des Systems sind keine Kampagnen und werden wie bisher gesendet.
+- Rechnungen, Abrechnungen und die anderen E-Mails des Systems sind keine Kampagnen. Sie können ihren eigenen Zustellstatus melden; siehe [Zustellung der Backoffice-E-Mails](/de/email-campaigns/email-delivery.md).
 - **Demo- und Testseiten senden niemals E-Mails an Ihre Kunden.** Auf einer solchen Seite erreicht eine Kampagne nur die Adressen Ihres eigenen Teams; die anderen Kunden werden als übersprungen angezeigt, mit dem Grund *Auf einer Testseite nicht erlaubt*.
 - Jede Kampagnen-E-Mail enthält einen **Abmeldelink**, und ein Kunde kann eine Art von E-Mail oder alle abbestellen. Siehe [E-Mail-Einstellungen und Abmeldung](/de/email-campaigns/email-preferences.md).
 - Eine E-Mail, die über die Stapelaktionen der Liste **Kunden** an zehn oder mehr Kunden gesendet wird, wird als Kampagne gesendet. Siehe [Aus der Kundenliste](/de/email-campaigns/create-and-send-a-campaign.md#aus-der-kundenliste).

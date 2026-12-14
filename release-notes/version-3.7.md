@@ -6,6 +6,8 @@ Upcoming release. Version 3.7 brings FFL compliance for auction houses that sell
 
 Version 3.7 also adds **email campaigns**: one email sent to every client of a list, in the language of each client, with its results per client: delivered, opened, clicked or bounced.
 
+Version 3.7 also shows the **delivery status of the backoffice emails**: for invoices, statements and the other emails of the system, whether each one was delivered, opened or bounced, and a client whose address does not exist is blocked.
+
 Version 3.7 also lets you **import the items of one consignment** from a sheet, on the consignment page.
 
 Version 3.7 also brings **Ask AI**, an assistant in the top bar: ask a question in plain words about your auction data or about the backoffice, and get the answer with its sources, a chart or a graph. Ask AI can also find a record, open a filtered list and prepare actions that you confirm.
@@ -298,6 +300,13 @@ The full guide is in [Credit Card Fee](../accounting/credit-card-fee.md).
 - On the website the buyer can answer **I will pay by cheque or cash**: the fees come off the invoice and the card payment is hidden for it. The buyer can change back to the card or the wire.
 - A fee added at payment (card or wire) is now a fixed additional charge of the invoice: taxes and the accounting exports treat it like any other charge, and it is printed under the Subtotal.
 
+### Notice boxes and payment tokens
+
+- Four new texts for the invoice, per language (Server Settings, **Invoice PDF**): **General payment notice**, **No fee instruction**, **Sales tax policy**, **Shipping information**. Each is printed on the default invoice in a box of the design of the payment section, with an icon.
+- A new setting, **Display notices on top of invoice PDF**: the payment section and the notice boxes are printed before the lots and the totals.
+- New tokens for the invoice email: `@total-due`, `@total-due-card`, `@total-due-wire`, `@payment-url`, `@payment-url-wire`, `!payment-button`, and the four notices (`!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information`).
+- The default **Invoice** email template of a new site now states the total due and carries the **Pay Securely Online** button and the notices; it exists in six languages. Existing sites keep their template.
+
 ### Good to know
 
 - The payment section is part of the default invoice template. A site with its own invoice template does not get it.
@@ -440,3 +449,15 @@ See [Automatic Campaign for a Sale](../email-campaigns/automatic-campaign.md).
 - Campaigns are sent through a mail service of their own. Invoices, statements and the other emails of the system are sent as before.
 - **Demo and test sites never email your clients.** On such a site a campaign only reaches the addresses of your own team.
 - Email campaigns are switched on per site by Circuit Auction, who also set up the sender address of your domain.
+
+## Delivery status of the backoffice emails
+
+The emails the backoffice sends by itself (invoices, consignment statements, bid confirmations, notifications and reports) can now go through the same email service as the email campaigns, and report what happened to them. Circuit Auction switches it on for your site.
+
+- **Delivery status** in the Messages lists (the **Messages** page, the **Messages** tab of a client and the consignment page): *Sent*, *Delivered*, *Delayed*, *Soft bounce*, *Opened*, *Bounced* or *Complaint*. Click the status to see what happened to the email and when.
+- A new page, **Email delivery**, next to **Messages**: it lists the emails that bounced or got a complaint, with the quick filters **Bounced**, **Opened**, **Delivered** and **All**.
+- When an email bounces for good, because the address does not exist, the client is set to **Block all emails**, gets the tag **Bounced email** and a note that says which address bounced and when. Correct the address, then untick **Block all emails** and remove the tag yourself. A temporary problem, such as a full mailbox, does not block the client.
+- Only opens are tracked, never clicks, and the copy sent to your **BCC all sent emails** address does not count as an open. Replies still go to the person who sent the email.
+- These emails are counted per month like campaigns (one client who received 1 to 10 of them in a month is one unit), in a counter of their own with a monthly plan. There is no hard limit: an email is never held back for volume, and extra units are billed.
+
+See [Delivery of the Backoffice Emails](../email-campaigns/email-delivery.md).
