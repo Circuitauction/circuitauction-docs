@@ -7,6 +7,8 @@ Kommende Version. Version 3.7 bringt die FFL-Compliance für Auktionshäuser, di
 
 Version 3.7 bringt außerdem **E-Mail-Kampagnen**: eine E-Mail an alle Kunden einer Liste, in der Sprache des jeweiligen Kunden, mit den Ergebnissen pro Kunde: zugestellt, geöffnet, geklickt oder unzustellbar.
 
+Version 3.7 zeigt außerdem den **Zustellstatus der Backoffice-E-Mails**: bei Rechnungen, Abrechnungen und den anderen E-Mails des Systems, ob jede zugestellt, geöffnet oder unzustellbar war, und ein Kunde, dessen Adresse nicht existiert, wird gesperrt.
+
 Mit Version 3.7 können Sie außerdem **die Lose einer Einlieferung** aus einer Tabelle importieren, direkt auf der Einlieferungsseite.
 
 Version 3.7 bringt außerdem **Ask AI**, einen Assistenten in der oberen Leiste: Stellen Sie eine Frage in einfachen Worten zu Ihren Auktionsdaten oder zum Backoffice und erhalten Sie die Antwort mit ihren Quellen, einem Diagramm oder einem Graphen. Ask AI findet außerdem Datensätze, öffnet gefilterte Listen und bereitet Aktionen vor, die Sie bestätigen.
@@ -299,6 +301,13 @@ Die vollständige Anleitung steht unter [Credit Card Fee](/accounting/credit-car
 - Auf der Website kann der Käufer **Ich zahle per Scheck oder bar** antworten: Die Gebühren werden von der Rechnung genommen und die Kartenzahlung wird für sie ausgeblendet. Der Käufer kann wieder zur Karte oder zur Überweisung wechseln.
 - Eine bei der Zahlung hinzugefügte Gebühr (Karte oder Überweisung) ist jetzt ein fester Zusatzkostenposten der Rechnung: Steuern und Buchhaltungsexporte behandeln sie wie jeden anderen Posten, und sie wird unter der Zwischensumme gedruckt.
 
+### Hinweisfelder und Zahlungs-Tokens
+
+- Vier neue Texte für die Rechnung, je Sprache (Server Settings, **Invoice PDF**): **General payment notice**, **No fee instruction**, **Sales tax policy**, **Shipping information**. Jeder wird auf der Standardrechnung in einem Feld im Design des Zahlungsabschnitts gedruckt, mit einem Symbol.
+- Eine neue Einstellung, **Display notices on top of invoice PDF**: Der Zahlungsabschnitt und die Hinweisfelder werden vor den Losen und den Summen gedruckt.
+- Neue Tokens für die Rechnungs-E-Mail: `@total-due`, `@total-due-card`, `@total-due-wire`, `@payment-url`, `@payment-url-wire`, `!payment-button` und die vier Hinweise (`!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information`).
+- Die Standardvorlage der **Invoice**-E-Mail einer neuen Website nennt jetzt den offenen Betrag und enthält die Schaltfläche **Pay Securely Online** sowie die Hinweise; es gibt sie in sechs Sprachen. Bestehende Websites behalten ihre Vorlage.
+
 ### Gut zu wissen
 
 - Der Zahlungsabschnitt gehört zur Standard-Rechnungsvorlage. Eine Website mit eigener Rechnungsvorlage erhält ihn nicht.
@@ -441,3 +450,15 @@ Siehe [Automatische Kampagne für eine Auktion](/de/email-campaigns/automatic-ca
 - Kampagnen werden über einen eigenen E-Mail-Dienst gesendet. Rechnungen, Abrechnungen und die anderen E-Mails des Systems werden wie bisher gesendet.
 - **Demo- und Testseiten senden nie E-Mails an Ihre Kunden.** Auf einer solchen Seite erreicht eine Kampagne nur die Adressen Ihres eigenen Teams.
 - E-Mail-Kampagnen werden pro Website von Circuit Auction eingeschaltet; Circuit Auction richtet auch die Absenderadresse Ihrer Domain ein.
+
+## Zustellstatus der Backoffice-E-Mails
+
+Die E-Mails, die das Backoffice selbst versendet (Rechnungen, Einlieferungsabrechnungen, Gebotsbestätigungen, Benachrichtigungen und Berichte), können jetzt über denselben E-Mail-Dienst wie die E-Mail-Kampagnen laufen und melden, was mit ihnen geschehen ist. Circuit Auction schaltet dies für Ihre Seite frei.
+
+- **Zustellstatus** in den Nachrichten-Listen (die Seite **Nachrichten**, der Tab **Nachrichten** eines Kunden und die Einlieferungsseite): *Gesendet*, *Zugestellt*, *Verzögert*, *Weicher Bounce*, *Geöffnet*, *Unzustellbar* oder *Beschwerde*. Klicken Sie auf den Status, um zu sehen, was mit der E-Mail geschehen ist und wann.
+- Eine neue Seite, **E-Mail-Zustellung**, neben **Nachrichten**: Sie listet die E-Mails, die unzustellbar waren oder eine Beschwerde ausgelöst haben, mit den Schnellfiltern **Unzustellbar**, **Geöffnet**, **Zugestellt** und **Alle**.
+- Wenn eine E-Mail endgültig unzustellbar ist, weil die Adresse nicht existiert, wird der Kunde auf **Alle E-Mails blockieren** gesetzt, erhält das Tag **Bounced email** und eine Notiz, die nennt, welche Adresse wann unzustellbar war. Korrigieren Sie die Adresse, entfernen Sie dann selbst das Häkchen bei **Alle E-Mails blockieren** und das Tag. Ein vorübergehendes Problem, etwa ein volles Postfach, sperrt den Kunden nicht.
+- Es werden nur Öffnungen erfasst, nie Klicks, und die Kopie an Ihre Adresse von **BCC all sent emails** zählt nicht als Öffnung. Antworten gehen weiterhin an die Person, die die E-Mail gesendet hat.
+- Diese E-Mails werden pro Monat wie Kampagnen gezählt (ein Kunde, der in einem Monat 1 bis 10 davon erhalten hat, ist eine Einheit), in einem eigenen Zähler mit einem monatlichen Tarif. Es gibt kein hartes Limit: Eine E-Mail wird nie wegen ihres Volumens zurückgehalten, und zusätzliche Einheiten werden abgerechnet.
+
+Siehe [Zustellung der Backoffice-E-Mails](/de/email-campaigns/email-delivery.md).

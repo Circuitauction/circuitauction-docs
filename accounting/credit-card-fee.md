@@ -99,6 +99,40 @@ With the setting **Print the payment QR code on the invoice** on (Server Setting
 * The section is printed only on a site that takes card payments on the website (Authorize.Net is set up).
 * The section is part of the default invoice template. A site with its own invoice template does not get it.
 
+## The notice boxes of the invoice
+
+Four texts can be printed on the default invoice, each in a box of the same design as the payment section, with an icon in place of the QR code. They are set per language in the Server Settings, section **Invoice PDF**:
+
+| Setting | Box title | Email token |
+| :--- | :--- | :--- |
+| **General payment notice** | Payment | `!payment-notice` |
+| **No fee instruction** | Pay without a fee | `!no-fee-instruction` |
+| **Sales tax policy** | Sales tax policy | `!sales-tax-policy` |
+| **Shipping information** | Shipping information | `!shipping-information` |
+
+* A notice without a text prints no box. A language without a text uses the English one.
+* The texts accept the tokens of the bottom notice (`@sale-title`, the client tokens, `[@grandTotal * 2]`) and the payment tokens below.
+* **Display notices on top of invoice PDF** (off by default) prints the payment section and the notice boxes above the lots, under the auction date and the top notice, instead of under the totals.
+* **Split invoice totals to second page** (off by default) gives the payment section and the notice boxes a page of their own. With the notices on top, the first page holds the auction date, the top notice and the boxes, and the address, the invoice details, the lots and the totals start on the second page. Without it, the boxes are printed on a new page after the totals. The lots and the totals are never separated.
+* **Repeat the logo and the title on every page of the invoice** (off by default) prints the logo, the tag line and the title at the top of every page.
+
+## Payment tokens for the invoice email
+
+The invoice email template (and the notices above) can use these tokens:
+
+| Token | Meaning |
+| :--- | :--- |
+| `@total-due` | The balance due of the invoice. |
+| `@total-due-card` | The total due by credit card, its fee included (when the card fee is added at payment). |
+| `@total-due-wire` | The total due by wire transfer, its fee included (when the wire fee is on). |
+| `@cc-fee-rate`, `@wire-fee` | The card fee in percent; the wire fee. |
+| `@payment-url` | The link that logs the buyer in (valid 7 days) and opens the invoice on the billing page. |
+| `@payment-url-wire` | The same link, opened on the wire transfer. |
+| `!payment-button` | A **Pay Securely Online** button to `@payment-url`. |
+| `!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information` | The four notices; all but the payment notice come under a rule and their title. A notice without a text gives nothing. |
+
+The default **Invoice** email template of a new site uses them: greeting, the sale, the total due, the payment notice, the button, then the sales tax policy and the shipping information. It exists in English, German, French, Dutch, Hebrew and Chinese. A site that already has its Invoice template keeps it; add the tokens to it by hand.
+
 The one-click link of the [FFL dealer request](../ffl/invoices-and-buyer-request.md) email is valid 7 days too.
 
 ## See also
