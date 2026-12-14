@@ -18,11 +18,17 @@ Each email shows a **Delivery** status in the Messages list of the main menu, in
 | **Bounced** | The mail server refused it for good: the address does not exist or the domain is wrong. |
 | **Complaint** | The client reported the email as spam. |
 
+![The Messages tab of a client with the Delivery column: Opened, Delivered, Delayed, Temporary bounce, Sent and Bounced](../assets/screenshots/email-delivery-column.png)
+
 Click the status to see what happened to the email and when.
+
+![The events of an email: sent, delivered and opened, each with its time](../assets/screenshots/email-delivery-events.png)
 
 ## The Email delivery page
 
 **Email delivery**, in the main menu next to **Messages**, lists the emails with their status. By default it shows the emails that **bounced** or got a **complaint**, which are the ones that need your attention. The quick filters **Bounced**, **Opened**, **Delivered** and **All** change the list.
+
+![The Email delivery page with the quick filters and the emails that bounced or got a complaint](../assets/screenshots/email-delivery-page.png)
 
 ## When an email bounces
 

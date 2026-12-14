@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/email-delivery.md sha=ea70c8a7b41c -->
+<!-- i18n source=email-campaigns/email-delivery.md sha=635f06735332 -->
 # Zustellung der Backoffice-E-Mails
 
 Die E-Mails, die Ihr Backoffice selbst versendet (Rechnungen, Einlieferungsabrechnungen, Gebotsbestätigungen, Benachrichtigungen und Berichte), können melden, was mit ihnen geschehen ist: zugestellt, geöffnet, unzustellbar. Sie sehen das Ergebnis in den **Nachrichten**-Listen und auf einer eigenen Seite, **E-Mail-Zustellung**, und eine Adresse, die nicht existiert, wird für Sie gesperrt.
@@ -19,11 +19,17 @@ Jede E-Mail zeigt einen **Zustellung**-Status in der Nachrichtenliste des Hauptm
 | **Unzustellbar** | Der Mailserver hat sie endgültig abgelehnt: Die Adresse existiert nicht oder die Domain ist falsch. |
 | **Beschwerde** | Der Kunde hat die E-Mail als Spam gemeldet. |
 
+![Der Tab Nachrichten eines Kunden mit der Spalte Zustellung: Geöffnet, Zugestellt, Verzögert, Vorübergehend unzustellbar, Gesendet und Unzustellbar](../../assets/screenshots/email-delivery-column.png)
+
 Klicken Sie auf den Status, um zu sehen, was mit der E-Mail geschehen ist und wann.
+
+![Die Ereignisse einer E-Mail: gesendet, zugestellt und geöffnet, jeweils mit Uhrzeit](../../assets/screenshots/email-delivery-events.png)
 
 ## Die Seite E-Mail-Zustellung
 
 **E-Mail-Zustellung** im Hauptmenü neben **Nachrichten** listet die E-Mails mit ihrem Status auf. Standardmäßig zeigt sie die E-Mails, die **unzustellbar** waren oder eine **Beschwerde** ausgelöst haben, also die, die Ihre Aufmerksamkeit brauchen. Die Schnellfilter **Unzustellbar**, **Geöffnet**, **Zugestellt** und **Alle** ändern die Liste.
+
+![Die Seite E-Mail-Zustellung mit den Schnellfiltern und den E-Mails, die unzustellbar waren oder eine Beschwerde ausgelöst haben](../../assets/screenshots/email-delivery-page.png)
 
 ## Wenn eine E-Mail unzustellbar ist
 
