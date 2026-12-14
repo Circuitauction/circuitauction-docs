@@ -30,7 +30,7 @@
     * [Activities](tutorials/activities.md)
     * [Emails and documents](tutorials/messages.md)
     * [Reports](tutorials/reports.md)
-    * [Sales by sessions](tutorials/accounting-reports.md)
+    * [Accounting reports](tutorials/accounting-reports.md)
     * [Clients reports](tutorials/clients-reports.md)
     * [Address export](tutorials/address-export.md)
     * [Support tickets](tutorials/support-tickets.md)

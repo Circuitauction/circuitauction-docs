@@ -29,7 +29,7 @@
     * [Aktivitäten](/de/tutorials/activities.md)
     * [E-Mails und Dokumente](/de/tutorials/messages.md)
     * [Auswertungen](/de/tutorials/reports.md)
-    * [Zuschlag nach Sessionen](/de/tutorials/accounting-reports.md)
+    * [Buchhaltungsberichte](/de/tutorials/accounting-reports.md)
     * [Kundenberichte](/de/tutorials/clients-reports.md)
     * [Adress-/ Mailinglisten](/de/tutorials/address-export.md)
     * [Support-Tickets](/de/tutorials/support-tickets.md)
