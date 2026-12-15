@@ -7,7 +7,7 @@ Two pages of the sidebar move money information between the backoffice and the b
 
 Both pages are hidden from the editor role.
 
-The surcharge of a card payment has its own page: [Credit Card Fee](credit-card-fee.md).
+The surcharge of a card payment, the wire fee and PayPal payments have their own page: [Credit Card Fee](credit-card-fee.md). What the invoice PDF prints for the buyer (payment blocks, notices, layout) is in [The Invoice PDF](invoice-pdf.md).
 
 ## The Import Accounting page
 

@@ -1,4 +1,4 @@
-# Credit Card Fee and Wire Fee
+# Credit Card Fee, Wire Fee and PayPal Fee
 
 The **credit card fee** is the surcharge a buyer pays for settling an invoice by card. It is an additional charge of the invoice, **Credit card fee**, set as a percentage (3% by default).
 
@@ -81,40 +81,46 @@ The invoice keeps its own **payment way**, which starts from the client's prefer
 
 * **Pay by wire transfer** adds the wire fee.
 * **I will pay by cheque or cash** takes the wire fee off, and the card fee that came from the preference. The website then hides the card payment for that invoice.
-* **Pay by card instead** takes the wire fee off; the card fee comes with the card payment.
+* **Pay by PayPal** adds the PayPal fee, and takes the wire fee off. See [PayPal payments](#paypal-payments).
+* **Pay by card instead** takes the wire fee and the PayPal fee off; the card fee comes with the card payment.
 
 The invoices list of the website shows the choice and the total due after each change.
 
-## The payment section of the invoice
+## PayPal payments
 
-With the setting **Print the payment QR code on the invoice** on (Server Settings, **Credit Card - payments**, off by default), the default invoice template prints a payment section on an invoice with a balance due:
+A buyer can pay an invoice with PayPal, with a fee of its own. It works like the wire fee, and the payment is recorded by itself.
 
-![The payment section of an invoice: the QR code, the note that it is valid 7 days, and the total due by check or bank transfer and by credit card](../assets/screenshots/cc-fee-invoice-payment-section.png)
+Settings (Server Settings, **Credit Card - payments**):
 
-* The **QR code** logs the buyer in to the website and opens the invoice on the billing page, with no password to type.
-* With **Add wire fee dynamically** on, a **second QR code** is printed for the wire transfer: it opens the same invoice on the confirmation of the wire fee. The section then also prints the total due by wire. An invoice that already carries the wire fee prints one code.
-* The code is **valid 7 days** from the day the PDF was made, and the invoice says so beside the code. After that, the buyer lands on the login page and logs in the usual way. An invoice printed or sent again carries a new code.
-* The **totals** are printed when a fee is added dynamically: the total due without a fee, the total due by card (the fee calculated on the whole balance) and the total due by wire.
-* When the buyer has no account on the website, the code opens the billing page without logging in.
-* The section is printed only on a site that takes card payments on the website (Authorize.Net is set up).
-* The section is part of the default invoice template. A site with its own invoice template does not get it.
+| Setting | Effect |
+| :--- | :--- |
+| **Add PayPal fee dynamically** | Invoices are closed without a PayPal fee. The fee is added once to the invoice when the buyer chooses **Pay by PayPal** on the website and confirms, or when the invoice of a client who prefers PayPal is closed. |
+| **PayPal account for invoice payments** | The primary email address of your PayPal account. With it, the invoice and its email get a **Pay by PayPal** block, and the website shows the link to PayPal. Empty: no PayPal block. |
+| **PayPal sandbox** | The link and the check of the payments use the test site of PayPal. |
 
-## The notice boxes of the invoice
+The fee is the default value of the additional charge **PayPal fee**, in percent. Without a value it is 5%.
 
-Four texts can be printed on the default invoice, each in a box of the same design as the payment section, with an icon in place of the QR code. They are set per language in the Server Settings, section **Invoice PDF**:
+What the buyer does:
 
-| Setting | Box title | Email token |
-| :--- | :--- | :--- |
-| **General payment notice** | Payment | `!payment-notice` |
-| **No fee instruction** | Pay without a fee | `!no-fee-instruction` |
-| **Sales tax policy** | Sales tax policy | `!sales-tax-policy` |
-| **Shipping information** | Shipping information | `!shipping-information` |
+1. They click **Pay with PayPal** on the invoice email, or scan the PayPal code of the invoice PDF, or click **Pay by PayPal** on the Billing & Payments page.
+2. The website asks them to confirm the PayPal fee. Once confirmed, the fee is on the invoice and the page shows the total due and a **Pay with PayPal** link.
+3. The link opens PayPal with your account, the total due, the currency of the site and the invoice number.
+4. After paying, PayPal brings them back to the invoice on the website.
 
-* A notice without a text prints no box. A language without a text uses the English one.
-* The texts accept the tokens of the bottom notice (`@sale-title`, the client tokens, `[@grandTotal * 2]`) and the payment tokens below.
-* **Display notices on top of invoice PDF** (off by default) prints the payment section and the notice boxes above the lots, under the auction date and the top notice, instead of under the totals.
-* **Split invoice totals to second page** (off by default) gives the payment section and the notice boxes a page of their own. With the notices on top, the first page holds the auction date, the top notice and the boxes, and the address, the invoice details, the lots and the totals start on the second page. Without it, the boxes are printed on a new page after the totals. The lots and the totals are never separated.
-* **Repeat the logo and the title on every page of the invoice** (off by default) prints the logo, the tag line and the title at the top of every page.
+Until they pay, the buyer can change their mind: **Pay by card instead**, **Pay by wire transfer** or **I will pay by cheque or cash** take the PayPal fee off.
+
+How the payment is recorded:
+
+* PayPal tells the backoffice about each payment (PayPal calls this IPN). Nothing has to be set in your PayPal account: the address travels in the link.
+* The backoffice asks PayPal to confirm every message. Only a confirmed, completed payment to your account, in the currency of the site, for an existing invoice becomes a **PayPal** transaction of that invoice. The same message twice records one transaction.
+* The address of each invoice carries a token only the backoffice can make. A request without it is refused.
+* The amount PayPal reports is recorded as paid: a lower amount leaves a balance due.
+* A refund made in PayPal is not recorded; enter it by hand.
+* PayPal must be able to reach the backoffice. On a site it cannot reach, payments are not recorded.
+
+## The invoice PDF
+
+The payment blocks of the invoice (credit card, wire transfer, PayPal), the notice boxes, the totals you can print in a notice and the layout settings have their own page: [The Invoice PDF: Payment Blocks, Notices and Layout](invoice-pdf.md).
 
 ## Payment tokens for the invoice email
 
@@ -125,13 +131,21 @@ The invoice email template (and the notices above) can use these tokens:
 | `@total-due` | The balance due of the invoice. |
 | `@total-due-card` | The total due by credit card, its fee included (when the card fee is added at payment). |
 | `@total-due-wire` | The total due by wire transfer, its fee included (when the wire fee is on). |
-| `@cc-fee-rate`, `@wire-fee` | The card fee in percent; the wire fee. |
+| `@total-due-paypal` | The total due by PayPal, its fee included (when a PayPal account is set). |
+| `@grand-total` | The total of the invoice as it is: with the card, wire or PayPal fee when one was added. |
+| `@grand-total-no-fee` | The total of the invoice without any payment fee. |
+| `@grand-total-cc`, `@grand-total-wire`, `@grand-total-paypal` | The total of the invoice with the card fee, the wire fee, the PayPal fee. |
+| `@cc-fee-rate`, `@wire-fee`, `@paypal-fee-rate` | The card fee in percent; the wire fee; the PayPal fee in percent. |
 | `@payment-url` | The link that logs the buyer in (valid 7 days) and opens the invoice on the billing page. |
-| `@payment-url-wire` | The same link, opened on the wire transfer. |
+| `@payment-url-wire`, `@payment-url-paypal` | The same link, opened on the wire transfer or on PayPal. |
+| `!payment-options` | The payment blocks of the invoice PDF (card, wire transfer, PayPal), each with its total and a button. |
 | `!payment-button` | A **Pay Securely Online** button to `@payment-url`. |
-| `!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information` | The four notices; all but the payment notice come under a rule and their title. A notice without a text gives nothing. |
+| `!email-header` | The logo and the header text of the PDFs, for the top of the email. |
+| `!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information` | The four notices. The sales tax policy and the shipping information come under a rule and their title, the no fee instruction under a rule. A notice without a text gives nothing. |
 
-The default **Invoice** email template of a new site uses them: greeting, the sale, the total due, the payment notice, the button, then the sales tax policy and the shipping information. It exists in English, German, French, Dutch, Hebrew and Chinese. A site that already has its Invoice template keeps it; add the tokens to it by hand.
+The email template editor lists these tokens under **Available tokens**: click one to insert it.
+
+The default **Invoice** email template of a new site uses them: the header, greeting, the sale, the total due, the payment notice, the payment blocks, then the no fee instruction, the sales tax policy and the shipping information. It exists in English, German, French, Dutch, Hebrew and Chinese. A site that already has its Invoice template keeps it; add the tokens to it by hand.
 
 The one-click link of the [FFL dealer request](../ffl/invoices-and-buyer-request.md) email is valid 7 days too.
 

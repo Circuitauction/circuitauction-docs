@@ -16,7 +16,7 @@ Version 3.7 also turns the guided **lessons** into a full course: more than 80 l
 
 Version 3.7 also brings **e-invoices for Germany**: from 1 January 2027 an invoice to a German business customer has to be an e-invoice, and Circuit Auction issues every invoice in the ZUGFeRD format, a PDF that carries the invoice as data.
 
-Version 3.7 also changes the **credit card fee**: the fee shows under the Subtotal on the invoice (German tax mode stays as it is), it can be added only when the buyer really pays by card on the website, and the invoice carries a QR code that logs the buyer in to pay.
+Version 3.7 also changes the **credit card fee**: the fee shows under the Subtotal on the invoice (German tax mode stays as it is), it can be added only when the buyer really pays by card on the website, and the invoice carries a block per way to pay (credit card, wire transfer, PayPal) with a QR code that logs the buyer in. PayPal payments are recorded by themselves.
 
 ## Ask AI
 
@@ -262,7 +262,7 @@ A new **E-Invoice** tab in the Server Settings holds the legal name, address, VA
 
 ## Credit card fee and the payment QR code
 
-The full guide is in [Credit Card Fee](../accounting/credit-card-fee.md).
+The full guides are [Credit Card Fee, Wire Fee and PayPal Fee](../accounting/credit-card-fee.md) and [The Invoice PDF](../accounting/invoice-pdf.md).
 
 ### The fee under the Subtotal
 
@@ -283,34 +283,51 @@ The full guide is in [Credit Card Fee](../accounting/credit-card-fee.md).
 - A declined card leaves the invoice as it was. A refunded card payment takes its fee off the invoice.
 - No fee on PayPal, on payments recorded by staff, or on an invoice that already carries a fee added by hand.
 
-### The payment section of the invoice
+### The payment blocks of the invoice
 
 ![The payment section of an invoice with the QR code and the two totals](../assets/screenshots/cc-fee-invoice-payment-section.png)
 
-- A new setting, **Print the payment QR code on the invoice** (Server Settings, **Credit Card - payments**, off by default): the default invoice template prints a **QR code** on an invoice with a balance due. It logs the buyer in to the website and opens the billing page.
-- The code is **valid 7 days**, and the invoice says so beside it. After that the buyer logs in the usual way.
-- With **Add CC fee dynamically** on, the invoice also prints the two totals: **Check / bank transfer (no fee)** and **Credit card (3% fee)**.
+The full guide is in [The Invoice PDF: Payment Blocks, Notices and Layout](../accounting/invoice-pdf.md).
+
+- A new setting, **Print the payment QR code on the invoice** (Server Settings, **Credit Card - payments**, off by default): the default invoice template prints a payment section on an invoice with a balance due, with one block per way to pay.
+- **Pay online (credit card)**: the total due by card, a **Pay Online Now** button and a QR code. Both log the buyer in to the website and open the invoice on the billing page.
+- **Pay by wire transfer**: the total due by wire and a QR code that opens the confirmation of the wire fee on the website.
+- **Pay by PayPal**: the total due by PayPal, a **Pay with PayPal** button and a QR code.
+- The login of the buttons and codes is **valid 7 days**, and the invoice says until which day. After that the buyer logs in the usual way.
 - The one-click link of the FFL dealer request email is now valid 7 days too.
 
 ### The wire fee and the preferred payment way
 
 - A new additional charge type, **Wire fee**, and a new setting, **Add wire fee dynamically** (Server Settings, **Credit Card - payments**, off by default). The fee is the default value of the charge: an amount such as `25`, or a percentage such as `1%`.
-- The fee is added once to the invoice when the buyer chooses **Pay by wire transfer** on the website and confirms. The invoice prints a **second QR code** that opens this confirmation; a scan alone changes nothing.
-- A client has a new field, **Preferred payment way** (credit card, wire transfer, cheque or cash): the invoices of a client who prefers the card are closed with the percentage card fee, those of a client who prefers the wire with the wire fee.
-- On the website the buyer can answer **I will pay by cheque or cash**: the fees come off the invoice and the card payment is hidden for it. The buyer can change back to the card or the wire.
-- A fee added at payment (card or wire) is now a fixed additional charge of the invoice: taxes and the accounting exports treat it like any other charge, and it is printed under the Subtotal.
+- The fee is added once to the invoice when the buyer chooses **Pay by wire transfer** on the website and confirms. A scan of the wire QR code alone changes nothing.
+- A client has a new field, **Preferred payment way** (credit card, wire transfer, PayPal, cheque or cash): the invoices of a client who prefers the card are closed with the percentage card fee, those of a client who prefers the wire with the wire fee, those of a client who prefers PayPal with the PayPal fee.
+- On the website the buyer can answer **I will pay by cheque or cash**: the fees come off the invoice and the card payment is hidden for it. The buyer can change back to the card, the wire or PayPal.
+- A fee added at payment (card, wire or PayPal) is an additional charge of the invoice: taxes and the accounting exports treat it like any other charge, and it is printed under the Subtotal.
+- When a fee is added to or taken off a closed invoice, a new invoice PDF is made. Until it is ready, the website holds the link to the PDF ("The invoice PDF is being updated…").
 
-### Notice boxes and payment tokens
+### PayPal payments, recorded by themselves
 
-- Four new texts for the invoice, per language (Server Settings, **Invoice PDF**): **General payment notice**, **No fee instruction**, **Sales tax policy**, **Shipping information**. Each is printed on the default invoice in a box of the design of the payment section, with an icon.
-- A new setting, **Display notices on top of invoice PDF**: the payment section and the notice boxes are printed before the lots and the totals.
-- New tokens for the invoice email: `@total-due`, `@total-due-card`, `@total-due-wire`, `@payment-url`, `@payment-url-wire`, `!payment-button`, and the four notices (`!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information`).
-- The default **Invoice** email template of a new site now states the total due and carries the **Pay Securely Online** button and the notices; it exists in six languages. Existing sites keep their template.
+- A new additional charge type, **PayPal fee** (a percentage, 5% without a value), and three new settings (Server Settings, **Credit Card - payments**): **Add PayPal fee dynamically**, **PayPal account for invoice payments** and **PayPal sandbox**.
+- The buyer chooses **Pay by PayPal** on the website (or comes from the PayPal button or code of the invoice), confirms the fee, and gets a link to PayPal for the total due.
+- PayPal tells the backoffice about the payment, the backoffice asks PayPal to confirm it, and a completed payment becomes a **PayPal** transaction of the invoice. Nothing has to be set in the PayPal account.
+- The backoffice must be reachable by PayPal. A refund made in PayPal is not recorded.
+- Details: [PayPal payments](../accounting/credit-card-fee.md#paypal-payments).
+
+### Notice boxes, layout and tokens
+
+- Four new texts for the invoice, per language (Server Settings, **Invoice PDF**): **General payment notice**, **No fee instruction**, **Sales tax policy**, **Shipping information**. Each is printed on the default invoice in a box of the design of the payment blocks, with an icon.
+- A notice can print the total of the invoice with each fee: `[@grandTotal]`, `[@grandTotalNoFee]`, `[@grandTotalCc]`, `[@grandTotalWire]`, `[@grandTotalPaypal]`. Several totals can share a line.
+- New layout settings: **Display notices on top of invoice PDF**, **Split invoice totals to second page** (the payment blocks and the notices get a page of their own) and **Repeat the logo and the title on every page of the invoice**.
+- The **First page "header" right text** is printed on the row of the logo of the invoice: logo at the top left, text at the top right. A new setting, **Font size of the "header" text** (Server Settings, **Reports**), sets the size of the header texts of every PDF.
+- The **PDF signature** (Server Settings, **Reports**), when set, is printed as the last text of the invoice.
+- New tokens for the invoice email: the totals (`@total-due`, `@total-due-card`, `@total-due-wire`, `@total-due-paypal`, `@grand-total`, `@grand-total-no-fee`, `@grand-total-cc`, `@grand-total-wire`, `@grand-total-paypal`), the links (`@payment-url`, `@payment-url-wire`, `@payment-url-paypal`), the blocks (`!email-header`, `!payment-options`, `!payment-button`) and the four notices (`!payment-notice`, `!no-fee-instruction`, `!sales-tax-policy`, `!shipping-information`). The email template editor lists them under **Available tokens**.
+- The default **Invoice** email template of a new site now has the logo and header text, states the total due and carries the payment blocks and the notices; it exists in six languages. Existing sites keep their template.
 
 ### Good to know
 
-- The payment section is part of the default invoice template. A site with its own invoice template does not get it.
-- Sites that leave the setting off keep adding the fee by hand; only the place of the fee line changes for them.
+- The payment blocks and the notice boxes are part of the default invoice template. A site with its own invoice template does not get them.
+- The links and the QR codes use the website address of the Server Settings: check that it is set.
+- Sites that leave the settings off keep adding the fee by hand; only the place of the fee line changes for them.
 
 ## US sales tax by county
 
