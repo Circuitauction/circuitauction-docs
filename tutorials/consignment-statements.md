@@ -12,4 +12,4 @@ Consignment statements are how the auction house settles with each seller. This 
 4. Open a statement. The status shows where the statement is in the settlement workflow.
 5. The items table lists every sold lot that is paid out on this statement.
 
-See also [How to Find a Consignment Statement](consignment/how-to-find-consignment-statement.md), [How Consignment Statements are Created](consignment/how-consignment-statement-are-created.md) and [How to Find a Related Consignment Statement](consignment/how-to-find-related-consignment-statement.md).
+See also [How to Find a Consignment Statement](consignment/how-to-find-consignment-statement.md), [How Consignment Statements are Created](consignment/how-consignment-statement-are-created.md), [How to Find a Related Consignment Statement](consignment/how-to-find-related-consignment-statement.md) and [Unsold Lot Returns](consignment/unsold-lot-returns.md).

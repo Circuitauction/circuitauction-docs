@@ -122,6 +122,8 @@
   * [How to Find a Consignment Statement](consignment/how-to-find-consignment-statement.md)
   * [How Consignment Statements are Created](consignment/how-consignment-statement-are-created.md)
   * [How to Find a Related Consignment Statement](consignment/how-to-find-related-consignment-statement.md)
+  * [Unsold Lot Returns](consignment/unsold-lot-returns.md)
+  * [Consignor Contract](consignment/consignor-contract.md)
 
 * [Tasks](tasks.md)
 

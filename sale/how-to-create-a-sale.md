@@ -25,6 +25,10 @@ To show the content simultaneously in multiple languages, click on Show other la
 
 **Last date for consignment** - after this date the no new consignments can be added to this sale.
 
+**Close Sale for adding lots** - tick it when the catalogue is complete. No new item can be added to the sale, with the same message as for a finished sale, and the "add" buttons of its consignments and items are hidden. The lots already on the sale can still be edited.
+
+**Published on site** - when the sale status becomes *Published on site*, its items in status *New* or *In process* are set to *Ready* in the background. Hidden items and items returned to their consignor keep their status.
+
 1. When you've finished entering the sale data, click **Save**.  You can always come back and edit the sale.
 
 See also:  

@@ -25,6 +25,12 @@ The page has four tabs:
 
 To start from a list you already have, choose it under **Duplicate from a previous export**.
 
+### Filters worth knowing
+
+* **Buyers / Underbidders** (Buyer consignor filters, with a sale selected): **Buyers** are the clients who bought at least one lot of the sale; **Underbidders** are the clients who bid and won nothing. **All** and **Consignors** are unchanged. The **Client count** is a number of clients. A saved list built with Buyers or Underbidders follows this rule the next time it is read.
+* **Interest**: pick one or more categories to keep only the clients who have one of them (or a sub-category) on their **Areas of interest** tab, chosen for them or from their statistics.
+* **Exclude email preferences**: leave out the clients who opted out of a selected type of email on their client page, or who chose **Block all emails**. Any choice here also leaves out the clients who blocked all email.
+
 Only approved clients are put on a list. See [How to Approve a Client](../client/how-to-approve-a-client.md).
 
 ## See the clients of a list
