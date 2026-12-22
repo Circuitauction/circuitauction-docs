@@ -26,6 +26,7 @@ Note: Bids marked with UE, will trigger the workflow when item is sold with this
 3. The item page will display the UE status: ![](../assets/screenshots/item-under-extension.png)
 4. Note: Changing the UE status when CS is closed, will trigger a new CS only in case the payment was omitted from the initial payment.
 5. You can track all the requests in the Order tab, Expert Orders tab
+6. On the buyer's invoice, a lot under extension can be marked in the lot column, for example "2 (Under Ex.)". Turn it on in Server Settings with "Display under extension status on invoice".
 
 ![](<../.gitbook/assets/image (22).png>)\
 
