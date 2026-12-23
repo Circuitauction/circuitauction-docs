@@ -1,4 +1,4 @@
-<!-- i18n source=website/subscription-purchase.md sha=e0a53a364b61 -->
+<!-- i18n source=website/subscription-purchase.md sha=a76e1ab99dfc -->
 # Abonnement kaufen
 
 **Selektor:** `#subscription-purchase` &nbsp;•&nbsp; *einmal pro Seite*
@@ -16,6 +16,17 @@ Zeigt die verfügbaren Abonnement-Pläne als Raster an (nach Preis sortiert), je
 ## Optionen
 
 Keine.
+
+## Im Backoffice
+
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.8-subscription-purchase/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.8-subscription-purchase/final.mp4">Download the video</a>.</video>
+
+* Die Abonnementtypen sind die Lose der Abonnement-Auktion: Öffnen Sie diese Auktion und ihren Reiter **Abonnementtypen**. Jeder Typ hat einen Titel, einen Preis, eine Anzahl Monate (12, wenn das Feld leer ist) und eine Beschreibung.
+* Ein Kauf erstellt eine Rechnung für den Kunden mit einer Zeile, dem Abonnement. Der Kunde bezahlt sie auf der Abrechnungsseite.
+* Sobald die Rechnung vollständig bezahlt ist, wird sie geschlossen, die Kundenkarte erhält das Abonnement und sein Enddatum, und der Kunde bekommt eine Bestätigungs-E-Mail mit der bezahlten Rechnung. Bei einem laufenden Abonnement werden die Monate angehängt.
+* Eine Rückerstattung nimmt das Abonnement nicht zurück.
+
+![Zwei Abonnementtypen mit Preis und Anzahl Monate](../../assets/screenshots/subscription-types.png)
 
 ## Siehe auch
 

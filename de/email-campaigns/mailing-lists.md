@@ -1,4 +1,4 @@
-<!-- i18n source=email-campaigns/mailing-lists.md sha=3cfbe21dad15 -->
+<!-- i18n source=email-campaigns/mailing-lists.md sha=659212a0f772 -->
 # Kundenlisten
 
 Eine Liste ist eine gespeicherte Auswahl von Kunden. Sie erstellen sie einmal, mit Filtern, und verwenden sie für eine Postsendung, für eine E-Mail-Kampagne oder für beides. Die Listen finden Sie auf der Seite **Adress-/ Mailinglisten**, unter **Kunden** im Hauptmenü.
@@ -25,6 +25,16 @@ Die Seite hat vier Tabs:
 ![Der Tab Exporte: einen früheren Export duplizieren, einen neuen erstellen und der Verlauf der Listen](../../assets/screenshots/mailing-lists-exports.png)
 
 Um von einer vorhandenen Liste auszugehen, wählen Sie sie unter **Aus früherem Export duplizieren** aus.
+
+### Wissenswertes zu den Filtern
+
+* **Käufer / Unterbieter** (Käufer-Versender-Filter, mit gewählter Auktion): **Käufer** sind die Kunden, die mindestens ein Los der Auktion gekauft haben; **Unterbieter** sind die Kunden, die geboten und nichts gewonnen haben. **Alle** und **Einlieferer** sind unverändert. **Anzahl Kunden** zählt Kunden. Eine gespeicherte Liste, die mit Käufer oder Unterbieter erstellt wurde, folgt dieser Regel, sobald sie das nächste Mal gelesen wird.
+* **Interesse**: Wählen Sie eine oder mehrere Kategorien, um nur die Kunden zu behalten, die eine davon (oder eine Unterkategorie) auf ihrem Tab **Interessengebiete** haben, für sie ausgewählt oder aus ihren Statistiken.
+* **E-Mail-Einstellungen ausschließen**: Lässt die Kunden aus, die auf ihrer Kundenseite einen gewählten E-Mail-Typ abbestellt oder **Alle E-Mails blockieren** gewählt haben. Jede Auswahl hier schließt auch die Kunden aus, die alle E-Mails blockiert haben.
+
+![Die Filter für Käufer und Einlieferer mit den Arten Käufer und Unterbieter, und der Filter Interesse](../../assets/screenshots/mailing-lists-buyers-interest.png)
+
+![Das Feld E-Mail-Einstellungen ausschließen](../../assets/screenshots/mailing-lists-exclude-preferences.png)
 
 Nur genehmigte Kunden werden in eine Liste aufgenommen. Siehe [So genehmigen Sie einen Kunden](/de/client/how-to-approve-a-client.md).
 

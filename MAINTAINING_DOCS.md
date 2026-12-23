@@ -132,6 +132,19 @@ with Avalara on (`server_dynamics_export_type` = quickbooks, `server_export_aval
 runs one **dry-run** QuickBooks export of sale 858 (nothing marked or locked) for the Recent exports shot;
 it never runs a real export.
 
+### Version 3.8 fixtures (seeded 2026-12-23)
+
+Seeded by `circuitauction-backoffice/server/scripts/demo/seed-release-3.8.php`; reset with
+`server/scripts/demo/reset-release-3.8.sh` (demo database only, about a minute: it deletes the three
+sales and seeds them again). The shots and the tutorials change the fixtures: reset before each run.
+
+- **Sale 380 "Winter Militaria Auction"**: 8 lots of **Eleanor Hughes**; lots 1, 2, 5 sold to
+  **Andrew Mitchell**, 4 and 7 to **Laura Simmons**, 3, 6 and 8 unsold.
+- **Sale 381 "Spring Firearms Auction"**: status New, the sale of the consignor contract.
+- **Sale 382 "Subscriptions"**: two subscription types, and a paid purchase by Laura Simmons.
+- Shots: `client/cypress/docs-shots/release-3.8.cy.js` (`docsLang=en|de`, command in its header).
+  Videos: `client/cypress/e2e-tutorials/release-3.8/`, project ids `release-3.8-<name>`.
+
 ### Email campaign fixtures (seeded 2026-11-29)
 
 Seeded by `circuitauction-backoffice/server/scripts/demo/seed-email-campaigns.php`
