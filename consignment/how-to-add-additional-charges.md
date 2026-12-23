@@ -2,6 +2,8 @@
 
 An additional charge is an amount billed on top of the hammer price: a shipping fee, an expertise, a photo fee, a storage fee and so on. The charge types and their default values are the terms of the **Additional charges** list.
 
+<video class="release-video" controls preload="metadata" playsinline src="https://video.circuitauction.com/tutorials/release-3.8-additional-charges/final.mp4">Your browser does not support the video tag. <a href="https://video.circuitauction.com/tutorials/release-3.8-additional-charges/final.mp4">Download the video</a>.</video>
+
 You add a charge in the **Additional charges** block of the page it belongs to:
 
 | Where | Billed on |
@@ -27,6 +29,8 @@ A charge is billed once. Once it is on an invoice or a statement, the block show
 * A charge added later to a client, or to an item whose invoice is no longer *New*, waits in the block with the button **Create invoice or add to an open invoice**:
   * for a **client**, choose the sale in **Sale context** at the top of the page first: the charge goes on the client's invoice of that sale, or on a new one;
   * for an **item**, the charge goes on the invoice of the item's buyer in the item's sale, or on a new one. The item must be sold.
+
+![A charge of a client that waits for an invoice, with the button Create invoice or add to an open invoice](../assets/screenshots/additional-charge-client.png)
 
 If **Never add the charges of a client to an invoice automatically** is ticked in **Server Settings → Invoice & Tax**, a new invoice does not take the client's charges: put each one on an invoice with **Create invoice or add to an open invoice**.
 

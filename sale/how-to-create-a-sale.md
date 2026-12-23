@@ -23,7 +23,7 @@ To show the content simultaneously in multiple languages, click on Show other la
 
 **Sale sessions** - if you want to split the sale into sessions, you can arrange them in the **Sale sessions** tab.
 
-**Last date for consignment** - after this date the no new consignments can be added to this sale.
+**Last date for consignment** - after this date no new consignments can be added to this sale.
 
 **Close Sale for adding lots** - tick it when the catalogue is complete. No new item can be added to the sale, with the same message as for a finished sale, and the "add" buttons of its consignments and items are hidden. The lots already on the sale can still be edited.
 

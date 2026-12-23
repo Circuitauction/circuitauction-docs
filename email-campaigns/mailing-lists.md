@@ -31,6 +31,10 @@ To start from a list you already have, choose it under **Duplicate from a previo
 * **Interest**: pick one or more categories to keep only the clients who have one of them (or a sub-category) on their **Areas of interest** tab, chosen for them or from their statistics.
 * **Exclude email preferences**: leave out the clients who opted out of a selected type of email on their client page, or who chose **Block all emails**. Any choice here also leaves out the clients who blocked all email.
 
+![The Buyer / Consignor filters with the types Buyers and Underbidders, and the Interest filter](../assets/screenshots/mailing-lists-buyers-interest.png)
+
+![The Exclude email preferences field](../assets/screenshots/mailing-lists-exclude-preferences.png)
+
 Only approved clients are put on a list. See [How to Approve a Client](../client/how-to-approve-a-client.md).
 
 ## See the clients of a list

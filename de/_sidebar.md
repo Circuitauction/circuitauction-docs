@@ -109,6 +109,8 @@
   * [Einlieferungsabrechnung finden](/de/consignment/how-to-find-consignment-statement.md)
   * [Wie Einlieferungsabrechnungen erstellt werden](/de/consignment/how-consignment-statement-are-created.md)
   * [Zugehörige Einlieferungsabrechnung finden](/de/consignment/how-to-find-related-consignment-statement.md)
+  * [Rückgabe unverkaufter Lose](/de/consignment/unsold-lot-returns.md)
+  * [Einlieferervertrag](/de/consignment/consignor-contract.md)
 
 * [Aufgaben](/de/tasks.md)
 
@@ -178,6 +180,7 @@
 
 * **Release-Notes**
   * [Übersicht](/de/release-notes/README.md)
+  * [Version 3.8](/de/release-notes/version-3.8.md)
   * [Version 3.7](/de/release-notes/version-3.7.md)
   * [Version 3.6](/de/release-notes/version-3.6.md)
   * [Version 3.5](/de/release-notes/version-3.5.md)

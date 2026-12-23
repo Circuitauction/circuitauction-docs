@@ -1,4 +1,4 @@
-<!-- i18n source=sale/how-to-create-a-sale.md sha=8cb5de522600 -->
+<!-- i18n source=sale/how-to-create-a-sale.md sha=3d0da31a2642 -->
 # So legen Sie eine Auktion an
 
 1. Gehen Sie im Seitenmenü zu **Auktionen**
@@ -16,7 +16,7 @@ Um den Inhalt gleichzeitig in mehreren Sprachen anzuzeigen, klicken Sie auf „w
 
 ![image](../../assets/screenshots/sale-form-languages.png)
 
-**Next consignment notice** - Geben Sie eine Nachricht ein, die in der Einlieferungsabrechnung erscheint.
+**Nächste Einlieferungsanzeige** - Geben Sie eine Nachricht ein, die in der Einlieferungsabrechnung erscheint.
 
 **Auktionsbild** - Das Hauptbild der Auktion, das auf der Webseite angezeigt wird.
 
@@ -25,6 +25,10 @@ Um den Inhalt gleichzeitig in mehreren Sprachen anzuzeigen, klicken Sie auf „w
 **Sessions** - Wenn Sie die Auktion in Sessions aufteilen möchten, können Sie diese im Tab **Sessions** anordnen.
 
 **Einlieferungsschluß** - Nach diesem Datum können dieser Auktion keine neuen Einlieferungen mehr hinzugefügt werden.
+
+**Auktion für neue Lose schließen** - Kreuzen Sie dies an, wenn der Katalog vollständig ist. Der Auktion kann dann kein neues Los mehr hinzugefügt werden, mit derselben Meldung wie bei einer beendeten Auktion, und die Schaltflächen zum Hinzufügen bei ihren Einlieferungen und Losen werden ausgeblendet. Die Lose, die bereits in der Auktion sind, können weiterhin bearbeitet werden.
+
+**auf der Webseite veröffentlicht** - Wenn der Status der Auktion zu *auf der Webseite veröffentlicht* wechselt, werden ihre Lose im Status *Neu* oder *In Bearbeitung* im Hintergrund auf *Bereit* gesetzt. Ausgeblendete Lose und an ihren Einlieferer zurückgegebene Lose behalten ihren Status.
 
 1. Wenn Sie die Auktionsdaten eingegeben haben, klicken Sie auf **speichern**.  Sie können jederzeit zurückkehren und die Auktion bearbeiten.
 
