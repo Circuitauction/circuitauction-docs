@@ -153,6 +153,7 @@
 
 * **Accounting**
   * [Overview](accounting/README.md)
+  * [Card Payments with Authorize.Net](accounting/authorize-net.md)
   * [Bank Reconciliation](accounting/bank-reconciliation.md)
   * [Loading a Bank Statement](accounting/bank-statement.md)
   * [Bank Deposit Log and Card Payments](accounting/deposit-log-and-card-payments.md)

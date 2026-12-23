@@ -151,5 +151,6 @@ The one-click link of the [FFL dealer request](../ffl/invoices-and-buyer-request
 
 ## See also
 
+* [Card Payments with Authorize.Net](authorize-net.md): charge a card from the backoffice, one invoice or many.
 * [Billing & Payments](../website/billing.md): the buyer's page on the website.
 * [Bank Deposit Log and Card Payments](deposit-log-and-card-payments.md): every card payment and attempt.

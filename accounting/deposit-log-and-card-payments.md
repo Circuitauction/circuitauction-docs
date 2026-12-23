@@ -28,4 +28,4 @@ Each payment is posted to the QuickBooks accounts of its account type, as they w
 
 ![The card payments of the period: paid, pending settlement, declined with its error, and pending review](../assets/screenshots/import-accounting-card-payments.png)
 
-The **Card payments** tab lists every card attempt of the date range, **failed ones included**, with its **Status** and its **Error**, and a total per status and for the date range. Use it to follow up the declined cards and to compare with the Authorize.Net batch report.
+The **Card payments** tab lists every card attempt of the date range, **failed ones included**, with its **Status** and its **Error**, and a total per status and for the date range. Use it to follow up the declined cards and to compare with the Authorize.Net batch report. To charge a card, see [Card Payments with Authorize.Net](authorize-net.md).

@@ -145,6 +145,22 @@ sales and seeds them again). The shots and the tutorials change the fixtures: re
 - Shots: `client/cypress/docs-shots/release-3.8.cy.js` (`docsLang=en|de`, command in its header).
   Videos: `client/cypress/e2e-tutorials/release-3.8/`, project ids `release-3.8-<name>`.
 
+### Authorize.Net fixtures (seeded 2026-12-24)
+
+Seeded by `circuitauction-backoffice/server/scripts/demo/seed-authorize-net.php` (demo database only).
+Used by `accounting/authorize-net.md`. The cards are the public test numbers of Authorize.Net, saved in its
+**sandbox**: no money moves.
+
+- **Sale 383 "Spring Militaria Auction"**: five finished invoices. **Olivia Bennett** has no card (the
+  tutorial adds one and pays, so the bulk run skips her), **Henry Collins** and **Nora Whitfield** have a
+  card that works, **Samuel Porter** one the sandbox declines (billing ZIP 46282), **Julia Hart** none.
+- The shots and the video **pay the invoices**. Before each run: `drush sale-delete <nid of sale 383> --yes`,
+  then the seed again. During a run, `server/scripts/demo/drain-bulk-payment-queue.sh` runs the demo queue.
+- **Few runs an hour**: the sandbox's *Transaction IP Velocity Filter* holds the charges after a few runs,
+  and the declined card is then "held" (Payment Processed) instead of Payment Failed. Wait an hour.
+- Shots `authorize-net-*`: `client/cypress/docs-shots/authorize-net.cy.js` (command in its header).
+  Video: `client/cypress/e2e-tutorials/authorize-net/`, project id `authorize-net-payments`.
+
 ### Email campaign fixtures (seeded 2026-11-29)
 
 Seeded by `circuitauction-backoffice/server/scripts/demo/seed-email-campaigns.php`
