@@ -73,7 +73,7 @@ If you tick other actions in the same run, the credit card fee and the shipping 
 
 ## The tags of a bulk payment
 
-Each invoice gets **one** of these tags. A new run replaces the tag of the run before.
+Each invoice gets **one** of these tags. A new run replaces the tag of the run before, except **Payment On Hold** and **Payment Not Recorded**: those invoices are not charged, and keep their tag.
 
 | Tag | What happened | What to do |
 | :--- | :--- | :--- |
@@ -103,6 +103,8 @@ The fraud filters of your Authorize.Net account can keep a payment for review, f
 * it does **not** count as paid: the balance stays open, and the invoice is not released;
 * the amount cannot be charged a second time, neither from the invoice, in bulk, nor by the buyer on the website;
 * no payment reminder is sent to the buyer.
+
+A buyer who pays on the website sees **Payment on hold**, with the request not to pay the invoice again.
 
 ![An invoice with a payment on hold: the message after Pay Now, and the payment with the status On hold](../assets/screenshots/authorize-net-on-hold.png)
 
