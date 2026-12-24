@@ -1,4 +1,4 @@
-<!-- i18n source=release-notes/version-3.8.md sha=a3ae8093f0a6 -->
+<!-- i18n source=release-notes/version-3.8.md sha=5141d5929c1f -->
 # Version 3.8
 
 Kommende Version. Version 3.8 bringt die Bank- und PayPal-Seite der Buchhaltung in das Backoffice: eine neue Seite **Import Accounting**, um die Zahlungen mit dem Kontoauszug abzugleichen, die Einzahlungs- und Kartenberichte zu lesen und die PayPal-Aktivitätsdatei zu laden. Die Seite **Buchhaltung exportieren** erhält eine Monatsabschluss-Zusammenfassung für QuickBooks und die monatliche Avalara-Datei für alle Auktionen auf einmal.
@@ -166,6 +166,8 @@ Das Dashboard hat eine eigene Ask-AI-Seite, den **Assistant**, der das Dashboard
 
 ### Lose
 
+* Wird ein Los in eine andere Auktion verschoben, können seine Bilder, PDFs und Videos jetzt in den Ordner dieser Auktion mitziehen. Links auf die alten Dateien funktionieren noch 3 Monate oder so lange, wie Sie es einstellen. Beim Verschieben in eine Inventar-Auktion bleiben die Dateien, wo sie sind.
+* Der Bild-Uploader findet jetzt die Auktion jedes Bildes, PDFs und Videos anhand der Los-ID im Dateinamen und zeigt die hochgeladenen Dateien am Los an. Ein ersetztes Bild erhält auch neue Vorschaubilder.
 * „Erstellt von“ in einem Losverlauf zeigt jetzt die Person, die die Änderung vorgenommen hat, auch wenn die Änderung im Hintergrund lief, statt der Person, die das Los angelegt hat. Zuschläge aus der Live-Auktion werden weiterhin unter dem Benutzer Robot erfasst.
 * Die Schaltflächen „nächstes Los“ und „vorheriges Los“ auf der Losseite bleiben jetzt innerhalb der aktuellen Einlieferung, wenn Sie nach der Position der Einlieferung blättern.
 

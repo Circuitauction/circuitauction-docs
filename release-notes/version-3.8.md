@@ -165,6 +165,8 @@ The dashboard has its own Ask AI page, the **Assistant**, which knows the dashbo
 
 ### Items
 
+* When an item moves to another sale, its images, PDFs and videos can now move to the folder of that sale. Links to the old files keep working for 3 months, or as long as you set. Moving an item to an inventory sale leaves its files where they are.
+* The image uploader can now find the sale of each image, PDF and video by the item number in its file name, and shows the uploaded files on the item. A replaced image also gets new thumbnails.
 * "Authored by" on an item history now shows the person who made the change, also when the change ran in the background, instead of the person who created the item. Knock-downs from the live auction are still recorded as the Robot user.
 * The "Next lot" and "Previous lot" buttons on the item page now stay within the current consignment when you move by position of consignment.
 
