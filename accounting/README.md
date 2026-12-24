@@ -43,7 +43,7 @@ The payment form of an invoice now also has:
 * **Deposit batch**, for every method: the bank deposit or card batch number (optional).
 * **Reference (ACH or wire number)**, for bank transfers.
 
-A card payment that Authorize.Net holds for review is now recorded as a payment with the gateway status **Pending review**, instead of a failed attempt. Approve or void it at Authorize.Net, then set the status on the Bank reconciliation tab, or press **Read card statuses** there.
+A card payment that Authorize.Net holds for review is recorded as a payment **On hold**, with the gateway status **Pending review**. It does not count as paid until it is approved. Approve or void it at Authorize.Net, then set the status on the Bank reconciliation tab, or press **Read card statuses** there.
 
 ## A month at a glance
 

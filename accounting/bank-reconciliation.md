@@ -71,7 +71,7 @@ To match a whole bank statement at once, see [Loading a Bank Statement](bank-sta
 
 ## Read card statuses
 
-**Read card statuses** asks Authorize.Net where every card payment that is still pending stands, and updates the gateway status here: settled payments become **Authorized**; voided, declined and failed-review payments become **Voided** and stop counting on their invoice. Nothing runs by itself: press the button when you need it. A message tells how many payments were asked and how many changed.
+**Read card statuses** asks Authorize.Net where every card payment that is still pending stands, and updates the gateway status here: settled payments become **Authorized**; voided, declined and failed-review payments become **Voided** and stop counting on their invoice. Payments **on hold** (under review) are also checked every hour, and count on their invoice once they are approved; for the others, press the button when you need it. A message tells how many payments were asked and how many changed.
 
 ## Exchange difference
 

@@ -67,7 +67,7 @@ When it is refused, **Payment Failed!** shows with the reason of Authorize.Net, 
 
 The invoices are charged in the background, one task per invoice. The tags appear on their own; reload the page after a moment to see the amounts paid as well.
 
-> **Which card is charged?** The card added **last** to the customer's profile, not the default card. When a customer has several cards and wants a certain one, charge the invoice from its own page.
+> **Which card is charged?** The customer's **default** card. When no card is the default, the one added last.
 
 If you tick other actions in the same run, the credit card fee and the shipping cost are added **before** the payment, so the card is charged for them too. The email is sent after it. If adding the shipping cost fails, the payment is not tried, so the buyer is not charged an incomplete total.
 
@@ -77,9 +77,11 @@ Each invoice gets **one** of these tags. A new run replaces the tag of the run b
 
 | Tag | What happened | What to do |
 | :--- | :--- | :--- |
-| **Payment Processed** | The card was charged and the payment is on the invoice. Also when Authorize.Net holds the charge for review: the payment then has the gateway status **Pending review**. | Nothing. Approve or void a held charge at Authorize.Net, then use [Read card statuses](bank-reconciliation.md#read-card-statuses). |
+| **Payment Processed** | The card was charged and the payment is on the invoice. | Nothing. |
+| **Payment On Hold** | Authorize.Net keeps the payment for review. The card is neither charged nor declined yet, and the invoice stays unpaid. | Approve or decline it at Authorize.Net. See [When a payment is on hold](#when-a-payment-is-on-hold). |
 | **Payment Skipped** | Nothing was charged: the invoice has nothing due, or it is not a bidder invoice. | Nothing. |
-| **Payment Failed** | The payment did not go through: the card was declined, the customer has no saved card, or Authorize.Net gave an error. | Open the invoice and read the reason. See below. |
+| **Payment Failed** | The payment did not go through: the card was declined, the customer has no saved card, or Authorize.Net gave an error. | Open the invoice and read the reason. See [When a payment failed](#when-a-payment-failed). |
+| **Payment Not Recorded** | Rare: the card **was charged**, but the payment could not be saved on the invoice. | Do not charge the card again. Find the charge at Authorize.Net, add it to the invoice with **Add New Transaction**, then take the tag off. Until then, a bulk payment leaves the invoice alone. |
 
 ![The invoices list after a bulk payment, with the tags Payment Processed, Payment Skipped and Payment Failed](../assets/screenshots/authorize-net-bulk-tags.png)
 
@@ -94,6 +96,25 @@ These tags can come with them:
 
 To find the invoices again, use **Filter by order tags** on the Invoices page.
 
+### When a payment is on hold
+
+The fraud filters of your Authorize.Net account can keep a payment for review, for example after many charges in a short time. The payment is then in the **Transactions** panel with the status **On hold**, and:
+
+* it does **not** count as paid: the balance stays open, and the invoice is not released;
+* the amount cannot be charged a second time, neither from the invoice, in bulk, nor by the buyer on the website;
+* no payment reminder is sent to the buyer.
+
+![An invoice with a payment on hold: the message after Pay Now, and the payment with the status On hold](../assets/screenshots/authorize-net-on-hold.png)
+
+Approve or decline the payment in your Authorize.Net account. Circuit Auction asks for the result every hour. You can also get it at once with [Read card statuses](bank-reconciliation.md#read-card-statuses). Then:
+
+| At Authorize.Net | On the invoice |
+| :--- | :--- |
+| Approved | The payment becomes **Success**, the balance is paid, and the tag becomes **Payment Processed**. |
+| Declined, voided or expired | The payment becomes **Failed**, and the tag becomes **Payment Failed**. You can charge the invoice again. |
+
+The tag is also set for a payment made on the invoice page or on the website.
+
 ### When a payment failed
 
 Open the invoice. The failed attempt is in the **Transactions** panel, with the status **Failed**, the amount 0 and the reason:
@@ -104,7 +125,7 @@ Open the invoice. The failed attempt is in the **Transactions** panel, with the 
 | :--- | :--- |
 | *This transaction has been declined.* | Ask the buyer for another card, add it, and charge the invoice again. |
 | *No Authorize.Net customer profile for client ...* | The buyer has no saved card. Add one, or ask the buyer to add it on the website. |
-| A technical message, starting with *Exception* | **Look for the charge at Authorize.Net before you try again.** The card may have been charged although the payment could not be saved here. |
+| *No answer from Authorize.Net*, or another message starting with *Exception* | **Look for the charge at Authorize.Net before you try again.** The card may have been charged. |
 
 You can run **Process payment** again on the invoices tagged **Payment Failed**: an invoice paid in the meantime is skipped.
 
